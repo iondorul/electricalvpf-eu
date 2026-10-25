@@ -1780,7 +1780,10 @@
       "resetTwoFactorTitle": "Reset two-factor authentication?",
       "resetTwoFactorText": "Only do this after you have checked that the request comes from the account holder. The account will be protected by its password only, and its sessions will be closed.",
       "resetTwoFactorDone": "Two-factor authentication was reset.",
-      "resetTwoFactorFailed": "The reset did not work."
+      "resetTwoFactorFailed": "The reset did not work.",
+      "colSource": "Source",
+      "sourceDirect": "Direct",
+      "sourceNone": "No source saved"
     },
     "online": {
       "title": "Active in the last 5 minutes",
@@ -2383,6 +2386,20 @@
         "subject": "Write a subject (max. 200 characters).",
         "body": "Write the message (max. 20,000 characters)."
       }
+    },
+    "people": {
+      "kicker": "Customer journey",
+      "open": "See the people and each one’s journey",
+      "count": "{{n}} accounts",
+      "registered": "Signed up",
+      "confirmed": "Email confirmed",
+      "firstQuote": "First quote",
+      "checkout": "Opened checkout",
+      "paid": "Paying customer",
+      "quotes": "{{n}} quotes",
+      "lastSeen": "Last seen",
+      "landing": "Page they signed up from",
+      "loadFailed": "The list could not be loaded."
     }
   },
   "practicalGuide": {

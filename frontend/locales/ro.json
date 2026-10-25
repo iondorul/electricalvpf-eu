@@ -1785,7 +1785,10 @@
       "resetTwoFactorTitle": "Resetezi autentificarea în doi pași?",
       "resetTwoFactorText": "Fă asta doar după ce ai verificat că cererea vine de la titularul contului. Contul rămâne protejat doar de parolă, iar sesiunile lui se închid.",
       "resetTwoFactorDone": "Autentificarea în doi pași a fost resetată.",
-      "resetTwoFactorFailed": "Resetarea nu a reușit."
+      "resetTwoFactorFailed": "Resetarea nu a reușit.",
+      "colSource": "Sursă",
+      "sourceDirect": "Direct",
+      "sourceNone": "Fără sursă salvată"
     },
     "online": {
       "title": "Activi în ultimele 5 minute",
@@ -2388,6 +2391,20 @@
         "subject": "Scrie un subiect (max. 200 de caractere).",
         "body": "Scrie mesajul (max. 20.000 de caractere)."
       }
+    },
+    "people": {
+      "kicker": "Traseu clienți",
+      "open": "Vezi oamenii și traseul fiecăruia",
+      "count": "{{n}} conturi",
+      "registered": "Înregistrat",
+      "confirmed": "Email confirmat",
+      "firstQuote": "Prima ofertă",
+      "checkout": "A deschis plata",
+      "paid": "Client plătitor",
+      "quotes": "{{n}} oferte",
+      "lastSeen": "Văzut ultima dată",
+      "landing": "Pagina de pe care s-a înregistrat",
+      "loadFailed": "Lista nu s-a putut încărca."
     }
   },
   "practicalGuide": {

@@ -94,12 +94,14 @@
                 : pref;
             root.setAttribute("data-theme", resolved);
 
-            // Limba aleasă (en/ro) are pagina ei: cine a ales româna și redeschide „/” ajunge pe „/ro/”
-            // (și invers). Fără alegere salvată (ex. Googlebot) nu se întâmplă nimic. Parametrii (utm_*) rămân.
+            // Limba aleasă are pagina ei: cine a ales româna și redeschide „/” ajunge pe „/ro/”.
+            // DOAR de pe „/” (pagina fără limbă în adresă): un link spre „/ro/” (ex. o postare într-un grup
+            // românesc) rămâne în română, chiar dacă vizitatorul a ales altă limbă cândva.
+            // Fără alegere salvată (ex. Googlebot) nu se întâmplă nimic. Parametrii (utm_*) rămân.
             try {
                 var urls = window.SITE_PAGE_URLS;
                 var savedLang = localStorage.getItem("locale");
-                if (urls && urls[savedLang] && savedLang !== window.SITE_PAGE_LANG) {
+                if (location.pathname === "/" && urls && urls[savedLang] && savedLang !== window.SITE_PAGE_LANG) {
                     location.replace(urls[savedLang] + location.search + location.hash);
                     return;
                 }
