@@ -23,6 +23,7 @@ APP_URL="https://electricalvpf.app"
 # Singurele fișiere din aplicație încărcate efectiv de pagină:
 #   frontend/js/config.js        — CONFIG.API_BASE_URL, AuthSession
 #   frontend/js/calculator-core.js — import ES module din calculator-jt-widget.js
+#   frontend/js/earthing-core.js — import ES module din earth-widget.js (Priză de pământ rapidă)
 #   frontend/locales/*.json      — site/module-previews.js (previzualizările din
 #                                   „Explorează”) le citește cu fetch same-origin
 #   ro/index.html                 — pagina omoloagă lui index.html, generată tot
@@ -40,6 +41,7 @@ PATHS=(
   site
   frontend/js/config.js
   frontend/js/calculator-core.js
+  frontend/js/earthing-core.js
   frontend/locales
   ro
   electrical-quote-template
@@ -106,8 +108,8 @@ sed -i \
 # config.js și calculator-core.js (copii locale) — ex. return-site.js, folosit
 # pe paginile de reclamă la fel ca pe Login/Register/legal pe .app.
 sed -i \
-  -e "/frontend\/js\/\(config\|calculator-core\)\.js/!s#src=\"frontend/#src=\"$APP_URL/frontend/#g" \
-  -e "/frontend\/js\/\(config\|calculator-core\)\.js/!s#src=\"/frontend/#src=\"$APP_URL/frontend/#g" \
+  -e "/frontend\/js\/\(config\|calculator-core\|earthing-core\)\.js/!s#src=\"frontend/#src=\"$APP_URL/frontend/#g" \
+  -e "/frontend\/js\/\(config\|calculator-core\|earthing-core\)\.js/!s#src=\"/frontend/#src=\"$APP_URL/frontend/#g" \
   "${PAGES[@]}"
 sed -i \
   -e "s#href=\"frontend/#href=\"$APP_URL/frontend/#g" \
@@ -202,7 +204,7 @@ fi
 # Verificare: nu trebuie să mai rămână nicio legătură relativă spre frontend/
 # în afară de fișierele copiate local.
 leftover=$(grep -nE "[\"'\`]/?frontend/" "${PAGES[@]}" site/*.js \
-  | grep -vE 'frontend/js/(config|calculator-core)\.js|frontend/locales/|includes\("/frontend/"\)|indexOf\("/frontend/' || true)
+  | grep -vE 'frontend/js/(config|calculator-core|earthing-core)\.js|frontend/locales/|includes\("/frontend/"\)|indexOf\("/frontend/' || true)
 if [ -n "$leftover" ]; then
   echo "ATENȚIE: linkuri relative rămase spre frontend/:" >&2
   echo "$leftover" >&2

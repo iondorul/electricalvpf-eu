@@ -45,7 +45,7 @@
     <!-- Aceeași versiune Font Awesome ca aplicația (frontend/*.html) — iconițele modulelor din secțiunea Planuri. -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/site/style.css?v=20261021-mobile-feature-icons">
+    <link rel="stylesheet" href="/site/style.css?v=20261124-earth-menu">
     <link rel="stylesheet" href="/site/newsletter-popup.css?v=20261021-i18n10">
     <link rel="stylesheet" href="/site/about.css?v=20261005-field-experience">
     <link rel="stylesheet" href="/site/cosmos.css?v=20261005-mobile-cosmos4">
@@ -205,6 +205,13 @@
                                 <span class="help-menu-state" data-i18n="nav.tools.calculatorTooltip">Расчёт сечения кабеля и падения напряжения</span>
                             </span>
                         </a>
+                        <a href="#earth-tool" class="help-menu-item">
+                            <span class="help-menu-icon"><i class="fas fa-arrow-down-short-wide" aria-hidden="true"></i></span>
+                            <span class="help-menu-text">
+                                <span class="help-menu-label" data-i18n="nav.tools.earth">Заземление</span>
+                                <span class="help-menu-state" data-i18n="nav.tools.earthTooltip">Сколько электродов, на каком расстоянии и каким проводником · по норме страны</span>
+                            </span>
+                        </a>
                         <div class="help-sep" role="separator"></div>
                         <span class="help-section-title" data-i18n="nav.resources.free">Бесплатные ресурсы</span>
                         <a href="/ru/smeta-elektromontazhnye-raboty/" data-resource="quote-template" class="help-menu-item">
@@ -298,6 +305,13 @@
                                 <span class="help-menu-state" data-i18n="nav.tools.calculatorTooltip">Расчёт сечения кабеля и падения напряжения</span>
                             </span>
                         </a>
+                        <a href="#earth-tool" class="help-menu-item">
+                            <span class="help-menu-icon"><i class="fas fa-arrow-down-short-wide" aria-hidden="true"></i></span>
+                            <span class="help-menu-text">
+                                <span class="help-menu-label" data-i18n="nav.tools.earth">Заземление</span>
+                                <span class="help-menu-state" data-i18n="nav.tools.earthTooltip">Сколько электродов, на каком расстоянии и каким проводником · по норме страны</span>
+                            </span>
+                        </a>
                         <div class="help-sep" role="separator"></div>
                         <span class="mobile-nav-group" data-i18n="nav.resources.free">Бесплатные ресурсы</span>
                         <a href="/ru/smeta-elektromontazhnye-raboty/" data-resource="quote-template" class="help-menu-item">
@@ -361,32 +375,6 @@
                         <p data-i18n="heroProofText">Экспорт в любой момент, а Pro можно отменить в любой момент без штрафа. Платите через Stripe; данные карты к нам не попадают.</p>
                     </div>
                 </div>
-                <div class="hero-proof calc-tool-intro">
-                    <i class="fas fa-bolt" aria-hidden="true"></i>
-                    <div>
-                        <strong class="calc-tool-section-title"><span>ElectricalVPF</span> <i>/ JT</i> <em data-i18n="calcWidgetKicker">(Низкое напряжение)</em></strong>
-                        <p data-i18n="calcWidgetIntro">Не нужно гадать, какой кабель и защиту выбрать. Укажите мощность и длину трассы, и калькулятор низкого напряжения быстро выдаст рекомендуемое сечение, номинальную защиту, расчётный ток и падение напряжения — до покупки материалов или представления решения клиенту.</p>
-                    </div>
-                </div>
-                <section id="calculator-tool" class="calc-widget" aria-labelledby="calc-widget-title">
-                    <div class="calc-widget-heading">
-                        <div>
-                            <strong id="calc-widget-title" data-i18n="calcWidgetTitle">Быстрый калькулятор кабеля</strong>
-                        </div>
-                        <span data-i18n="calcWidgetScope">Vnutrennie tsepi do 10 kW</span>
-                    </div>
-                    <form novalidate="">
-                        <label><span data-i18n="calcPowerLabel">Moshchnost (kW)</span><input name="power" type="number" min="0.1" max="10" step=".1" inputmode="decimal" aria-describedby="calcPowerError" required=""><small id="calcPowerError" class="calc-field-error" role="alert"></small></label>
-                        <label><span data-i18n="calcLengthLabel">Dlina trassy (m)</span><input name="length" type="number" min="1" step="1" inputmode="numeric" aria-describedby="calcLengthError" required=""><small id="calcLengthError" class="calc-field-error" role="alert"></small></label>
-                        <label><span data-i18n="calcVoltageLabel">Pitanie</span><select name="voltage" aria-describedby="calcVoltageError"><option value="230">230 V</option><option value="400">400 V</option></select><small id="calcVoltageError" class="calc-field-error" role="alert"></small></label>
-                        <button type="submit" data-i18n="calcBtn">Рассчитать</button>
-                    </form>
-                    <div id="calcWidgetResult" class="calc-widget-result" role="status" aria-live="polite"></div>
-                    <details class="calc-widget-details">
-                        <summary data-i18n="calcTechnicalDetails">Технические детали</summary>
-                        <div id="calcTechnicalCopy"></div>
-                    </details>
-                </section>
             </div>
             <div class="hero-mockup-wrapper">
                 <!-- Scena cosmică (site/cosmos.css): orbite lente, nucleul cu fulger și sloganul
@@ -452,6 +440,74 @@
                             </div>
                         </div>
                     </a>
+                </div>
+            </div>
+            <!-- Două unelte gratuite, una lângă alta, pe același rând: Calculatorul JT și Priza de pământ
+                 (site/calculator-jt-widget.js, site/earth-widget.js — aceeași logică ca în aplicație). -->
+            <div class="hero-tools">
+                <div class="hero-tool">
+                    <div class="hero-proof calc-tool-intro">
+                        <i class="fas fa-bolt" aria-hidden="true"></i>
+                        <div>
+                            <strong class="calc-tool-section-title"><span>ElectricalVPF</span> <i>/ JT</i> <em data-i18n="calcWidgetKicker">(Низкое напряжение)</em></strong>
+                            <p data-i18n="calcWidgetIntro">Не нужно гадать, какой кабель и защиту выбрать. Укажите мощность и длину трассы, и калькулятор низкого напряжения быстро выдаст рекомендуемое сечение, номинальную защиту, расчётный ток и падение напряжения — до покупки материалов или представления решения клиенту.</p>
+                        </div>
+                    </div>
+                    <section id="calculator-tool" class="calc-widget" aria-labelledby="calc-widget-title">
+                        <div class="calc-widget-heading">
+                            <div>
+                                <strong id="calc-widget-title" data-i18n="calcWidgetTitle">Быстрый калькулятор кабеля</strong>
+                            </div>
+                            <span data-i18n="calcWidgetScope">Vnutrennie tsepi do 10 kW</span>
+                        </div>
+                        <form novalidate="">
+                            <label><span data-i18n="calcPowerLabel">Moshchnost (kW)</span><input name="power" type="number" min="0.1" max="10" step=".1" inputmode="decimal" aria-describedby="calcPowerError" required=""><small id="calcPowerError" class="calc-field-error" role="alert"></small></label>
+                            <label><span data-i18n="calcLengthLabel">Dlina trassy (m)</span><input name="length" type="number" min="1" step="1" inputmode="numeric" aria-describedby="calcLengthError" required=""><small id="calcLengthError" class="calc-field-error" role="alert"></small></label>
+                            <label><span data-i18n="calcVoltageLabel">Pitanie</span><select name="voltage" aria-describedby="calcVoltageError"><option value="230">230 V</option><option value="400">400 V</option></select><small id="calcVoltageError" class="calc-field-error" role="alert"></small></label>
+                            <button type="submit" data-i18n="calcBtn">Рассчитать</button>
+                        </form>
+                        <div id="calcWidgetResult" class="calc-widget-result" role="status" aria-live="polite"></div>
+                        <details class="calc-widget-details">
+                            <summary data-i18n="calcTechnicalDetails">Технические детали</summary>
+                            <div id="calcTechnicalCopy"></div>
+                        </details>
+                    </section>
+                </div>
+                <div class="hero-tool">
+                    <div class="hero-proof calc-tool-intro">
+                        <i class="fas fa-arrow-down-short-wide" aria-hidden="true"></i>
+                        <div>
+                            <strong class="calc-tool-section-title"><span>ElectricalVPF</span> <i>/</i> <em data-i18n="earthKicker">Заземление</em></strong>
+                            <p data-i18n="earthIntro">Сколько электродов, какой длины и на каком расстоянии? Выберите грунт и есть ли молниезащита: вы получите электроды, расстояние между ними и соединительный проводник по норме вашей страны — ещё до коммерческого предложения.</p>
+                        </div>
+                    </div>
+                    <section id="earth-tool" class="calc-widget earth-widget" aria-labelledby="earth-widget-title">
+                        <div class="calc-widget-heading">
+                            <div>
+                                <strong id="earth-widget-title" data-i18n="earthTitle">Быстрое заземление</strong>
+                            </div>
+                            <span id="earthWidgetScope" data-i18n="earthHouse">Дом</span>
+                        </div>
+                        <form novalidate="">
+                            <label><span data-i18n="earthSoil">Грунт</span><select name="soil">
+                                <option value="clay" data-i18n="earthSoil_clay">Глина</option>
+                                <option value="garden" data-i18n="earthSoil_garden" selected="">Садовый грунт</option>
+                                <option value="sand" data-i18n="earthSoil_sand">Песок</option>
+                                <option value="gravel" data-i18n="earthSoil_gravel">Гравий</option>
+                                <option value="rock" data-i18n="earthSoil_rock">Скальный</option>
+                            </select></label>
+                            <label><span data-i18n="earthLps">Молниезащита</span><select name="lps">
+                                <option value="none" data-i18n="earthLpsNone">Нет</option>
+                                <option value="common" data-i18n="earthLpsCommon">Общее заземление</option>
+                            </select></label>
+                            <button type="submit" data-i18n="calcBtn">Рассчитать</button>
+                        </form>
+                        <div id="earthWidgetResult" class="calc-widget-result" role="status" aria-live="polite"></div>
+                        <details class="calc-widget-details">
+                            <summary data-i18n="calcTechnicalDetails">Технические детали</summary>
+                            <div id="earthTechnicalCopy"></div>
+                        </details>
+                    </section>
                 </div>
             </div>
         </div>
@@ -721,7 +777,7 @@
     <!-- Scripturi -->
     <!-- config.js e fișierul aplicației (nemodificat): de aici vine API_BASE_URL folosit la verificarea sesiunii. -->
     <script src="/frontend/js/config.js?v=20260928-remember"></script>
-    <script src="/site/translations.js?v=20261021-explore-menu"></script>
+    <script src="/site/translations.js?v=20261124-earth-menu"></script>
     <script src="/site/plans-i18n.js?v=20261015-free-contracts"></script>
     <script src="/site/proofs-i18n.js?v=no-copy-review-1"></script>
     <script src="/site/language-dropdown.js?v=20261017-seo-10"></script>
@@ -741,7 +797,9 @@
     <!-- Sursa vizitei → linkurile de înregistrare, doar prin URL (fără cookie-uri / stocare). -->
     <script src="/site/attribution.js?v=20260930-attribution"></script>
     <script type="module" src="/site/calculator-jt-widget.js?v=20260930-seo-urls"></script>
-    <script src="/site/site-header.js?v=20261021-explore-menu"></script>
+    <script type="module" src="/site/earth-widget.js?v=20261124-earth"></script>
+    <script src="/site/hero-select.js?v=20261124-hs" defer=""></script>
+    <script src="/site/site-header.js?v=20261124-earth-menu"></script>
 
     <!-- Sesiune validă -> direct în dashboard (vezi site/session-redirect.js). Ultimul, după config.js. -->
     <script src="/site/session-redirect.js?v=20260928-remember"></script>

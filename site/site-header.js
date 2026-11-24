@@ -42,7 +42,7 @@
       const links = (key) => {
           const sel = {
               product: 'a[href$="#product"]', features: 'a[href$="#features"]', workflow: 'a[href$="#workflow"]',
-              pricing: 'a[href$="#pricing"]', demo: '#tutorials-dropdown-toggle, .mobile-tutorials > summary', calculator: 'a[href$="#calculator-tool"]',
+              pricing: 'a[href$="#pricing"]', demo: '#tutorials-dropdown-toggle, .mobile-tutorials > summary', calculator: 'a[href$="#calculator-tool"], a[href$="#earth-tool"]',
               resource: 'a[data-resource="quote-template"]', contact: 'a[data-contact]',
           }[key];
           return sel ? [...header.querySelectorAll(sel)] : [];

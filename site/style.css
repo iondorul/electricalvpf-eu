@@ -554,7 +554,7 @@ a { text-decoration: none; }
 /* The site header is sticky (46px mark + 30px vertical padding). Keep the
    anchor target comfortably below it when Calculator JT is opened from either
    desktop navigation or the mobile drawer. */
-#calculator-tool { scroll-margin-top: 6.5rem; }
+#calculator-tool, #earth-tool { scroll-margin-top: 6.5rem; }
 /* Keep the public section headings clear of the sticky header when reached
    through the main navigation, without changing their normal page layout. */
 #features,
@@ -637,6 +637,60 @@ a { text-decoration: none; }
 [data-theme="light"] .calc-widget select:focus { background: #fff; border-color: var(--accent-color); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent-color) 12%, transparent); }
 [data-theme="light"] .calc-widget-result,
 [data-theme="light"] .calc-result-row { border-color: #dbe3ee; }
+
+/* Cele două unelte gratuite din hero, una lângă alta: Calculatorul JT (stânga) și Priza de pământ (dreapta).
+   Rândul ocupă ambele coloane ale hero-ului, ca widgeturile să pornească la aceeași înălțime. */
+.hero-tools { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; gap: 0 40px; align-items: start; }
+.hero-tool { min-width: 0; display: grid; grid-row: span 2; grid-template-rows: subgrid; } /* introducerile au înălțimi diferite — widgeturile tot pornesc la fel */
+.hero-tool .hero-proof { margin-top: 0; }
+.earth-widget form { grid-template-columns: 1fr 1fr auto; }
+.earth-verdict { display: grid; gap: 4px; padding: 14px 0; border-bottom: 1px solid rgba(148, 163, 184, .2); }
+.earth-verdict strong { color: var(--accent-color); font-size: 1.17rem; }
+.earth-verdict span { color: #cbd5e1; font-size: .86rem; line-height: 1.45; }
+.earth-verdict.is-warn strong { color: #f6ad55; }
+.earth-why { margin: 10px 0 14px; color: #94a3b8; font-size: .76rem; line-height: 1.45; }
+.calc-widget a.calc-save-button { min-height: 44px; padding: 10px 16px; border: 1px solid color-mix(in srgb, var(--accent-color) 45%, transparent); border-radius: 7px; font-size: .9rem; font-weight: 800; letter-spacing: .02em; text-decoration: none; }
+.calc-widget a.calc-save-button:hover { border-color: var(--accent-color); }
+[data-theme="light"] .earth-verdict { border-color: #dbe3ee; }
+[data-theme="light"] .earth-verdict span { color: #334155; }
+[data-theme="light"] .earth-why { color: #64748b; }
+@media (max-width: 968px) { .hero-tools { grid-template-columns: 1fr; gap: 8px; } .hero-tool { display: block; } }
+
+/* Câmpurile uneltelor din hero, în stilul ferestrei „Adaugă Contract” (Codex): fundal adânc, contur discret,
+   violet la focus. Dropdown-urile sunt desenate de site/hero-select.js (lista nativă nu se poate stiliza). */
+.hero-tools .calc-widget input { min-height: 44px; border-radius: 10px; background: #101a29; border-color: #3b4961; color: #edf2fc; }
+.hero-tools .calc-widget input:focus { border-color: #9b89df; background: #101a29; box-shadow: 0 0 0 3px #a48ae51c; }
+.hero-tools select.hs-native { position: absolute; width: 1px; height: 1px; min-height: 0; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); border: 0; opacity: 0; pointer-events: none; }
+.hs { position: relative; min-width: 0; text-transform: none; letter-spacing: 0; }
+.hero-tools .calc-widget { position: relative; }
+.hero-tools .calc-widget:has(.hs.is-open) { z-index: 30; } /* lista deschisă stă peste bara de încredere de dedesubt */
+.calc-widget .hs-button { display: flex; align-items: center; justify-content: space-between; gap: 10px; width: 100%; min-height: 44px; padding: 10px 12px 10px 13px; border: 1px solid #3b4961; border-radius: 10px; background: #101a29; color: #edf2fc; font: inherit; font-size: .9rem; font-weight: 650; text-align: left; cursor: pointer; transition: border-color .18s ease, box-shadow .18s ease, background-color .18s ease; }
+.calc-widget .hs-button { box-shadow: none; transform: none; filter: none; letter-spacing: 0; }
+.calc-widget .hs-button:hover { border-color: #5b6281; transform: none; filter: none; box-shadow: none; }
+.calc-widget .hs-button:focus-visible, .calc-widget .hs.is-open .hs-button { outline: 0; border-color: #9b89df; box-shadow: 0 0 0 3px #a48ae51c; }
+.hs-value { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.hs-chevron { flex: 0 0 auto; width: 14px; height: 14px; fill: none; stroke: #bac7dd; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; transition: transform .2s ease; }
+.hs.is-open .hs-chevron { transform: rotate(180deg); }
+.hs-list { position: absolute; z-index: 40; top: calc(100% + 6px); left: 0; min-width: 100%; max-height: 260px; overflow-y: auto; margin: 0; padding: 6px; list-style: none; background: #162235; border: 1px solid #5b6281; border-radius: 12px; box-shadow: 0 14px 35px #0006, 0 0 24px #9b72dc12; opacity: 0; visibility: hidden; transform: translateY(-4px); transition: opacity .16s ease, transform .16s ease, visibility 0s linear .16s; scrollbar-width: thin; scrollbar-color: #645b83 #162235; }
+.hs.is-open .hs-list { opacity: 1; visibility: visible; transform: translateY(0); transition: opacity .16s ease, transform .16s ease; }
+.hs-option { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 40px; padding: 9px 11px; border-radius: 8px; color: #e2e8f0; font-size: .9rem; font-weight: 550; white-space: nowrap; cursor: pointer; }
+.hs-option.is-active { background: #a48ae51c; color: #fff; }
+.hs-option[aria-selected="true"] { color: #ded3ff; font-weight: 700; }
+.hs-check { flex: 0 0 auto; width: 15px; height: 15px; fill: none; stroke: #bca8f5; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; visibility: hidden; }
+.hs-option[aria-selected="true"] .hs-check { visibility: visible; }
+[data-theme="light"] .hero-tools .calc-widget input,
+[data-theme="light"] .calc-widget .hs-button { background: #fff; border-color: #cbd5e1; color: #0f172a; }
+[data-theme="light"] .hero-tools .calc-widget input:focus,
+[data-theme="light"] .calc-widget .hs-button:focus-visible,
+[data-theme="light"] .calc-widget .hs.is-open .hs-button { border-color: #8b74d6; box-shadow: 0 0 0 3px #8b74d61f; }
+[data-theme="light"] .hs-chevron { stroke: #64748b; }
+[data-theme="light"] .hs-list { background: #fff; border-color: #d6d0ea; box-shadow: 0 14px 35px #0f172a1f; }
+[data-theme="light"] .hs-option { color: #1e293b; }
+[data-theme="light"] .hs-option.is-active { background: #8b74d614; color: #0f172a; }
+[data-theme="light"] .hs-option[aria-selected="true"] { color: #5b3fb8; }
+[data-theme="light"] .hs-check { stroke: #6d4fd1; }
+@media (max-width: 700px) { .earth-widget form { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 390px) { .earth-widget form { grid-template-columns: 1fr; } }
 
 .nav-links a:not(.btn-secondary):not(.btn-primary) {
     color: var(--text-muted);
