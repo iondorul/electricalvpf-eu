@@ -141,7 +141,7 @@ const translations = {
     planProCtaMonthly: "Treci la Pro - €49/lună",
     planProCtaYearly: "Treci la Pro - €470.40/an",
     heroSubtitle:
-      "Mai puțin timp pierdut cu actele. Mai mult timp pentru lucrări și clienți. Totul într-un singur loc: Clienți, Lucrări, Calculator Electric, Materiale, Oferte, Contracte, Facturi, Rapoarte.",
+      "Mai puțin timp pierdut cu actele. Mai mult timp pentru lucrări și clienți. Totul într-un singur loc: Clienți, Lucrări, Calculator Electric, Materiale Lucrări, Oferte, Contracte, Facturi, e-Factura, Registre, Rapoarte.",
     heroProofText:
       "Le exporți oricând, iar planul Pro îl poți anula oricând, fără penalizare. Plătești prin Stripe; datele cardului nu ajung la noi.",
     heroProofTitle:

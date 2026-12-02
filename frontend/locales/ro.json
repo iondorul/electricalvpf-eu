@@ -2662,7 +2662,10 @@
       "offers": "Estimezi costul, trimiți oferta clientului și vezi ofertele acceptate, gata de facturat - totul într-un singur loc.",
       "contracts": "Generezi contractul din ofertă sau de la zero, PDF gata de trimis pe email către client.",
       "invoices": "Emiți factura, urmărești plata și ai evidența clară a banilor încasați.",
-      "reports": "Vezi dintr-o privire ce ai facturat, ce ai încasat și ce profit ai făcut pe fiecare proiect."
+      "reports": "Vezi dintr-o privire ce ai facturat, ce ai încasat și ce profit ai făcut pe fiecare proiect.",
+      "handovers": "Procesul-verbal de predare a lucrării, semnat de client online sau pe hârtie și păstrat ca dovadă.",
+      "efactura": "Facturile tale, pregătite pentru ANAF: vezi ce lipsește, descarci fișierul XML verificat și termenul de 5 zile lucrătoare.",
+      "registers": "Inventarul firmei și registrele PFA (încasări și plăți, registrul-inventar, evidența fiscală), completate din facturile și plățile tale."
     },
     "moduleWorkflowLabel": "Flux de lucru",
     "downgradeModal": {
