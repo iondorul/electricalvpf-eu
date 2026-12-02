@@ -196,7 +196,7 @@
     "quotes": "Voorgestelde Offertes",
     "acceptedQuotes": "Geaccepteerde Offertes",
     "invoices": "Facturen",
-    "materials": "Materialen",
+    "materials": "Werkmaterialen",
     "reports": "Rapporten",
     "controlPanel": "Configuratiescherm",
     "settings": "Instellingen",
@@ -208,7 +208,8 @@
     "proPlan": "PRO PLAN",
     "contracts": "Contracten",
     "sentQuotes": "Verzonden Offertes",
-    "estimatedMaterials": "Geschatte Materialen"
+    "estimatedMaterials": "Geschatte Materialen",
+    "handovers": "Oplevering"
   },
   "header": {
     "accountSettings": "Account / Instellingen",
@@ -444,7 +445,7 @@
       "saveFailed": "Gegevens konden niet worden opgeslagen.",
       "nameRequired": "Bedrijfsnaam is verplicht.",
       "sectionDocuments": "Documenten: land, valuta en btw",
-      "countrySuggestionHint": "De keuze van het land vult de valuta, het btw-tarief en de taal van de documenten in. Het zijn alleen suggesties: je kunt ze wijzigen.",
+      "countrySuggestionHint": "Het land in het adres vult de valuta, het btw-tarief en de documenttaal in. Dit zijn alleen suggesties: je kunt ze wijzigen.",
       "countryCode": "Land van het bedrijf",
       "chooseCountry": "— Kies het land —",
       "documentLanguage": "Taal van de documenten",
@@ -458,12 +459,14 @@
       "bic": "BIC / SWIFT",
       "bankAccountNumber": "Rekeningnummer",
       "bankRoutingCode": "Bankcode",
-      "currencyChangedInfo": "Bestaande documenten houden hun valuta. Alleen nieuwe offertes en contracten gebruiken de nieuwe.",
+      "currencyChangedInfo": "Bestaande documenten behouden hun oorspronkelijke valuta; alleen nieuwe offertes en contracten gebruiken de nieuwe valuta.",
       "invalidCountry": "Het gekozen land staat niet in de lijst.",
       "invalidCurrency": "De gekozen valuta staat niet in de lijst.",
       "invalidVatRate": "Het btw-tarief moet tussen 0 en 100 liggen.",
       "invalidLanguage": "De taal van de documenten staat niet in de lijst.",
-      "invalidBic": "De BIC / SWIFT-code heeft 8 of 11 tekens."
+      "invalidBic": "De BIC / SWIFT-code heeft 8 of 11 tekens.",
+      "currencyChangedTitle": "Valuta gewijzigd",
+      "currencyChangedNote": "Let op: de valutawijziging geldt pas nadat je de huidige pagina opslaat."
     },
     "privacy": {
       "title": "Privacy",
@@ -744,7 +747,8 @@
       "contractSent": "Verstuurde of ondertekende contracten",
       "customContractSent": "Verstuurde of ondertekende eigen contracten",
       "workActivity": "Gestart of afgerond werk",
-      "shared": "Documenten die ook aan een andere klant gekoppeld zijn"
+      "shared": "Documenten die ook aan een andere klant gekoppeld zijn",
+      "handoverSent": "Processen-verbaal van oplevering verzonden of ondertekend"
     }
   },
   "work": {
@@ -991,7 +995,8 @@
       "issueDate": "Uitgiftedatum",
       "validUntil": "Geldig tot",
       "totalNet": "Totaal excl. btw",
-      "totalGross": "Totaal incl. btw"
+      "totalGross": "Totaal incl. btw",
+      "quoteDate": "Offertedatum"
     },
     "loadingList": "Offertes laden...",
     "generateQuote": "Nieuwe Offerte",
@@ -1184,7 +1189,10 @@
       "trashEstimateTitle": "Geraamde offerte {{name}} verwijderen?",
       "trashTitle": "Offerte {{name}} verwijderen?",
       "trashed": "De offerte is verplaatst naar Verwijderde Offertes."
-    }
+    },
+    "invoiceCreatedTitle": "De factuur is aangemaakt",
+    "invoiceCreatedText": "Factuur {{number}} is aangemaakt. Je gaat naar de pagina Facturen, waar hij gemarkeerd staat.",
+    "viewInvoiceAction": "Bekijk factuur"
   },
   "acceptedQuotes": {
     "loadingList": "Geaccepteerde offertes laden...",
@@ -1316,6 +1324,40 @@
       "loadError": "Fout bij het laden van de lijst.",
       "blockedTitle": "{{name}} kan niet definitief worden verwijderd",
       "blockedHint": "Een uitgegeven factuur blijft bewaard als fiscaal bewijs, met de pdf. Je kunt hem hier houden, in Verwijderde Facturen, of in het archief."
+    },
+    "datesOnSend": "Wordt ingevuld wanneer de factuur op Uitgegeven wordt gezet.",
+    "paymentDraftTitle": "De factuur is een concept",
+    "paymentDraftText": "Op factuur {{number}} kunnen geen betalingen worden geregistreerd zolang het een concept is. Zet hem eerst op Uitgegeven, via de knop Bewerken.",
+    "sendDraftTitle": "De factuur is een concept",
+    "sendDraftText": "Factuur {{number}} kan niet naar de klant worden verzonden zolang het een concept is. Zet hem eerst op Uitgegeven, via de knop Bewerken.",
+    "issue": {
+      "title": "Een factuur uitgeven betekent hem naar de klant sturen",
+      "paper": "Op papier overhandigd",
+      "paperHint": "De factuur gaat naar je eigen e-mailadres, als bewijs, samen met de notitie.",
+      "email": "E-mail klant",
+      "emailInvalid": "Vul een geldig e-mailadres in (bijv. naam@bedrijf.nl).",
+      "note": "Notitie",
+      "noteRequired": "Schrijf bij een op papier overhandigde factuur een notitie (bijv. „Persoonlijk aan de klant overhandigd”).",
+      "noteHint": "De notitie staat in de e-mail en blijft op de factuur.",
+      "button": "Uitgeven en versturen",
+      "dateLabel": "Factuurdatum",
+      "today": "vandaag",
+      "anafLabel": "ANAF-termijn (e-Factura)",
+      "anafValue": "{{date}} ({{days}} werkdagen)",
+      "foreignLabel": "e-Factura",
+      "foreignValue": "Valt erbuiten (klant uit een ander EU-land)",
+      "d390Label": "Aangifte 390 (VIES)",
+      "d390Value": "vergeet niet die vóór {{date}} in te dienen",
+      "sending": "Bezig met versturen…",
+      "doneTitle": "De factuur is uitgegeven",
+      "doneText": "Factuur {{number}} is verstuurd naar {{email}}. Factuurdatum: {{date}}.",
+      "doneAnaf": "Let op: nu volgt e-Factura — stuur hem vóór {{date}} naar ANAF.",
+      "doneD390": "Let op: vergeet niet aangifte 390 (VIES) vóór {{date}} in te dienen.",
+      "failTitle": "De factuur is niet uitgegeven",
+      "failText": "De e-mail naar {{email}} kon niet worden verstuurd, dus de factuur bleef een concept, zonder datum. Controleer het adres en probeer het opnieuw.",
+      "anafDeadlineTop": "ANAF-termijn",
+      "d390DeadlineTop": "Termijn aangifte 390",
+      "noVat": "Het bedrijf is niet btw-plichtig (Instellingen → Bedrijfsgegevens)."
     }
   },
   "materials": {
@@ -1424,7 +1466,8 @@
       "purgeOnlyRecord": "Alleen dit materiaal wordt verwijderd; niets anders is ervan afhankelijk.",
       "blockedTitle": "{{name}} kan niet definitief worden verwijderd",
       "blockedHint": "Je kunt het hier houden, in Verwijderde Materialen, of in het archief."
-    }
+    },
+    "tabLabel": "Materialen"
   },
   "reports": {
     "period": "Periode",
@@ -3137,6 +3180,145 @@
       "sentText": "Rapport {{no}} is naar {{to}} gestuurd met de pdf als bijlage. Antwoordt de klant, dan komt het bericht op het e-mailadres van je bedrijf.",
       "failTitle": "Het rapport kon niet worden verzonden",
       "failText": "Controleer het adres en je verbinding en probeer het opnieuw."
+    }
+  },
+  "handovers": {
+    "pageTitle": "Oplevering",
+    "add": "Nieuwe oplevering",
+    "searchPlaceholder": "Zoek op nummer, werk of klant...",
+    "statusAll": "Alle statussen",
+    "info": "Het proces-verbaal van oplevering bewijst dat je het werk hebt opgeleverd en dat de klant het heeft ontvangen. Jij bepaalt, als elektricien, welke documenten je overdraagt.",
+    "empty": "Nog geen opleveringen. Als je een klus afrondt, maak je hier het proces-verbaal van oplevering.",
+    "table": {
+      "number": "Nr.",
+      "work": "Werk",
+      "client": "Klant",
+      "date": "Datum",
+      "status": "Status",
+      "actions": "Acties"
+    },
+    "status": {
+      "draft": "Concept",
+      "sent": "Verzonden ter ondertekening",
+      "signed_online": "Online ondertekend",
+      "signed_paper": "Op papier ondertekend",
+      "canceled": "Geannuleerd"
+    },
+    "actions": {
+      "edit": "Bewerken",
+      "view": "Bekijken",
+      "pdf": "PDF downloaden",
+      "send": "Naar de klant sturen ter ondertekening",
+      "paper": "Op papier ondertekend",
+      "cancel": "Proces-verbaal annuleren",
+      "delete": "Verwijderen",
+      "resend": "Ondertekende PDF opnieuw versturen"
+    },
+    "form": {
+      "titleNew": "Nieuwe oplevering",
+      "titleEdit": "Oplevering bewerken",
+      "work": "Werk",
+      "workPlaceholder": "Kies het werk...",
+      "noWork": "Je hebt geen werk met een klant. Voeg eerst een werk toe.",
+      "addWork": "Werk toevoegen",
+      "alreadyHandover": "heeft al een proces-verbaal",
+      "date": "Opleverdatum",
+      "executed": "Uitgevoerde werkzaamheden",
+      "executedHint": "Ingevuld vanuit de geaccepteerde offerte. Je kunt het aanpassen.",
+      "documents": "Overgedragen documenten",
+      "documentsHint": "Vink alleen aan wat je echt aan de klant overdraagt.",
+      "otherDocs": "Andere documenten (één per regel)",
+      "warranty": "Garantie (maanden)",
+      "warrantyHint": "0 = de wettelijke garantie",
+      "remarks": "Opmerkingen van de klant",
+      "remarksPlaceholder": "Geen bezwaren.",
+      "save": "Opslaan",
+      "cancel": "Annuleren",
+      "saved": "Het proces-verbaal is opgeslagen.",
+      "editResets": "Dit proces-verbaal is al verzonden. Als je het wijzigt, is de verzonden link niet meer geldig en onderteken je opnieuw.",
+      "errorWork": "Kies het werk.",
+      "errorGeneric": "Het proces-verbaal kon niet worden opgeslagen. Probeer het opnieuw."
+    },
+    "docs": {
+      "schema": "Elektrisch schema van de installatie",
+      "earthReport": "Meetrapport van de aardelektrode",
+      "insulationReport": "Meetrapport van de isolatieweerstand",
+      "conformity": "Conformiteitsverklaring",
+      "warrantyCert": "Garantiecertificaat",
+      "manuals": "Gebruiksaanwijzingen van de apparatuur"
+    },
+    "view": {
+      "title": "Proces-verbaal {{number}}",
+      "executed": "Uitgevoerde werkzaamheden",
+      "documents": "Overgedragen documenten",
+      "noDocuments": "Er zijn geen documenten overgedragen.",
+      "warranty": "Garantie",
+      "warrantyMonths": "{{n}} maanden",
+      "warrantyLegal": "Volgens de wet",
+      "remarks": "Opmerkingen van de klant",
+      "noRemarks": "Geen bezwaren.",
+      "signatures": "Handtekeningen",
+      "providerSigned": "Jij (Aannemer): ondertekend op {{date}}",
+      "providerMissing": "Jij (Aannemer): nog niet ondertekend — je ondertekent bij het versturen",
+      "signingSent": "Link verzonden naar {{email}} op {{date}}. De klant heeft nog niet ondertekend.",
+      "signingOpened": "De klant heeft de link geopend.",
+      "signedOnline": "Online ondertekend door {{name}} op {{date}}.",
+      "signedPaper": "Op papier ondertekend op {{date}}.",
+      "canceled": "Het proces-verbaal is geannuleerd.",
+      "close": "Sluiten"
+    },
+    "send": {
+      "title": "Naar de klant sturen ter ondertekening",
+      "intro": "De klant krijgt een link per e-mail en ondertekent op telefoon of computer, zonder account. Na ondertekening ontvangen jullie allebei de ondertekende PDF.",
+      "email": "E-mail van de klant",
+      "submit": "Versturen",
+      "sending": "Bezig met versturen...",
+      "sentTitle": "Het proces-verbaal is verzonden",
+      "sentText": "We hebben proces-verbaal {{number}} naar {{email}} gestuurd. Als de klant ondertekent, ontvangen jullie allebei de ondertekende PDF per e-mail.",
+      "failedTitle": "Het proces-verbaal is niet verzonden",
+      "failedText": "De e-mail kon niet worden verzonden. Controleer het adres en probeer het opnieuw.",
+      "errorEmail": "Vul een geldig e-mailadres in.",
+      "close": "Sluiten"
+    },
+    "paper": {
+      "title": "Op papier ondertekend?",
+      "text": "Bevestig alleen als je het proces-verbaal hebt afgedrukt en jullie het allebei hebben ondertekend. Bewaar het ondertekende origineel.",
+      "yes": "Ja, het is ondertekend",
+      "done": "Het proces-verbaal is gemarkeerd als op papier ondertekend."
+    },
+    "cancelConfirm": {
+      "title": "Proces-verbaal annuleren?",
+      "text": "De link die naar de klant is gestuurd werkt niet meer. Het proces-verbaal blijft in de lijst staan als geannuleerd.",
+      "yes": "Ja, annuleren"
+    },
+    "deleteConfirm": {
+      "title": "Proces-verbaal verwijderen?",
+      "text": "Het concept wordt definitief verwijderd.",
+      "yes": "Ja, verwijderen"
+    },
+    "resent": "De ondertekende PDF is opnieuw naar beide partijen gemaild.",
+    "actionFailed": "De actie is mislukt. Probeer het opnieuw.",
+    "notEditable": "Een ondertekend of geannuleerd proces-verbaal kan niet meer worden gewijzigd.",
+    "providerSign": {
+      "title": "Onderteken het proces-verbaal vóór het versturen",
+      "intro": "De klant ontvangt proces-verbaal {{number}} al ondertekend door jou, als Aannemer. Controleer het document en onderteken dan.",
+      "viewPdf": "Proces-verbaal bekijken (PDF)",
+      "nameLabel": "Naam van de ondertekenaar",
+      "savedLabel": "Je opgeslagen handtekening",
+      "redraw": "Andere handtekening tekenen",
+      "drawLabel": "Je handtekening",
+      "drawHint": "Onderteken hier met de muis of je vinger",
+      "clear": "Wissen",
+      "save": "Handtekening bewaren voor toekomstige documenten",
+      "cancel": "Annuleren",
+      "submit": "Ondertekenen als Aannemer",
+      "signing": "Bezig met ondertekenen…",
+      "signedToast": "Het proces-verbaal is door jou ondertekend.",
+      "errorName": "Vul de naam van de ondertekenaar in.",
+      "errorSignature": "Teken je handtekening in het vak.",
+      "errorLocked": "Het proces-verbaal is al ondertekend of geannuleerd; de handtekening kan niet meer veranderen.",
+      "errorInvalid": "De handtekening of naam is niet geldig. Teken opnieuw en probeer het nog eens.",
+      "errorGeneric": "Het proces-verbaal kon niet worden ondertekend. Probeer het opnieuw."
     }
   }
 }

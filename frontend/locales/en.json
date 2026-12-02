@@ -182,7 +182,7 @@
     "quotes": "Proposed Quotes",
     "acceptedQuotes": "Accepted Quotes",
     "invoices": "Invoices",
-    "materials": "Materials",
+    "materials": "Job Materials",
     "reports": "Reports",
     "controlPanel": "Control Panel",
     "practicalGuide": "Practical Guide",
@@ -196,7 +196,8 @@
     "proPlan": "PRO PLAN",
     "contracts": "Contracts",
     "sentQuotes": "Sent Quotes",
-    "estimatedMaterials": "Estimated Materials"
+    "estimatedMaterials": "Estimated Materials",
+    "handovers": "Work Handover"
   },
   "header": {
     "accountSettings": "Account / Settings",
@@ -432,7 +433,7 @@
       "saveFailed": "Could not save the details.",
       "nameRequired": "Company name is required.",
       "sectionDocuments": "Documents: country, currency and VAT",
-      "countrySuggestionHint": "Choosing the country fills in the currency, the VAT rate and the document language. They are only suggestions: you can change them.",
+      "countrySuggestionHint": "The country chosen in the address fills in the currency, VAT rate and document language. They are only suggestions: you can change them.",
       "countryCode": "Company country",
       "chooseCountry": "— Choose the country —",
       "documentLanguage": "Document language",
@@ -446,12 +447,14 @@
       "bic": "BIC / SWIFT",
       "bankAccountNumber": "Account number",
       "bankRoutingCode": "Bank code",
-      "currencyChangedInfo": "Existing documents keep their currency. Only new quotes and contracts use the new one.",
+      "currencyChangedInfo": "Existing documents will keep their original currency; only new quotes and contracts will use the new currency.",
       "invalidCountry": "The chosen country is not in the list.",
       "invalidCurrency": "The chosen currency is not in the list.",
       "invalidVatRate": "The VAT rate must be between 0 and 100.",
       "invalidLanguage": "The document language is not in the list.",
-      "invalidBic": "The BIC / SWIFT code has 8 or 11 characters."
+      "invalidBic": "The BIC / SWIFT code has 8 or 11 characters.",
+      "currencyChangedTitle": "Currency changed",
+      "currencyChangedNote": "Note: the currency change takes effect only after you save the current page."
     },
     "privacy": {
       "title": "Privacy",
@@ -728,7 +731,8 @@
       "contractSent": "Sent or signed contracts",
       "customContractSent": "Sent or signed custom contracts",
       "workActivity": "Work started or completed",
-      "shared": "Documents also linked to another client"
+      "shared": "Documents also linked to another client",
+      "handoverSent": "Handover certificates sent or signed"
     }
   },
   "work": {
@@ -975,7 +979,8 @@
       "issueDate": "Issue Date",
       "validUntil": "Valid Until",
       "totalNet": "Total Net",
-      "totalGross": "Total Gross"
+      "totalGross": "Total Gross",
+      "quoteDate": "Quote Date"
     },
     "loadingList": "Loading quotes...",
     "generateQuote": "New Quote",
@@ -1168,7 +1173,10 @@
       "trashEstimateTitle": "Delete estimated quote {{name}}?",
       "trashTitle": "Delete quote {{name}}?",
       "trashed": "The quote has been moved to Deleted Quotes."
-    }
+    },
+    "invoiceCreatedTitle": "The invoice has been created",
+    "invoiceCreatedText": "Invoice {{number}} was created successfully. You will be taken to the Invoices page, where it is highlighted.",
+    "viewInvoiceAction": "View Invoice"
   },
   "acceptedQuotes": {
     "loadingList": "Loading accepted quotes...",
@@ -1300,6 +1308,40 @@
       "loadError": "Error loading the list.",
       "blockedTitle": "{{name}} cannot be permanently deleted",
       "blockedHint": "An issued invoice is kept as tax proof, with its PDF. You can keep it here, in Deleted Invoices, or in the archive."
+    },
+    "datesOnSend": "Filled in when the invoice is changed to Issued.",
+    "paymentDraftTitle": "The invoice is a draft",
+    "paymentDraftText": "No payments can be recorded on invoice {{number}} while it is a draft. First change it to Issued, using the Edit button.",
+    "sendDraftTitle": "The invoice is a draft",
+    "sendDraftText": "Invoice {{number}} cannot be sent to the client while it is a draft. First change it to Issued, using the Edit button.",
+    "issue": {
+      "title": "Issuing the invoice means sending it to the client",
+      "paper": "Handed over on paper",
+      "paperHint": "The invoice is sent to your own email address, as proof, together with the note.",
+      "email": "Client email",
+      "emailInvalid": "Enter a valid email address (e.g. name@company.com).",
+      "note": "Note",
+      "noteRequired": "For an invoice handed over on paper, write a note (e.g. “Handed to the client in person”).",
+      "noteHint": "The note appears in the email and stays on the invoice.",
+      "button": "Issue and send",
+      "dateLabel": "Invoice date",
+      "today": "today",
+      "anafLabel": "ANAF deadline (e-Factura)",
+      "anafValue": "{{date}} ({{days}} working days)",
+      "foreignLabel": "e-Factura",
+      "foreignValue": "Not included (client from another EU country)",
+      "d390Label": "Declaration 390 (VIES)",
+      "d390Value": "remember to file it by {{date}}",
+      "sending": "Sending…",
+      "doneTitle": "The invoice has been issued",
+      "doneText": "Invoice {{number}} was sent to {{email}}. Invoice date: {{date}}.",
+      "doneAnaf": "Note: next is e-Factura — send it to ANAF by {{date}}.",
+      "doneD390": "Note: remember to file Declaration 390 (VIES) by {{date}}.",
+      "failTitle": "The invoice was not issued",
+      "failText": "The email to {{email}} could not be sent, so the invoice stayed a draft, with no date. Check the address and try again.",
+      "anafDeadlineTop": "ANAF deadline",
+      "d390DeadlineTop": "Declaration 390 deadline",
+      "noVat": "The company is not VAT-registered (Settings → Company Details)."
     }
   },
   "materials": {
@@ -1408,7 +1450,8 @@
       "purgeOnlyRecord": "Only this material is deleted; nothing else depends on it.",
       "blockedTitle": "{{name}} cannot be permanently deleted",
       "blockedHint": "You can keep it here, in Deleted Materials, or in the archive."
-    }
+    },
+    "tabLabel": "Materials"
   },
   "electricalWorkTypes": {
     "newInstallation": "New electrical installation",
@@ -3865,6 +3908,145 @@
       "sentText": "Report {{no}} went to {{to}} with the PDF attached. If the client replies, the message comes to your company email.",
       "failTitle": "The report could not be sent",
       "failText": "Check the address and your connection, then try again."
+    }
+  },
+  "handovers": {
+    "pageTitle": "Work Handover",
+    "add": "New handover",
+    "searchPlaceholder": "Search by number, work or client...",
+    "statusAll": "All statuses",
+    "info": "The handover certificate proves you handed over the work and the client received it. You decide, as the electrician, which documents to hand over.",
+    "empty": "No handovers yet. When you finish a job, create the handover certificate here.",
+    "table": {
+      "number": "No.",
+      "work": "Work",
+      "client": "Client",
+      "date": "Date",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "status": {
+      "draft": "Draft",
+      "sent": "Sent for signature",
+      "signed_online": "Signed online",
+      "signed_paper": "Signed on paper",
+      "canceled": "Canceled"
+    },
+    "actions": {
+      "edit": "Edit",
+      "view": "View",
+      "pdf": "Download PDF",
+      "send": "Send to client for signature",
+      "paper": "Signed on paper",
+      "cancel": "Cancel certificate",
+      "delete": "Delete",
+      "resend": "Resend the signed PDF"
+    },
+    "form": {
+      "titleNew": "New handover",
+      "titleEdit": "Edit handover",
+      "work": "Work",
+      "workPlaceholder": "Choose the work...",
+      "noWork": "You have no work with a client. Add a work first.",
+      "addWork": "Add a work",
+      "alreadyHandover": "already has a certificate",
+      "date": "Handover date",
+      "executed": "Work carried out",
+      "executedHint": "Filled in from the accepted quote. You can edit it.",
+      "documents": "Documents handed over",
+      "documentsHint": "Tick only what you actually hand over to the client.",
+      "otherDocs": "Other documents (one per line)",
+      "warranty": "Warranty (months)",
+      "warrantyHint": "0 = the warranty provided by law",
+      "remarks": "Client's remarks",
+      "remarksPlaceholder": "No objections.",
+      "save": "Save",
+      "cancel": "Cancel",
+      "saved": "The handover certificate has been saved.",
+      "editResets": "This certificate was already sent. If you change it, the link sent is no longer valid and you sign it again.",
+      "errorWork": "Choose the work.",
+      "errorGeneric": "The certificate could not be saved. Try again."
+    },
+    "docs": {
+      "schema": "Wiring diagram of the installation",
+      "earthReport": "Earth electrode test report",
+      "insulationReport": "Insulation resistance test report",
+      "conformity": "Declaration of conformity",
+      "warrantyCert": "Warranty certificate",
+      "manuals": "Equipment user instructions"
+    },
+    "view": {
+      "title": "Handover certificate {{number}}",
+      "executed": "Work carried out",
+      "documents": "Documents handed over",
+      "noDocuments": "No documents were handed over.",
+      "warranty": "Warranty",
+      "warrantyMonths": "{{n}} months",
+      "warrantyLegal": "As provided by law",
+      "remarks": "Client's remarks",
+      "noRemarks": "No objections.",
+      "signatures": "Signatures",
+      "providerSigned": "You (Contractor): signed on {{date}}",
+      "providerMissing": "You (Contractor): not signed yet — you sign when sending",
+      "signingSent": "Link sent to {{email}} on {{date}}. The client has not signed yet.",
+      "signingOpened": "The client opened the link.",
+      "signedOnline": "Signed online by {{name}} on {{date}}.",
+      "signedPaper": "Signed on paper on {{date}}.",
+      "canceled": "The certificate was canceled.",
+      "close": "Close"
+    },
+    "send": {
+      "title": "Send to the client for signature",
+      "intro": "The client gets a link by email and signs on a phone or computer, without an account. Once signed, you both receive the signed PDF.",
+      "email": "Client's email",
+      "submit": "Send",
+      "sending": "Sending...",
+      "sentTitle": "The certificate has been sent",
+      "sentText": "We sent certificate {{number}} to {{email}}. When the client signs, you both receive the signed PDF by email.",
+      "failedTitle": "The certificate was not sent",
+      "failedText": "The email could not be sent. Check the address and try again.",
+      "errorEmail": "Enter a valid email address.",
+      "close": "Close"
+    },
+    "paper": {
+      "title": "Signed on paper?",
+      "text": "Confirm only if you printed the certificate and you both signed it. Keep the signed original.",
+      "yes": "Yes, it is signed",
+      "done": "The certificate is marked as signed on paper."
+    },
+    "cancelConfirm": {
+      "title": "Cancel the certificate?",
+      "text": "The link sent to the client stops working. The certificate stays in the list, as canceled.",
+      "yes": "Yes, cancel"
+    },
+    "deleteConfirm": {
+      "title": "Delete the certificate?",
+      "text": "The draft is deleted permanently.",
+      "yes": "Yes, delete"
+    },
+    "resent": "The signed PDF has been emailed again to both parties.",
+    "actionFailed": "The action failed. Try again.",
+    "notEditable": "A signed or canceled certificate can no longer be changed.",
+    "providerSign": {
+      "title": "Sign the certificate before sending",
+      "intro": "The client receives certificate {{number}} already signed by you, as Contractor. Check the document, then sign.",
+      "viewPdf": "View the certificate (PDF)",
+      "nameLabel": "Signer's name",
+      "savedLabel": "Your saved signature",
+      "redraw": "Draw another signature",
+      "drawLabel": "Your signature",
+      "drawHint": "Sign here with the mouse or your finger",
+      "clear": "Clear",
+      "save": "Save the signature for future documents",
+      "cancel": "Cancel",
+      "submit": "Sign as Contractor",
+      "signing": "Signing…",
+      "signedToast": "The certificate is signed by you.",
+      "errorName": "Enter the signer's name.",
+      "errorSignature": "Draw your signature in the box.",
+      "errorLocked": "The certificate is already signed or canceled; the signature can no longer change.",
+      "errorInvalid": "The signature or name is not valid. Draw again and retry.",
+      "errorGeneric": "The certificate could not be signed. Try again."
     }
   }
 }

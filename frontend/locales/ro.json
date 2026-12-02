@@ -182,7 +182,7 @@
     "quotes": "Oferte Propuse",
     "acceptedQuotes": "Oferte Acceptate",
     "invoices": "Facturi",
-    "materials": "Materiale",
+    "materials": "Materiale Lucrări",
     "reports": "Rapoarte",
     "controlPanel": "Panou de Control",
     "practicalGuide": "Ghid Practic",
@@ -196,7 +196,10 @@
     "proPlan": "PLAN PRO",
     "contracts": "Contracte",
     "sentQuotes": "Oferte Trimise",
-    "estimatedMaterials": "Materiale Estimate"
+    "estimatedMaterials": "Materiale Estimate",
+    "handovers": "Predare Lucrări",
+    "efactura": "e-Factura",
+    "registers": "Registre"
   },
   "header": {
     "accountSettings": "Date cont / Setări",
@@ -432,7 +435,7 @@
       "saveFailed": "Nu s-au putut salva datele.",
       "nameRequired": "Numele firmei este obligatoriu.",
       "sectionDocuments": "Documente: țară, monedă și TVA",
-      "countrySuggestionHint": "Alegerea țării completează moneda, cota TVA și limba documentelor. Sunt doar sugestii: le poți schimba.",
+      "countrySuggestionHint": "Țara aleasă la adresă completează moneda, cota TVA și limba documentelor. Sunt doar sugestii: le poți schimba.",
       "countryCode": "Țara firmei",
       "chooseCountry": "— Alege țara —",
       "documentLanguage": "Limba documentelor",
@@ -446,12 +449,18 @@
       "bic": "BIC / SWIFT",
       "bankAccountNumber": "Număr de cont",
       "bankRoutingCode": "Cod bancă",
-      "currencyChangedInfo": "Documentele existente își păstrează moneda. Doar ofertele și contractele noi o folosesc pe cea nouă.",
+      "currencyChangedInfo": "Documentele existente își vor păstra moneda inițială; doar ofertele și contractele noi vor folosi noua monedă.",
       "invalidCountry": "Țara aleasă nu este în listă.",
       "invalidCurrency": "Moneda aleasă nu este în listă.",
       "invalidVatRate": "Cota TVA trebuie să fie între 0 și 100.",
       "invalidLanguage": "Limba documentelor nu este în listă.",
-      "invalidBic": "Codul BIC / SWIFT are 8 sau 11 caractere."
+      "invalidBic": "Codul BIC / SWIFT are 8 sau 11 caractere.",
+      "countyHint": "Cerut de ANAF pe factură (e-Factura).",
+      "euVatCode": "Cod TVA intracomunitar (art. 317)",
+      "euVatCodeInvalid": "Scrie codul cu RO în față, ex. RO12345678.",
+      "euVatCodeHint": "Doar pentru facturile către firme din alte țări UE (taxare inversă).",
+      "currencyChangedTitle": "Moneda s-a schimbat",
+      "currencyChangedNote": "Notă: schimbarea monedei va avea efect doar după salvarea paginii curente."
     },
     "privacy": {
       "title": "Confidențialitate",
@@ -729,7 +738,23 @@
       "contractSent": "Contracte trimise sau semnate",
       "customContractSent": "Contracte personalizate trimise sau semnate",
       "workActivity": "Lucrări începute sau finalizate",
-      "shared": "Documente legate și de alt client"
+      "shared": "Documente legate și de alt client",
+      "handoverSent": "Procese-verbale de predare trimise sau semnate"
+    },
+    "ro": {
+      "street": "Adresa (stradă, număr)",
+      "streetPlaceholder": "ex. Str. Lungă nr. 5, bl. 2, ap. 3",
+      "locality": "Localitatea",
+      "localityPlaceholder": "ex. Brașov",
+      "county": "Județul",
+      "countyPlaceholder": "Alege județul...",
+      "cui": "CUI (doar pentru firme)",
+      "cnp": "CNP (opțional)",
+      "invalidCnp": "CNP-ul nu este valid. Verifică cifrele.",
+      "invalidCounty": "Alege județul din listă.",
+      "hint": "Pentru factura trimisă la ANAF. CNP-ul nu e obligatoriu: dacă clientul nu-l dă, factura pleacă fără el.",
+      "country": "Țara",
+      "euVat": "Cod TVA al firmei (ex. DE123456789)"
     }
   },
   "work": {
@@ -977,7 +1002,8 @@
       "issueDate": "Data Emiterii",
       "validUntil": "Valabilitate",
       "totalNet": "Total Net",
-      "totalGross": "Total Brut"
+      "totalGross": "Total Brut",
+      "quoteDate": "Data Ofertării"
     },
     "loadingList": "Se încarcă ofertele...",
     "generateQuote": "Ofertă Nouă",
@@ -1170,7 +1196,10 @@
       "trashEstimateTitle": "Ștergi oferta estimată {{name}}?",
       "trashTitle": "Ștergi oferta {{name}}?",
       "trashed": "Oferta a fost mutată în Oferte Șterse."
-    }
+    },
+    "invoiceCreatedTitle": "Factura a fost creată",
+    "invoiceCreatedText": "Factura {{number}} a fost creată cu succes. Vei fi direcționat către pagina Facturi, unde o găsești evidențiată.",
+    "viewInvoiceAction": "Vezi Factura"
   },
   "acceptedQuotes": {
     "loadingList": "Se încarcă ofertele acceptate...",
@@ -1302,6 +1331,40 @@
       "loadError": "Eroare la încărcarea listei.",
       "blockedTitle": "{{name}} nu poate fi ștearsă definitiv",
       "blockedHint": "O factură emisă rămâne ca dovadă fiscală, cu PDF-ul ei. O poți păstra aici, în Facturi Șterse, sau în arhivă."
+    },
+    "datesOnSend": "Se completează când factura trece în Emisă.",
+    "paymentDraftTitle": "Factura este în Schiță",
+    "paymentDraftText": "Pe factura {{number}} nu se pot înregistra plăți cât timp e în Schiță. Trece-o întâi în Emisă, din butonul Editează.",
+    "sendDraftTitle": "Factura este în Schiță",
+    "sendDraftText": "Factura {{number}} nu se poate trimite clientului cât timp e în Schiță. Trece-o întâi în Emisă, din butonul Editează.",
+    "issue": {
+      "title": "Emiterea facturii înseamnă trimiterea ei către client",
+      "paper": "Predată pe hârtie",
+      "paperHint": "Factura pleacă pe adresa ta de email, ca dovadă, împreună cu nota.",
+      "email": "Email client",
+      "emailInvalid": "Scrie o adresă de email validă (ex. nume@firma.ro).",
+      "note": "Notă",
+      "noteRequired": "La factura predată pe hârtie scrie o notă (ex. „Predată personal clientului”).",
+      "noteHint": "Nota apare în email și rămâne pe factură.",
+      "button": "Emite și trimite",
+      "dateLabel": "Data facturii",
+      "today": "azi",
+      "anafLabel": "Termen ANAF (e-Factura)",
+      "anafValue": "{{date}} ({{days}} zile lucrătoare)",
+      "foreignLabel": "e-Factura",
+      "foreignValue": "Nu intră (client din altă țară UE)",
+      "d390Label": "Declarația 390 (VIES)",
+      "d390Value": "nu uita să o depui până la {{date}}",
+      "sending": "Se trimite…",
+      "doneTitle": "Factura a fost emisă",
+      "doneText": "Factura {{number}} a plecat la {{email}}. Data facturii: {{date}}.",
+      "doneAnaf": "Notă: urmează e-Factura — trimite-o la ANAF până la {{date}}.",
+      "doneD390": "Notă: nu uita să depui Declarația 390 (VIES) până la {{date}}.",
+      "failTitle": "Factura nu a fost emisă",
+      "failText": "Emailul către {{email}} nu a putut fi trimis, așa că factura a rămas în Schiță, fără dată. Verifică adresa și încearcă din nou.",
+      "anafDeadlineTop": "Data limită ANAF",
+      "d390DeadlineTop": "Data limită Declarația 390",
+      "noVat": "Firma nu e plătitoare de TVA (Setări → Date Firmă)."
     }
   },
   "materials": {
@@ -1410,7 +1473,8 @@
       "purgeOnlyRecord": "Se șterge doar acest material; nimic altceva nu depinde de el.",
       "blockedTitle": "{{name}} nu poate fi șters definitiv",
       "blockedHint": "Îl poți păstra aici, în Materiale Șterse, sau în arhivă."
-    }
+    },
+    "tabLabel": "Materiale"
   },
   "electricalWorkTypes": {
     "newInstallation": "Instalație electrică nouă",
@@ -3871,5 +3935,249 @@
       "failTitle": "Raportul nu a putut fi trimis",
       "failText": "Verifică adresa și conexiunea, apoi încearcă din nou."
     }
+  },
+  "handovers": {
+    "pageTitle": "Predare Lucrări",
+    "add": "Predare nouă",
+    "searchPlaceholder": "Caută după număr, lucrare sau client...",
+    "statusAll": "Toate statusurile",
+    "info": "Procesul-verbal e dovada că ai predat lucrarea și că clientul a primit-o. Ce documente predai decizi tu, ca electrician.",
+    "empty": "Nu ai încă nicio predare. Când termini o lucrare, fă aici procesul-verbal de predare.",
+    "table": {
+      "number": "Nr.",
+      "work": "Lucrare",
+      "client": "Client",
+      "date": "Data",
+      "status": "Status",
+      "actions": "Acțiuni"
+    },
+    "status": {
+      "draft": "Schiță",
+      "sent": "Trimis spre semnare",
+      "signed_online": "Semnat online",
+      "signed_paper": "Semnat pe hârtie",
+      "canceled": "Anulat"
+    },
+    "actions": {
+      "edit": "Editează",
+      "view": "Vizualizează",
+      "pdf": "Descarcă PDF",
+      "send": "Trimite clientului spre semnare",
+      "paper": "Semnat pe hârtie",
+      "cancel": "Anulează procesul-verbal",
+      "delete": "Șterge",
+      "resend": "Retrimite PDF-ul semnat"
+    },
+    "form": {
+      "titleNew": "Predare nouă",
+      "titleEdit": "Editează predarea",
+      "work": "Lucrarea",
+      "workPlaceholder": "Alege lucrarea...",
+      "noWork": "Nu ai nicio lucrare cu client. Adaugă întâi o lucrare.",
+      "addWork": "Adaugă o lucrare",
+      "alreadyHandover": "are deja proces-verbal",
+      "date": "Data predării",
+      "executed": "Ce s-a executat",
+      "executedHint": "Completat din oferta acceptată a lucrării. Poți modifica.",
+      "documents": "Documente predate",
+      "documentsHint": "Bifează doar ce predai efectiv clientului.",
+      "otherDocs": "Alte documente (câte unul pe rând)",
+      "warranty": "Garanție (luni)",
+      "warrantyHint": "0 = garanția prevăzută de lege",
+      "remarks": "Observațiile clientului",
+      "remarksPlaceholder": "Fără obiecții.",
+      "save": "Salvează",
+      "cancel": "Anulează",
+      "saved": "Procesul-verbal a fost salvat.",
+      "editResets": "Procesul-verbal a fost deja trimis. Dacă îl modifici, linkul trimis nu mai e valabil și îl semnezi din nou.",
+      "errorWork": "Alege lucrarea.",
+      "errorGeneric": "Procesul-verbal nu a putut fi salvat. Reîncearcă."
+    },
+    "docs": {
+      "schema": "Schema electrică a instalației",
+      "earthReport": "Buletinul de măsurare a prizei de pământ",
+      "insulationReport": "Buletinul de măsurare a rezistenței de izolație",
+      "conformity": "Declarația de conformitate",
+      "warrantyCert": "Certificatul de garanție",
+      "manuals": "Instrucțiunile de utilizare a echipamentelor"
+    },
+    "view": {
+      "title": "Procesul-verbal {{number}}",
+      "executed": "Ce s-a executat",
+      "documents": "Documente predate",
+      "noDocuments": "Nu s-au predat documente.",
+      "warranty": "Garanție",
+      "warrantyMonths": "{{n}} luni",
+      "warrantyLegal": "Conform legii",
+      "remarks": "Observațiile clientului",
+      "noRemarks": "Fără obiecții.",
+      "signatures": "Semnături",
+      "providerSigned": "Tu (Prestator): semnat pe {{date}}",
+      "providerMissing": "Tu (Prestator): încă nesemnat — semnezi la trimitere",
+      "signingSent": "Link trimis la {{email}} pe {{date}}. Clientul încă nu a semnat.",
+      "signingOpened": "Clientul a deschis linkul.",
+      "signedOnline": "Semnat online de {{name}} pe {{date}}.",
+      "signedPaper": "Semnat pe hârtie pe {{date}}.",
+      "canceled": "Procesul-verbal a fost anulat.",
+      "close": "Închide"
+    },
+    "send": {
+      "title": "Trimite clientului spre semnare",
+      "intro": "Clientul primește un link pe email și semnează pe telefon sau calculator, fără cont. După semnare, primiți amândoi PDF-ul semnat.",
+      "email": "Emailul clientului",
+      "submit": "Trimite",
+      "sending": "Se trimite...",
+      "sentTitle": "Procesul-verbal a fost trimis",
+      "sentText": "Am trimis procesul-verbal {{number}} la {{email}}. Când clientul semnează, primiți amândoi PDF-ul semnat pe email.",
+      "failedTitle": "Procesul-verbal nu a plecat",
+      "failedText": "Emailul nu a putut fi trimis. Verifică adresa și încearcă din nou.",
+      "errorEmail": "Scrie o adresă de email validă.",
+      "close": "Închide"
+    },
+    "paper": {
+      "title": "Semnat pe hârtie?",
+      "text": "Confirmă doar dacă ai printat procesul-verbal și l-ați semnat amândoi. Păstrează originalul semnat.",
+      "yes": "Da, e semnat",
+      "done": "Procesul-verbal e marcat ca semnat pe hârtie."
+    },
+    "cancelConfirm": {
+      "title": "Anulezi procesul-verbal?",
+      "text": "Linkul trimis clientului nu mai e valabil. Procesul-verbal rămâne în listă, ca anulat.",
+      "yes": "Da, anulează"
+    },
+    "deleteConfirm": {
+      "title": "Ștergi procesul-verbal?",
+      "text": "Schița se șterge definitiv.",
+      "yes": "Da, șterge"
+    },
+    "resent": "PDF-ul semnat a fost retrimis pe email ambelor părți.",
+    "actionFailed": "Acțiunea nu a reușit. Încearcă din nou.",
+    "notEditable": "Procesul-verbal semnat sau anulat nu se mai modifică.",
+    "providerSign": {
+      "title": "Semnează procesul-verbal înainte de trimitere",
+      "intro": "Clientul primește procesul-verbal {{number}} deja semnat de tine, ca Prestator. Verifică documentul, apoi semnează.",
+      "viewPdf": "Vezi procesul-verbal (PDF)",
+      "nameLabel": "Numele semnatarului",
+      "savedLabel": "Semnătura ta salvată",
+      "redraw": "Desenează altă semnătură",
+      "drawLabel": "Semnătura ta",
+      "drawHint": "Semnează aici cu mouse-ul sau cu degetul",
+      "clear": "Șterge",
+      "save": "Salvează semnătura pentru documentele viitoare",
+      "cancel": "Anulează",
+      "submit": "Semnează ca Prestator",
+      "signing": "Se semnează…",
+      "signedToast": "Procesul-verbal e semnat de tine.",
+      "errorName": "Scrie numele semnatarului.",
+      "errorSignature": "Desenează semnătura în chenar.",
+      "errorLocked": "Procesul-verbal e deja semnat sau anulat; semnătura nu se mai poate schimba.",
+      "errorInvalid": "Semnătura sau numele nu sunt valide. Desenează din nou și reîncearcă.",
+      "errorGeneric": "Procesul-verbal nu a putut fi semnat. Reîncearcă."
+    }
+  },
+  "efactura": {
+    "info": "Fiecare factură emisă trebuie trimisă la ANAF în 5 zile lucrătoare. Aici vezi ce lipsește, descarci fișierul XML și îl verifici la ANAF.",
+    "onlyRomanian": "Modulul e-Factura e pentru firmele din România și se folosește cu aplicația în limba română.",
+    "nextStep": "Pasul următor: trimiterea automată la ANAF, după ce conectezi contul cu certificatul digital.",
+    "table": {
+      "invoice": "Factura",
+      "client": "Client",
+      "issued": "Emisă",
+      "deadline": "Termen ANAF",
+      "status": "Stare",
+      "actions": "Acțiuni"
+    },
+    "actions": {
+      "check": "Verifică",
+      "xml": "Descarcă XML",
+      "validate": "Verifică la ANAF",
+      "view": "Vizualizează"
+    },
+    "status": {
+      "ready": "Pregătită",
+      "missing": "Lipsesc date ({{n}})",
+      "foreign": "Client din străinătate — nu intră în e-Factura"
+    },
+    "daysLeft": "{{n}} zile lucrătoare",
+    "daysLate": "depășit cu {{n}} zile lucrătoare",
+    "daysToday": "termenul e azi",
+    "empty": "Nu ai încă facturi emise.",
+    "loadFailed": "Lista nu s-a putut încărca. Reîncearcă.",
+    "checkTitle": "Factura {{number}} pentru ANAF",
+    "readyTitle": "Datele sunt complete.",
+    "readyText": "Poți descărca fișierul XML sau îl poți verifica acum la ANAF (validatorul oficial).",
+    "missingIntro": "Completează mai întâi ce lipsește. Apoi revino aici.",
+    "validating": "Se verifică la ANAF...",
+    "validTitle": "ANAF: fișierul e corect.",
+    "validText": "Validatorul oficial ANAF a acceptat factura. Poate fi încărcată în e-Factura.",
+    "manualUpload": "Încarcă manual pe site-ul ANAF",
+    "manualTitle": "Cum o încarci pe site-ul ANAF:",
+    "manualStep1": "Apasă butonul de mai jos: fișierul XML se descarcă și se deschide anaf.ro.",
+    "manualStep2": "Pe anaf.ro apasă „Autentificare RO e-Factura” și intră cu certificatul digital (tokenul).",
+    "manualStep3": "Meniul „Factura electronică” → „Trimitere factură” → alegi fișierul descărcat → „Transmitere XML Factură”.",
+    "manualStep4": "Notează „Indexul de încărcare” pe care ți-l dă ANAF (dovada trimiterii).",
+    "invalidTitle": "ANAF a găsit probleme în fișier:",
+    "unreachable": "Serverul ANAF nu a răspuns. Încearcă din nou peste câteva minute.",
+    "xmlFailed": "Fișierul XML nu s-a putut descărca.",
+    "where": {
+      "company": "Firma ta",
+      "client": "Clientul",
+      "invoice": "Factura"
+    },
+    "whereLink": {
+      "company": "Deschide Date Firmă",
+      "client": "Deschide Clienți",
+      "invoice": "Deschide Facturi"
+    },
+    "problems": {
+      "COMPANY_NAME_MISSING": "Lipsește numele firmei.",
+      "COMPANY_CUI_MISSING": "Lipsește CUI-ul firmei tale.",
+      "COMPANY_NOT_ROMANIAN": "Firma ta nu are țara România în Date Firmă.",
+      "CLIENT_NAME_MISSING": "Lipsește numele clientului.",
+      "ADDRESS_MISSING": "Lipsește strada (adresa completă, nu doar orașul).",
+      "CITY_MISSING": "Lipsește localitatea.",
+      "COUNTY_MISSING": "Lipsește județul.",
+      "BUCHAREST_SECTOR": "În București, localitatea trebuie să fie sectorul (ex. „Sector 3”).",
+      "INVOICE_NUMBER_MISSING": "Factura nu are număr.",
+      "INVOICE_DATE_MISSING": "Factura nu are data emiterii.",
+      "INVOICE_NOT_ISSUED": "Factura e încă Schiță.",
+      "VAT_ON_NON_VAT_INVOICE": "Factura are TVA, dar firma ta nu e plătitoare de TVA.",
+      "INVOICE_NO_LINES": "Factura nu are nicio linie.",
+      "UNIT_UNKNOWN": "O unitate de măsură nu are cod ANAF: {{units}}.",
+      "ADDRESS_TOO_LONG": "Strada e prea lungă pentru ANAF (maximum 150 de caractere).",
+      "CITY_TOO_LONG": "Localitatea e prea lungă pentru ANAF (maximum 50 de caractere).",
+      "NAME_TOO_LONG": "Numele e prea lung pentru ANAF (maximum 200 de caractere).",
+      "INVOICE_NUMBER_INVALID": "Numărul facturii trebuie să aibă cel mult 30 de caractere și cel puțin o cifră.",
+      "FOREIGN_CURRENCY_VAT": "Factura e în {{currency}} și are TVA: ANAF cere TVA-ul și în lei, la cursul zilei. Aplicația nu face încă asta — emite factura în lei sau întreabă contabilul."
+    },
+    "view": {
+      "title": "Factura {{number}}, așa cum o primește ANAF",
+      "notReady": "Lipsesc date: așa, ANAF ar respinge factura. Vezi „Verifică”.",
+      "invoice": "FACTURĂ",
+      "issued": "Data emiterii",
+      "due": "Scadența",
+      "currency": "Moneda",
+      "seller": "Furnizor",
+      "buyer": "Cumpărător",
+      "vatId": "Cod TVA",
+      "cui": "CUI / CNP",
+      "item": "Denumire",
+      "qty": "Cant.",
+      "unit": "UM",
+      "price": "Preț unitar",
+      "total": "Valoare",
+      "discount": "Discount",
+      "net": "Total fără TVA",
+      "noVat": "TVA neaplicat (neplătitor de TVA)",
+      "vat": "TVA {{rate}}%",
+      "payable": "Total de plată",
+      "source": "Formularul e citit din fișierul XML pentru ANAF. Ca să schimbi ceva, corectează la sursă cu butoanele de jos, apoi revino aici.",
+      "failed": "Factura nu s-a putut afișa. Reîncearcă.",
+      "fixInvoice": "Corectează factura",
+      "fixClient": "Corectează clientul",
+      "fixCompany": "Corectează datele firmei",
+      "reverseCharge": "TVA: taxare inversă (o plătește clientul, în țara lui)"
+    },
+    "foreignHint": "Clientul e din altă țară: factura nu se trimite în RO e-Factura. Pentru firmele din UE, declari operațiunea în D390."
   }
 }

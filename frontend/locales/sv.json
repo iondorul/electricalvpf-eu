@@ -421,7 +421,7 @@
     "quotes": "Offerter",
     "acceptedQuotes": "Accepterade offerter",
     "invoices": "Fakturor",
-    "materials": "Material",
+    "materials": "Arbetsmaterial",
     "reports": "Rapporter",
     "settings": "Inställningar",
     "leads": "Potentiella kunder",
@@ -432,7 +432,8 @@
     "proPlan": "PRO-PLAN",
     "contracts": "Kontrakt",
     "sentQuotes": "Skickade offerter",
-    "estimatedMaterials": "Uppskattat material"
+    "estimatedMaterials": "Uppskattat material",
+    "handovers": "Överlämnande"
   },
   "header": {
     "accountSettings": "Konto / Inställningar",
@@ -1668,7 +1669,7 @@
       "saveFailed": "Det gick inte att spara uppgifterna.",
       "nameRequired": "Företagsnamnet är obligatoriskt.",
       "sectionDocuments": "Dokument: land, valuta och moms",
-      "countrySuggestionHint": "Valet av land fyller i valuta, momssats och dokumentspråk. Det är bara förslag: du kan ändra dem.",
+      "countrySuggestionHint": "Landet i adressen fyller i valuta, momssats och dokumentspråk. Det är bara förslag: du kan ändra dem.",
       "countryCode": "Företagets land",
       "chooseCountry": "— Välj land —",
       "documentLanguage": "Dokumentspråk",
@@ -1682,12 +1683,14 @@
       "bic": "BIC / SWIFT",
       "bankAccountNumber": "Kontonummer",
       "bankRoutingCode": "Bankkod",
-      "currencyChangedInfo": "Befintliga dokument behåller sin valuta. Bara nya offerter och avtal använder den nya.",
+      "currencyChangedInfo": "Befintliga dokument behåller sin ursprungliga valuta; bara nya offerter och kontrakt kommer att använda den nya valutan.",
       "invalidCountry": "Det valda landet finns inte i listan.",
       "invalidCurrency": "Den valda valutan finns inte i listan.",
       "invalidVatRate": "Momssatsen måste vara mellan 0 och 100.",
       "invalidLanguage": "Dokumentspråket finns inte i listan.",
-      "invalidBic": "BIC / SWIFT-koden har 8 eller 11 tecken."
+      "invalidBic": "BIC / SWIFT-koden har 8 eller 11 tecken.",
+      "currencyChangedTitle": "Valutan har ändrats",
+      "currencyChangedNote": "Obs: valutabytet gäller först när du sparar den aktuella sidan."
     },
     "privacy": {
       "title": "Integritet",
@@ -1968,7 +1971,8 @@
       "issueDate": "Utfärdad",
       "validUntil": "Giltig till",
       "totalNet": "Summa exkl. moms",
-      "totalGross": "Summa inkl. moms"
+      "totalGross": "Summa inkl. moms",
+      "quoteDate": "Offertdatum"
     },
     "loadingList": "Laddar offerter...",
     "generateQuote": "Ny offert",
@@ -2161,7 +2165,10 @@
       "trashEstimateTitle": "Ta bort kostnadsberäkningen {{name}}?",
       "trashTitle": "Ta bort offerten {{name}}?",
       "trashed": "Offerten har flyttats till Borttagna Offerter."
-    }
+    },
+    "invoiceCreatedTitle": "Fakturan har skapats",
+    "invoiceCreatedText": "Faktura {{number}} har skapats. Du skickas till sidan Fakturor, där den är markerad.",
+    "viewInvoiceAction": "Se faktura"
   },
   "acceptedQuotes": {
     "loadingList": "Laddar accepterade offerter...",
@@ -2293,6 +2300,40 @@
       "loadError": "Fel vid inläsning av listan.",
       "blockedTitle": "{{name}} kan inte tas bort permanent",
       "blockedHint": "En utfärdad faktura sparas som skattemässigt bevis, med sin PDF. Du kan behålla den här, i Borttagna Fakturor, eller i arkivet."
+    },
+    "datesOnSend": "Fylls i när fakturan ändras till Utfärdad.",
+    "paymentDraftTitle": "Fakturan är ett utkast",
+    "paymentDraftText": "Inga betalningar kan registreras på faktura {{number}} så länge den är ett utkast. Ändra den först till Utfärdad med knappen Redigera.",
+    "sendDraftTitle": "Fakturan är ett utkast",
+    "sendDraftText": "Faktura {{number}} kan inte skickas till kunden så länge den är ett utkast. Ändra den först till Utfärdad med knappen Redigera.",
+    "issue": {
+      "title": "Att utfärda fakturan betyder att skicka den till kunden",
+      "paper": "Överlämnad på papper",
+      "paperHint": "Fakturan skickas till din egen e-postadress, som bevis, tillsammans med anteckningen.",
+      "email": "Kundens e-post",
+      "emailInvalid": "Skriv en giltig e-postadress (t.ex. namn@foretag.se).",
+      "note": "Anteckning",
+      "noteRequired": "För en faktura som överlämnats på papper, skriv en anteckning (t.ex. ”Överlämnad personligen till kunden”).",
+      "noteHint": "Anteckningen visas i e-posten och finns kvar på fakturan.",
+      "button": "Utfärda och skicka",
+      "dateLabel": "Fakturadatum",
+      "today": "i dag",
+      "anafLabel": "ANAF-frist (e-Factura)",
+      "anafValue": "{{date}} ({{days}} arbetsdagar)",
+      "foreignLabel": "e-Factura",
+      "foreignValue": "Ingår inte (kund från ett annat EU-land)",
+      "d390Label": "Deklaration 390 (VIES)",
+      "d390Value": "kom ihåg att lämna in den senast {{date}}",
+      "sending": "Skickar…",
+      "doneTitle": "Fakturan har utfärdats",
+      "doneText": "Faktura {{number}} skickades till {{email}}. Fakturadatum: {{date}}.",
+      "doneAnaf": "Obs: nästa steg är e-Factura — skicka den till ANAF senast {{date}}.",
+      "doneD390": "Obs: kom ihåg att lämna in deklaration 390 (VIES) senast {{date}}.",
+      "failTitle": "Fakturan utfärdades inte",
+      "failText": "E-posten till {{email}} kunde inte skickas, så fakturan förblev ett utkast, utan datum. Kontrollera adressen och försök igen.",
+      "anafDeadlineTop": "ANAF-frist",
+      "d390DeadlineTop": "Frist för deklaration 390",
+      "noVat": "Företaget är inte momsregistrerat (Inställningar → Företagsuppgifter)."
     }
   },
   "helpContact": {
@@ -2481,7 +2522,8 @@
       "purgeOnlyRecord": "Bara det här materialet tas bort; inget annat är beroende av det.",
       "blockedTitle": "{{name}} kan inte tas bort permanent",
       "blockedHint": "Du kan behålla det här, i Borttaget Material, eller i arkivet."
-    }
+    },
+    "tabLabel": "Material"
   },
   "clients": {
     "detailsTitle": "Kunddetaljer: {{name}}",
@@ -2594,7 +2636,8 @@
       "contractSent": "Skickade eller signerade avtal",
       "customContractSent": "Skickade eller signerade egna avtal",
       "workActivity": "Påbörjade eller avslutade arbeten",
-      "shared": "Dokument som också hör till en annan kund"
+      "shared": "Dokument som också hör till en annan kund",
+      "handoverSent": "Överlämnandeprotokoll skickade eller signerade"
     }
   },
   "jobStatus": {
@@ -3156,6 +3199,145 @@
       "sentText": "Protokoll {{no}} har skickats till {{to}} med PDF bifogad. Om kunden svarar kommer meddelandet till ditt företags e-post.",
       "failTitle": "Protokollet kunde inte skickas",
       "failText": "Kontrollera adressen och anslutningen och försök igen."
+    }
+  },
+  "handovers": {
+    "pageTitle": "Överlämnande",
+    "add": "Nytt överlämnande",
+    "searchPlaceholder": "Sök på nummer, arbete eller kund...",
+    "statusAll": "Alla statusar",
+    "info": "Överlämnandeprotokollet bevisar att du har lämnat över arbetet och att kunden har tagit emot det. Du bestämmer, som elektriker, vilka dokument du lämnar över.",
+    "empty": "Inga överlämnanden ännu. När du är klar med ett jobb gör du överlämnandeprotokollet här.",
+    "table": {
+      "number": "Nr",
+      "work": "Arbete",
+      "client": "Kund",
+      "date": "Datum",
+      "status": "Status",
+      "actions": "Åtgärder"
+    },
+    "status": {
+      "draft": "Utkast",
+      "sent": "Skickat för signering",
+      "signed_online": "Signerat digitalt",
+      "signed_paper": "Signerat på papper",
+      "canceled": "Annullerat"
+    },
+    "actions": {
+      "edit": "Redigera",
+      "view": "Visa",
+      "pdf": "Ladda ner PDF",
+      "send": "Skicka till kunden för signering",
+      "paper": "Signerat på papper",
+      "cancel": "Annullera protokollet",
+      "delete": "Ta bort",
+      "resend": "Skicka den signerade PDF:en igen"
+    },
+    "form": {
+      "titleNew": "Nytt överlämnande",
+      "titleEdit": "Redigera överlämnande",
+      "work": "Arbete",
+      "workPlaceholder": "Välj arbetet...",
+      "noWork": "Du har inget arbete med en kund. Lägg till ett arbete först.",
+      "addWork": "Lägg till ett arbete",
+      "alreadyHandover": "har redan ett protokoll",
+      "date": "Överlämnandedatum",
+      "executed": "Utfört arbete",
+      "executedHint": "Ifyllt från den accepterade offerten. Du kan ändra det.",
+      "documents": "Överlämnade dokument",
+      "documentsHint": "Kryssa bara i det du faktiskt lämnar över till kunden.",
+      "otherDocs": "Andra dokument (ett per rad)",
+      "warranty": "Garanti (månader)",
+      "warrantyHint": "0 = garantin enligt lag",
+      "remarks": "Kundens anmärkningar",
+      "remarksPlaceholder": "Inga anmärkningar.",
+      "save": "Spara",
+      "cancel": "Avbryt",
+      "saved": "Överlämnandeprotokollet har sparats.",
+      "editResets": "Protokollet har redan skickats. Om du ändrar det slutar den skickade länken att gälla och du signerar igen.",
+      "errorWork": "Välj arbetet.",
+      "errorGeneric": "Protokollet kunde inte sparas. Försök igen."
+    },
+    "docs": {
+      "schema": "Elschema för installationen",
+      "earthReport": "Mätprotokoll för jordtag",
+      "insulationReport": "Mätprotokoll för isolationsresistans",
+      "conformity": "Försäkran om överensstämmelse",
+      "warrantyCert": "Garantibevis",
+      "manuals": "Bruksanvisningar för utrustningen"
+    },
+    "view": {
+      "title": "Överlämnandeprotokoll {{number}}",
+      "executed": "Utfört arbete",
+      "documents": "Överlämnade dokument",
+      "noDocuments": "Inga dokument överlämnades.",
+      "warranty": "Garanti",
+      "warrantyMonths": "{{n}} månader",
+      "warrantyLegal": "Enligt lag",
+      "remarks": "Kundens anmärkningar",
+      "noRemarks": "Inga anmärkningar.",
+      "signatures": "Underskrifter",
+      "providerSigned": "Du (Entreprenör): signerat {{date}}",
+      "providerMissing": "Du (Entreprenör): inte signerat ännu — du signerar när du skickar",
+      "signingSent": "Länk skickad till {{email}} {{date}}. Kunden har inte signerat ännu.",
+      "signingOpened": "Kunden har öppnat länken.",
+      "signedOnline": "Signerat digitalt av {{name}} {{date}}.",
+      "signedPaper": "Signerat på papper {{date}}.",
+      "canceled": "Protokollet har annullerats.",
+      "close": "Stäng"
+    },
+    "send": {
+      "title": "Skicka till kunden för signering",
+      "intro": "Kunden får en länk via e-post och signerar på telefon eller dator, utan konto. Efter signeringen får ni båda den signerade PDF:en.",
+      "email": "Kundens e-post",
+      "submit": "Skicka",
+      "sending": "Skickar...",
+      "sentTitle": "Protokollet har skickats",
+      "sentText": "Vi skickade protokoll {{number}} till {{email}}. När kunden signerar får ni båda den signerade PDF:en via e-post.",
+      "failedTitle": "Protokollet skickades inte",
+      "failedText": "E-postmeddelandet kunde inte skickas. Kontrollera adressen och försök igen.",
+      "errorEmail": "Ange en giltig e-postadress.",
+      "close": "Stäng"
+    },
+    "paper": {
+      "title": "Signerat på papper?",
+      "text": "Bekräfta bara om du har skrivit ut protokollet och ni båda har signerat det. Spara originalet.",
+      "yes": "Ja, det är signerat",
+      "done": "Protokollet är markerat som signerat på papper."
+    },
+    "cancelConfirm": {
+      "title": "Annullera protokollet?",
+      "text": "Länken som skickats till kunden slutar fungera. Protokollet ligger kvar i listan som annullerat.",
+      "yes": "Ja, annullera"
+    },
+    "deleteConfirm": {
+      "title": "Ta bort protokollet?",
+      "text": "Utkastet tas bort permanent.",
+      "yes": "Ja, ta bort"
+    },
+    "resent": "Den signerade PDF:en har skickats igen till båda parter.",
+    "actionFailed": "Åtgärden misslyckades. Försök igen.",
+    "notEditable": "Ett signerat eller annullerat protokoll kan inte längre ändras.",
+    "providerSign": {
+      "title": "Signera protokollet innan du skickar",
+      "intro": "Kunden får protokoll {{number}} redan signerat av dig, som Entreprenör. Kontrollera dokumentet och signera sedan.",
+      "viewPdf": "Visa protokollet (PDF)",
+      "nameLabel": "Undertecknarens namn",
+      "savedLabel": "Din sparade underskrift",
+      "redraw": "Rita en annan underskrift",
+      "drawLabel": "Din underskrift",
+      "drawHint": "Signera här med musen eller fingret",
+      "clear": "Rensa",
+      "save": "Spara underskriften för framtida dokument",
+      "cancel": "Avbryt",
+      "submit": "Signera som Entreprenör",
+      "signing": "Signerar…",
+      "signedToast": "Protokollet är signerat av dig.",
+      "errorName": "Ange undertecknarens namn.",
+      "errorSignature": "Rita underskriften i rutan.",
+      "errorLocked": "Protokollet är redan signerat eller annullerat; underskriften kan inte längre ändras.",
+      "errorInvalid": "Underskriften eller namnet är inte giltigt. Rita igen och försök på nytt.",
+      "errorGeneric": "Protokollet kunde inte signeras. Försök igen."
     }
   }
 }

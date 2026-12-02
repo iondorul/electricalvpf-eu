@@ -915,7 +915,7 @@ body.mobile-menu-open { overflow: hidden; }
 
 /* Hero Section */
 .hero {
-    padding: 80px 0;
+    padding: 42px 0 80px; /* sus: 80 → 42 px (~1 cm mai sus tot ansamblul, 2 decembrie 2026) */
     background: var(--hero-gradient);
 }
 
@@ -929,7 +929,9 @@ body.mobile-menu-open { overflow: hidden; }
 .hero-content h1 {
     font-size: 1.9rem; /* titlul în română pe 2 rânduri în coloana de 560px, cu rezervă */
     font-weight: 500;
-    margin-bottom: 20px;
+    margin-bottom: -56px; /* subtitlul și tot ce e sub el urcă ~1 cm; titlul rămâne pe loc (coloana e centrată) */
+    position: relative;
+    top: -94px; /* poziția titlului (2 decembrie 2026) */
     line-height: 1.25;
     text-wrap: balance;
 }
@@ -1452,6 +1454,15 @@ a.mockup-body:focus-visible { outline: 2px solid var(--accent-color); outline-of
     margin-top: 32px;
     padding-top: 22px;
     border-top: 1px solid var(--border-color);
+}
+
+/* Rândurile următoare: fără linie deasupra, aproape de primul (2 decembrie 2026). */
+.hero-proof--more { margin-top: 16px; padding-top: 0; border-top: 0; }
+.hero-proof > i { flex: 0 0 22px; width: 22px; text-align: center; }
+
+/* Ecran lat: coloana textului pornește sus (titlul nu mai depinde de înălțimea coloanei). */
+@media (min-width: 969px) {
+    .hero-grid > .hero-content { align-self: start; padding-top: 128px; }
 }
 
 .hero-proof > i {

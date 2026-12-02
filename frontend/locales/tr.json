@@ -219,7 +219,7 @@
     "quotes": "Önerilen Teklifler",
     "acceptedQuotes": "Kabul Edilen Teklifler",
     "invoices": "Faturalar",
-    "materials": "Malzemeler",
+    "materials": "İş Malzemeleri",
     "reports": "Raporlar",
     "settings": "Ayarlar",
     "leads": "Potansiyel Müşteriler",
@@ -231,7 +231,8 @@
     "contracts": "Sözleşmeler",
     "sentQuotes": "Gönderilen Teklifler",
     "controlPanel": "Yönetim Paneli",
-    "estimatedMaterials": "Tahmini Malzemeler"
+    "estimatedMaterials": "Tahmini Malzemeler",
+    "handovers": "İş Teslimi"
   },
   "header": {
     "accountSettings": "Hesap / Ayarlar",
@@ -467,7 +468,7 @@
       "saveFailed": "Bilgiler kaydedilemedi.",
       "nameRequired": "Şirket adı zorunludur.",
       "sectionDocuments": "Belgeler: ülke, para birimi ve KDV",
-      "countrySuggestionHint": "Ülke seçimi para birimini, KDV oranını ve belge dilini doldurur. Bunlar yalnızca önerilerdir: değiştirebilirsiniz.",
+      "countrySuggestionHint": "Adreste seçilen ülke para birimini, KDV oranını ve belge dilini doldurur. Bunlar yalnızca önerilerdir: değiştirebilirsiniz.",
       "countryCode": "Firmanın ülkesi",
       "chooseCountry": "— Ülke seçin —",
       "documentLanguage": "Belge dili",
@@ -481,12 +482,14 @@
       "bic": "BIC / SWIFT",
       "bankAccountNumber": "Hesap numarası",
       "bankRoutingCode": "Banka kodu",
-      "currencyChangedInfo": "Mevcut belgeler kendi para birimlerini korur. Yeni para birimini yalnızca yeni teklifler ve sözleşmeler kullanır.",
+      "currencyChangedInfo": "Mevcut belgeler ilk para birimlerini koruyacak; yalnızca yeni teklifler ve sözleşmeler yeni para birimini kullanacak.",
       "invalidCountry": "Seçilen ülke listede yok.",
       "invalidCurrency": "Seçilen para birimi listede yok.",
       "invalidVatRate": "KDV oranı 0 ile 100 arasında olmalıdır.",
       "invalidLanguage": "Belge dili listede yok.",
-      "invalidBic": "BIC / SWIFT kodu 8 veya 11 karakterdir."
+      "invalidBic": "BIC / SWIFT kodu 8 veya 11 karakterdir.",
+      "currencyChangedTitle": "Para birimi değişti",
+      "currencyChangedNote": "Not: para birimi değişikliği yalnızca geçerli sayfayı kaydettikten sonra etkili olur."
     },
     "privacy": {
       "title": "Gizlilik",
@@ -767,7 +770,8 @@
       "contractSent": "Gönderilmiş veya imzalanmış sözleşmeler",
       "customContractSent": "Gönderilmiş veya imzalanmış özel sözleşmeler",
       "workActivity": "Başlamış veya tamamlanmış işler",
-      "shared": "Başka bir müşteriye de bağlı belgeler"
+      "shared": "Başka bir müşteriye de bağlı belgeler",
+      "handoverSent": "Gönderilmiş veya imzalanmış teslim tutanakları"
     }
   },
   "work": {
@@ -1014,7 +1018,8 @@
       "issueDate": "Düzenleme Tarihi",
       "validUntil": "Geçerlilik Tarihi",
       "totalNet": "Toplam (KDV Hariç)",
-      "totalGross": "Toplam (KDV Dahil)"
+      "totalGross": "Toplam (KDV Dahil)",
+      "quoteDate": "Teklif Tarihi"
     },
     "loadingList": "Teklifler yükleniyor...",
     "generateQuote": "Yeni Teklif",
@@ -1207,7 +1212,10 @@
       "trashEstimateTitle": "{{name}} tahmini teklifi silinsin mi?",
       "trashTitle": "{{name}} teklifi silinsin mi?",
       "trashed": "Teklif Silinmiş Teklifler'e taşındı."
-    }
+    },
+    "invoiceCreatedTitle": "Fatura oluşturuldu",
+    "invoiceCreatedText": "{{number}} numaralı fatura başarıyla oluşturuldu. Faturalar sayfasına yönlendirileceksiniz; fatura orada vurgulanmış olacak.",
+    "viewInvoiceAction": "Faturayı gör"
   },
   "acceptedQuotes": {
     "loadingList": "Kabul edilen teklifler yükleniyor...",
@@ -1339,6 +1347,40 @@
       "loadError": "Liste yüklenirken hata oluştu.",
       "blockedTitle": "{{name}} kalıcı olarak silinemez",
       "blockedHint": "Kesilmiş bir fatura PDF'iyle birlikte vergi kanıtı olarak saklanır. Burada, Silinmiş Faturalar'da veya arşivde tutabilirsiniz."
+    },
+    "datesOnSend": "Fatura Düzenlendi durumuna geçtiğinde doldurulur.",
+    "paymentDraftTitle": "Fatura taslak durumunda",
+    "paymentDraftText": "{{number}} numaralı faturaya taslak durumundayken ödeme kaydedilemez. Lütfen önce Düzenle düğmesiyle Düzenlendi durumuna getirin.",
+    "sendDraftTitle": "Fatura taslak durumunda",
+    "sendDraftText": "{{number}} numaralı fatura taslak durumundayken müşteriye gönderilemez. Lütfen önce Düzenle düğmesiyle Düzenlendi durumuna getirin.",
+    "issue": {
+      "title": "Faturayı düzenlemek, onu müşteriye göndermek demektir",
+      "paper": "Kağıt olarak teslim edildi",
+      "paperHint": "Fatura, kanıt olarak notla birlikte sizin e-posta adresinize gönderilir.",
+      "email": "Müşteri e-postası",
+      "emailInvalid": "Lütfen geçerli bir e-posta adresi yazın (ör. ad@firma.com).",
+      "note": "Not",
+      "noteRequired": "Kağıt olarak teslim edilen fatura için bir not yazın (ör. “Müşteriye elden teslim edildi”).",
+      "noteHint": "Not e-postada görünür ve faturada kalır.",
+      "button": "Düzenle ve gönder",
+      "dateLabel": "Fatura tarihi",
+      "today": "bugün",
+      "anafLabel": "ANAF süresi (e-Factura)",
+      "anafValue": "{{date}} ({{days}} iş günü)",
+      "foreignLabel": "e-Factura",
+      "foreignValue": "Kapsam dışı (başka bir AB ülkesinden müşteri)",
+      "d390Label": "390 Beyannamesi (VIES)",
+      "d390Value": "lütfen {{date}} tarihine kadar verin",
+      "sending": "Gönderiliyor…",
+      "doneTitle": "Fatura düzenlendi",
+      "doneText": "{{number}} numaralı fatura {{email}} adresine gönderildi. Fatura tarihi: {{date}}.",
+      "doneAnaf": "Not: sırada e-Factura var — lütfen {{date}} tarihine kadar ANAF’a gönderin.",
+      "doneD390": "Not: 390 Beyannamesini (VIES) {{date}} tarihine kadar vermeyi unutmayın.",
+      "failTitle": "Fatura düzenlenmedi",
+      "failText": "{{email}} adresine e-posta gönderilemedi, bu yüzden fatura tarihsiz taslak olarak kaldı. Lütfen adresi kontrol edip tekrar deneyin.",
+      "anafDeadlineTop": "ANAF son tarihi",
+      "d390DeadlineTop": "390 Beyannamesi son tarihi",
+      "noVat": "Firma KDV mükellefi değildir (Ayarlar → Firma Bilgileri)."
     }
   },
   "materials": {
@@ -1447,7 +1489,8 @@
       "purgeOnlyRecord": "Yalnızca bu malzeme silinir; başka hiçbir şey ona bağlı değil.",
       "blockedTitle": "{{name}} kalıcı olarak silinemez",
       "blockedHint": "Burada, Silinmiş Malzemeler'de veya arşivde tutabilirsiniz."
-    }
+    },
+    "tabLabel": "Malzemeler"
   },
   "reports": {
     "period": "Dönem",
@@ -3591,6 +3634,145 @@
       "sentText": "{{no}} numaralı rapor PDF ekiyle {{to}} adresine gönderildi. Müşteri yanıt verirse mesaj firmanızın e-postasına gelir.",
       "failTitle": "Rapor gönderilemedi",
       "failText": "Adresi ve bağlantınızı kontrol edip tekrar deneyin."
+    }
+  },
+  "handovers": {
+    "pageTitle": "İş Teslimi",
+    "add": "Yeni teslim",
+    "searchPlaceholder": "Numara, iş veya müşteriye göre arayın...",
+    "statusAll": "Tüm durumlar",
+    "info": "Teslim tutanağı, işi teslim ettiğinizi ve müşterinin teslim aldığını kanıtlar. Hangi belgeleri teslim edeceğinize elektrikçi olarak siz karar verirsiniz.",
+    "empty": "Henüz teslim yok. Bir işi bitirdiğinizde teslim tutanağını burada hazırlayın.",
+    "table": {
+      "number": "No.",
+      "work": "İş",
+      "client": "Müşteri",
+      "date": "Tarih",
+      "status": "Durum",
+      "actions": "İşlemler"
+    },
+    "status": {
+      "draft": "Taslak",
+      "sent": "İmzaya gönderildi",
+      "signed_online": "Çevrimiçi imzalandı",
+      "signed_paper": "Kâğıt üzerinde imzalandı",
+      "canceled": "İptal edildi"
+    },
+    "actions": {
+      "edit": "Düzenle",
+      "view": "Görüntüle",
+      "pdf": "PDF indir",
+      "send": "Müşteriye imzaya gönder",
+      "paper": "Kâğıt üzerinde imzalandı",
+      "cancel": "Tutanağı iptal et",
+      "delete": "Sil",
+      "resend": "İmzalı PDF'yi yeniden gönder"
+    },
+    "form": {
+      "titleNew": "Yeni teslim",
+      "titleEdit": "Teslimi düzenle",
+      "work": "İş",
+      "workPlaceholder": "İşi seçin...",
+      "noWork": "Müşterisi olan bir işiniz yok. Önce bir iş ekleyin.",
+      "addWork": "İş ekle",
+      "alreadyHandover": "zaten tutanağı var",
+      "date": "Teslim tarihi",
+      "executed": "Yapılan işler",
+      "executedHint": "Kabul edilen tekliften dolduruldu. Değiştirebilirsiniz.",
+      "documents": "Teslim edilen belgeler",
+      "documentsHint": "Yalnızca müşteriye gerçekten teslim ettiklerinizi işaretleyin.",
+      "otherDocs": "Diğer belgeler (her satıra bir tane)",
+      "warranty": "Garanti (ay)",
+      "warrantyHint": "0 = yasal garanti",
+      "remarks": "Müşterinin notları",
+      "remarksPlaceholder": "İtiraz yoktur.",
+      "save": "Kaydet",
+      "cancel": "İptal",
+      "saved": "Teslim tutanağı kaydedildi.",
+      "editResets": "Tutanak zaten gönderildi. Değiştirirseniz gönderilen bağlantı geçersiz olur ve yeniden imzalarsınız.",
+      "errorWork": "İşi seçin.",
+      "errorGeneric": "Tutanak kaydedilemedi. Tekrar deneyin."
+    },
+    "docs": {
+      "schema": "Tesisatın elektrik şeması",
+      "earthReport": "Topraklama ölçüm raporu",
+      "insulationReport": "Yalıtım direnci ölçüm raporu",
+      "conformity": "Uygunluk beyanı",
+      "warrantyCert": "Garanti belgesi",
+      "manuals": "Ekipmanların kullanım talimatları"
+    },
+    "view": {
+      "title": "Teslim tutanağı {{number}}",
+      "executed": "Yapılan işler",
+      "documents": "Teslim edilen belgeler",
+      "noDocuments": "Belge teslim edilmedi.",
+      "warranty": "Garanti",
+      "warrantyMonths": "{{n}} ay",
+      "warrantyLegal": "Yasal süre",
+      "remarks": "Müşterinin notları",
+      "noRemarks": "İtiraz yoktur.",
+      "signatures": "İmzalar",
+      "providerSigned": "Siz (Yüklenici): {{date}} tarihinde imzalandı",
+      "providerMissing": "Siz (Yüklenici): henüz imzalanmadı — gönderirken imzalarsınız",
+      "signingSent": "Bağlantı {{date}} tarihinde {{email}} adresine gönderildi. Müşteri henüz imzalamadı.",
+      "signingOpened": "Müşteri bağlantıyı açtı.",
+      "signedOnline": "{{date}} tarihinde {{name}} tarafından çevrimiçi imzalandı.",
+      "signedPaper": "{{date}} tarihinde kâğıt üzerinde imzalandı.",
+      "canceled": "Tutanak iptal edildi.",
+      "close": "Kapat"
+    },
+    "send": {
+      "title": "Müşteriye imzaya gönder",
+      "intro": "Müşteri e-postayla bir bağlantı alır ve hesap açmadan telefondan veya bilgisayardan imzalar. İmzadan sonra ikiniz de imzalı PDF'yi alırsınız.",
+      "email": "Müşterinin e-postası",
+      "submit": "Gönder",
+      "sending": "Gönderiliyor...",
+      "sentTitle": "Tutanak gönderildi",
+      "sentText": "{{number}} numaralı tutanağı {{email}} adresine gönderdik. Müşteri imzaladığında ikiniz de imzalı PDF'yi e-postayla alırsınız.",
+      "failedTitle": "Tutanak gönderilemedi",
+      "failedText": "E-posta gönderilemedi. Adresi kontrol edip tekrar deneyin.",
+      "errorEmail": "Geçerli bir e-posta adresi yazın.",
+      "close": "Kapat"
+    },
+    "paper": {
+      "title": "Kâğıt üzerinde imzalandı mı?",
+      "text": "Yalnızca tutanağı yazdırıp ikiniz de imzaladıysanız onaylayın. İmzalı aslını saklayın.",
+      "yes": "Evet, imzalandı",
+      "done": "Tutanak kâğıt üzerinde imzalandı olarak işaretlendi."
+    },
+    "cancelConfirm": {
+      "title": "Tutanak iptal edilsin mi?",
+      "text": "Müşteriye gönderilen bağlantı çalışmaz. Tutanak listede iptal edilmiş olarak kalır.",
+      "yes": "Evet, iptal et"
+    },
+    "deleteConfirm": {
+      "title": "Tutanak silinsin mi?",
+      "text": "Taslak kalıcı olarak silinir.",
+      "yes": "Evet, sil"
+    },
+    "resent": "İmzalı PDF her iki tarafa da yeniden e-postayla gönderildi.",
+    "actionFailed": "İşlem başarısız oldu. Tekrar deneyin.",
+    "notEditable": "İmzalanmış veya iptal edilmiş bir tutanak artık değiştirilemez.",
+    "providerSign": {
+      "title": "Göndermeden önce tutanağı imzalayın",
+      "intro": "Müşteri {{number}} numaralı tutanağı sizin tarafınızdan, Yüklenici olarak imzalanmış şekilde alır. Belgeyi kontrol edin, ardından imzalayın.",
+      "viewPdf": "Tutanağı görüntüle (PDF)",
+      "nameLabel": "İmzalayanın adı",
+      "savedLabel": "Kayıtlı imzanız",
+      "redraw": "Başka bir imza çizin",
+      "drawLabel": "İmzanız",
+      "drawHint": "Fareyle veya parmağınızla buraya imza atın",
+      "clear": "Temizle",
+      "save": "İmzayı gelecekteki belgeler için kaydet",
+      "cancel": "İptal",
+      "submit": "Yüklenici olarak imzala",
+      "signing": "İmzalanıyor…",
+      "signedToast": "Tutanak sizin tarafınızdan imzalandı.",
+      "errorName": "İmzalayanın adını yazın.",
+      "errorSignature": "İmzanızı kutuya çizin.",
+      "errorLocked": "Tutanak zaten imzalandı veya iptal edildi; imza artık değiştirilemez.",
+      "errorInvalid": "İmza veya ad geçerli değil. Yeniden çizip tekrar deneyin.",
+      "errorGeneric": "Tutanak imzalanamadı. Tekrar deneyin."
     }
   }
 }

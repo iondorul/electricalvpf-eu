@@ -219,7 +219,7 @@
     "quotes": "Oferty Proponowane",
     "acceptedQuotes": "Zaakceptowane Oferty",
     "invoices": "Faktury",
-    "materials": "Materiały",
+    "materials": "Materiały do zleceń",
     "reports": "Raporty",
     "controlPanel": "Panel sterowania",
     "settings": "Ustawienia",
@@ -231,7 +231,8 @@
     "proPlan": "PLAN PRO",
     "contracts": "Umowy",
     "sentQuotes": "Wysłane Oferty",
-    "estimatedMaterials": "Materiały Szacowane"
+    "estimatedMaterials": "Materiały Szacowane",
+    "handovers": "Odbiór Robót"
   },
   "header": {
     "accountSettings": "Konto / Ustawienia",
@@ -467,7 +468,7 @@
       "saveFailed": "Nie udało się zapisać danych.",
       "nameRequired": "Nazwa firmy jest wymagana.",
       "sectionDocuments": "Dokumenty: kraj, waluta i VAT",
-      "countrySuggestionHint": "Wybór kraju uzupełnia walutę, stawkę VAT i język dokumentów. To tylko sugestie: możesz je zmienić.",
+      "countrySuggestionHint": "Kraj wybrany w adresie uzupełnia walutę, stawkę VAT i język dokumentów. To tylko sugestie: możesz je zmienić.",
       "countryCode": "Kraj firmy",
       "chooseCountry": "— Wybierz kraj —",
       "documentLanguage": "Język dokumentów",
@@ -481,12 +482,14 @@
       "bic": "BIC / SWIFT",
       "bankAccountNumber": "Numer konta",
       "bankRoutingCode": "Kod banku",
-      "currencyChangedInfo": "Istniejące dokumenty zachowują swoją walutę. Nową walutę stosują tylko nowe oferty i umowy.",
+      "currencyChangedInfo": "Istniejące dokumenty zachowają swoją pierwotną walutę; tylko nowe oferty i umowy będą używać nowej waluty.",
       "invalidCountry": "Wybranego kraju nie ma na liście.",
       "invalidCurrency": "Wybranej waluty nie ma na liście.",
       "invalidVatRate": "Stawka VAT musi wynosić od 0 do 100.",
       "invalidLanguage": "Języka dokumentów nie ma na liście.",
-      "invalidBic": "Kod BIC / SWIFT ma 8 lub 11 znaków."
+      "invalidBic": "Kod BIC / SWIFT ma 8 lub 11 znaków.",
+      "currencyChangedTitle": "Waluta zmieniona",
+      "currencyChangedNote": "Uwaga: zmiana waluty zacznie obowiązywać dopiero po zapisaniu bieżącej strony."
     },
     "privacy": {
       "title": "Prywatność",
@@ -769,7 +772,8 @@
       "contractSent": "Umowy wysłane lub podpisane",
       "customContractSent": "Umowy własne wysłane lub podpisane",
       "workActivity": "Zlecenia rozpoczęte lub zakończone",
-      "shared": "Dokumenty powiązane także z innym klientem"
+      "shared": "Dokumenty powiązane także z innym klientem",
+      "handoverSent": "Protokoły odbioru wysłane lub podpisane"
     }
   },
   "work": {
@@ -1018,7 +1022,8 @@
       "issueDate": "Data wystawienia",
       "validUntil": "Ważna do",
       "totalNet": "Razem netto",
-      "totalGross": "Razem brutto"
+      "totalGross": "Razem brutto",
+      "quoteDate": "Data oferty"
     },
     "loadingList": "Ładowanie ofert...",
     "generateQuote": "Nowa Oferta",
@@ -1211,7 +1216,10 @@
       "trashEstimateTitle": "Usunąć ofertę szacunkową {{name}}?",
       "trashTitle": "Usunąć ofertę {{name}}?",
       "trashed": "Oferta została przeniesiona do Ofert Usuniętych."
-    }
+    },
+    "invoiceCreatedTitle": "Faktura została utworzona",
+    "invoiceCreatedText": "Faktura {{number}} została utworzona. Przejdziesz na stronę Faktury, gdzie będzie wyróżniona.",
+    "viewInvoiceAction": "Zobacz fakturę"
   },
   "acceptedQuotes": {
     "loadingList": "Ładowanie zaakceptowanych ofert...",
@@ -1343,6 +1351,40 @@
       "loadError": "Błąd wczytywania listy.",
       "blockedTitle": "{{name}} nie może zostać trwale usunięta",
       "blockedHint": "Wystawiona faktura jest zachowywana jako dowód podatkowy, razem z PDF. Możesz ją zostawić tutaj, w Fakturach Usuniętych, lub w archiwum."
+    },
+    "datesOnSend": "Uzupełniane, gdy faktura zmieni status na Wystawiona.",
+    "paymentDraftTitle": "Faktura jest szkicem",
+    "paymentDraftText": "Na fakturze {{number}} nie można rejestrować płatności, dopóki jest szkicem. Najpierw zmień ją na Wystawiona przyciskiem Edytuj.",
+    "sendDraftTitle": "Faktura jest szkicem",
+    "sendDraftText": "Faktury {{number}} nie można wysłać klientowi, dopóki jest szkicem. Najpierw zmień ją na Wystawiona przyciskiem Edytuj.",
+    "issue": {
+      "title": "Wystawienie faktury oznacza wysłanie jej klientowi",
+      "paper": "Przekazana na papierze",
+      "paperHint": "Faktura trafia na Twój adres e-mail, jako dowód, razem z notatką.",
+      "email": "E-mail klienta",
+      "emailInvalid": "Wpisz poprawny adres e-mail (np. nazwa@firma.pl).",
+      "note": "Notatka",
+      "noteRequired": "Przy fakturze przekazanej na papierze wpisz notatkę (np. „Przekazana osobiście klientowi”).",
+      "noteHint": "Notatka pojawia się w e-mailu i zostaje na fakturze.",
+      "button": "Wystaw i wyślij",
+      "dateLabel": "Data faktury",
+      "today": "dziś",
+      "anafLabel": "Termin ANAF (e-Factura)",
+      "anafValue": "{{date}} ({{days}} dni robocze)",
+      "foreignLabel": "e-Factura",
+      "foreignValue": "Nie dotyczy (klient z innego kraju UE)",
+      "d390Label": "Deklaracja 390 (VIES)",
+      "d390Value": "pamiętaj, aby złożyć ją do {{date}}",
+      "sending": "Wysyłanie…",
+      "doneTitle": "Faktura została wystawiona",
+      "doneText": "Faktura {{number}} została wysłana na {{email}}. Data faktury: {{date}}.",
+      "doneAnaf": "Uwaga: teraz e-Factura — wyślij ją do ANAF do {{date}}.",
+      "doneD390": "Uwaga: pamiętaj, aby złożyć deklarację 390 (VIES) do {{date}}.",
+      "failTitle": "Faktura nie została wystawiona",
+      "failText": "Nie udało się wysłać e-maila na {{email}}, więc faktura pozostała szkicem, bez daty. Sprawdź adres i spróbuj ponownie.",
+      "anafDeadlineTop": "Termin ANAF",
+      "d390DeadlineTop": "Termin deklaracji 390",
+      "noVat": "Firma nie jest płatnikiem VAT (Ustawienia → Dane firmy)."
     }
   },
   "materials": {
@@ -1451,7 +1493,8 @@
       "purgeOnlyRecord": "Usuwany jest tylko ten materiał; nic innego od niego nie zależy.",
       "blockedTitle": "{{name}} nie może zostać trwale usunięty",
       "blockedHint": "Możesz go zostawić tutaj, w Materiałach Usuniętych, albo w archiwum."
-    }
+    },
+    "tabLabel": "Materiały"
   },
   "reports": {
     "period": "Okres",
@@ -3166,6 +3209,145 @@
       "sentText": "Protokół {{no}} trafił do {{to}} z załączonym PDF. Jeśli klient odpowie, wiadomość przyjdzie na e-mail Twojej firmy.",
       "failTitle": "Nie udało się wysłać protokołu",
       "failText": "Sprawdź adres i połączenie, a potem spróbuj ponownie."
+    }
+  },
+  "handovers": {
+    "pageTitle": "Odbiór Robót",
+    "add": "Nowy odbiór",
+    "searchPlaceholder": "Szukaj po numerze, zleceniu lub kliencie...",
+    "statusAll": "Wszystkie statusy",
+    "info": "Protokół odbioru dowodzi, że przekazałeś roboty, a klient je odebrał. To Ty, jako elektryk, decydujesz, jakie dokumenty przekazujesz.",
+    "empty": "Nie masz jeszcze żadnego odbioru. Gdy skończysz zlecenie, sporządź tutaj protokół odbioru.",
+    "table": {
+      "number": "Nr",
+      "work": "Zlecenie",
+      "client": "Klient",
+      "date": "Data",
+      "status": "Status",
+      "actions": "Akcje"
+    },
+    "status": {
+      "draft": "Szkic",
+      "sent": "Wysłany do podpisu",
+      "signed_online": "Podpisany online",
+      "signed_paper": "Podpisany na papierze",
+      "canceled": "Anulowany"
+    },
+    "actions": {
+      "edit": "Edytuj",
+      "view": "Podgląd",
+      "pdf": "Pobierz PDF",
+      "send": "Wyślij klientowi do podpisu",
+      "paper": "Podpisany na papierze",
+      "cancel": "Anuluj protokół",
+      "delete": "Usuń",
+      "resend": "Wyślij ponownie podpisany PDF"
+    },
+    "form": {
+      "titleNew": "Nowy odbiór",
+      "titleEdit": "Edytuj odbiór",
+      "work": "Zlecenie",
+      "workPlaceholder": "Wybierz zlecenie...",
+      "noWork": "Nie masz zleceń z klientem. Najpierw dodaj zlecenie.",
+      "addWork": "Dodaj zlecenie",
+      "alreadyHandover": "ma już protokół",
+      "date": "Data odbioru",
+      "executed": "Wykonane roboty",
+      "executedHint": "Uzupełnione z zaakceptowanej oferty. Możesz to zmienić.",
+      "documents": "Przekazane dokumenty",
+      "documentsHint": "Zaznacz tylko to, co faktycznie przekazujesz klientowi.",
+      "otherDocs": "Inne dokumenty (jeden w wierszu)",
+      "warranty": "Gwarancja (miesiące)",
+      "warrantyHint": "0 = gwarancja przewidziana prawem",
+      "remarks": "Uwagi klienta",
+      "remarksPlaceholder": "Bez zastrzeżeń.",
+      "save": "Zapisz",
+      "cancel": "Anuluj",
+      "saved": "Protokół odbioru został zapisany.",
+      "editResets": "Protokół został już wysłany. Jeśli go zmienisz, wysłany link przestanie działać i podpiszesz go ponownie.",
+      "errorWork": "Wybierz zlecenie.",
+      "errorGeneric": "Nie udało się zapisać protokołu. Spróbuj ponownie."
+    },
+    "docs": {
+      "schema": "Schemat elektryczny instalacji",
+      "earthReport": "Protokół z pomiaru uziemienia",
+      "insulationReport": "Protokół z pomiaru rezystancji izolacji",
+      "conformity": "Deklaracja zgodności",
+      "warrantyCert": "Karta gwarancyjna",
+      "manuals": "Instrukcje obsługi urządzeń"
+    },
+    "view": {
+      "title": "Protokół odbioru {{number}}",
+      "executed": "Wykonane roboty",
+      "documents": "Przekazane dokumenty",
+      "noDocuments": "Nie przekazano dokumentów.",
+      "warranty": "Gwarancja",
+      "warrantyMonths": "{{n}} mies.",
+      "warrantyLegal": "Zgodnie z przepisami",
+      "remarks": "Uwagi klienta",
+      "noRemarks": "Bez zastrzeżeń.",
+      "signatures": "Podpisy",
+      "providerSigned": "Ty (Wykonawca): podpisano {{date}}",
+      "providerMissing": "Ty (Wykonawca): jeszcze niepodpisany — podpiszesz przy wysyłce",
+      "signingSent": "Link wysłany na {{email}} dnia {{date}}. Klient jeszcze nie podpisał.",
+      "signingOpened": "Klient otworzył link.",
+      "signedOnline": "Podpisany online przez: {{name}}, {{date}}.",
+      "signedPaper": "Podpisany na papierze {{date}}.",
+      "canceled": "Protokół został anulowany.",
+      "close": "Zamknij"
+    },
+    "send": {
+      "title": "Wyślij klientowi do podpisu",
+      "intro": "Klient otrzyma link e-mailem i podpisze na telefonie lub komputerze, bez konta. Po podpisaniu oboje otrzymacie podpisany PDF.",
+      "email": "E-mail klienta",
+      "submit": "Wyślij",
+      "sending": "Wysyłanie...",
+      "sentTitle": "Protokół został wysłany",
+      "sentText": "Wysłaliśmy protokół {{number}} na adres {{email}}. Gdy klient podpisze, oboje otrzymacie podpisany PDF e-mailem.",
+      "failedTitle": "Protokół nie został wysłany",
+      "failedText": "Nie udało się wysłać e-maila. Sprawdź adres i spróbuj ponownie.",
+      "errorEmail": "Wpisz poprawny adres e-mail.",
+      "close": "Zamknij"
+    },
+    "paper": {
+      "title": "Podpisany na papierze?",
+      "text": "Potwierdź tylko, jeśli wydrukowałeś protokół i oboje go podpisaliście. Zachowaj podpisany oryginał.",
+      "yes": "Tak, jest podpisany",
+      "done": "Protokół oznaczono jako podpisany na papierze."
+    },
+    "cancelConfirm": {
+      "title": "Anulować protokół?",
+      "text": "Link wysłany klientowi przestanie działać. Protokół zostanie na liście jako anulowany.",
+      "yes": "Tak, anuluj"
+    },
+    "deleteConfirm": {
+      "title": "Usunąć protokół?",
+      "text": "Szkic zostanie trwale usunięty.",
+      "yes": "Tak, usuń"
+    },
+    "resent": "Podpisany PDF został ponownie wysłany e-mailem do obu stron.",
+    "actionFailed": "Akcja się nie powiodła. Spróbuj ponownie.",
+    "notEditable": "Podpisanego lub anulowanego protokołu nie można już zmienić.",
+    "providerSign": {
+      "title": "Podpisz protokół przed wysłaniem",
+      "intro": "Klient otrzyma protokół {{number}} już podpisany przez Ciebie jako Wykonawcę. Sprawdź dokument, a następnie podpisz.",
+      "viewPdf": "Zobacz protokół (PDF)",
+      "nameLabel": "Imię i nazwisko podpisującego",
+      "savedLabel": "Twój zapisany podpis",
+      "redraw": "Narysuj inny podpis",
+      "drawLabel": "Twój podpis",
+      "drawHint": "Podpisz tutaj myszą lub palcem",
+      "clear": "Wyczyść",
+      "save": "Zapisz podpis do przyszłych dokumentów",
+      "cancel": "Anuluj",
+      "submit": "Podpisz jako Wykonawca",
+      "signing": "Podpisywanie…",
+      "signedToast": "Protokół jest podpisany przez Ciebie.",
+      "errorName": "Wpisz imię i nazwisko podpisującego.",
+      "errorSignature": "Narysuj podpis w ramce.",
+      "errorLocked": "Protokół jest już podpisany lub anulowany; podpisu nie można już zmienić.",
+      "errorInvalid": "Podpis lub imię są nieprawidłowe. Narysuj ponownie i spróbuj jeszcze raz.",
+      "errorGeneric": "Nie udało się podpisać protokołu. Spróbuj ponownie."
     }
   }
 }

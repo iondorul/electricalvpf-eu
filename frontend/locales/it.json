@@ -219,7 +219,7 @@
     "quotes": "Preventivi Proposti",
     "acceptedQuotes": "Preventivi Accettati",
     "invoices": "Fatture",
-    "materials": "Materiali",
+    "materials": "Materiali Lavori",
     "reports": "Report",
     "controlPanel": "Pannello di controllo",
     "settings": "Impostazioni",
@@ -231,7 +231,8 @@
     "proPlan": "PIANO PRO",
     "contracts": "Contratti",
     "sentQuotes": "Preventivi Inviati",
-    "estimatedMaterials": "Materiali Stimati"
+    "estimatedMaterials": "Materiali Stimati",
+    "handovers": "Consegna Lavori"
   },
   "header": {
     "accountSettings": "Account / Impostazioni",
@@ -467,7 +468,7 @@
       "saveFailed": "Impossibile salvare i dati.",
       "nameRequired": "Il nome dell'azienda è obbligatorio.",
       "sectionDocuments": "Documenti: paese, valuta e IVA",
-      "countrySuggestionHint": "La scelta del paese compila la valuta, l’aliquota IVA e la lingua dei documenti. Sono solo suggerimenti: puoi modificarli.",
+      "countrySuggestionHint": "Il paese scelto nell’indirizzo compila valuta, aliquota IVA e lingua dei documenti. Sono solo suggerimenti: puoi cambiarli.",
       "countryCode": "Paese dell’azienda",
       "chooseCountry": "— Scegli il paese —",
       "documentLanguage": "Lingua dei documenti",
@@ -481,12 +482,14 @@
       "bic": "BIC / SWIFT",
       "bankAccountNumber": "Numero di conto",
       "bankRoutingCode": "Codice banca",
-      "currencyChangedInfo": "I documenti esistenti mantengono la loro valuta. Solo i nuovi preventivi e contratti usano quella nuova.",
+      "currencyChangedInfo": "I documenti esistenti manterranno la loro valuta iniziale; solo i nuovi preventivi e contratti useranno la nuova valuta.",
       "invalidCountry": "Il paese scelto non è nell’elenco.",
       "invalidCurrency": "La valuta scelta non è nell’elenco.",
       "invalidVatRate": "L’aliquota IVA deve essere tra 0 e 100.",
       "invalidLanguage": "La lingua dei documenti non è nell’elenco.",
-      "invalidBic": "Il codice BIC / SWIFT ha 8 o 11 caratteri."
+      "invalidBic": "Il codice BIC / SWIFT ha 8 o 11 caratteri.",
+      "currencyChangedTitle": "Valuta cambiata",
+      "currencyChangedNote": "Nota: il cambio di valuta avrà effetto solo dopo il salvataggio della pagina corrente."
     },
     "privacy": {
       "title": "Privacy",
@@ -767,7 +770,8 @@
       "contractSent": "Contratti inviati o firmati",
       "customContractSent": "Contratti personalizzati inviati o firmati",
       "workActivity": "Lavori iniziati o completati",
-      "shared": "Documenti collegati anche a un altro cliente"
+      "shared": "Documenti collegati anche a un altro cliente",
+      "handoverSent": "Verbali di consegna inviati o firmati"
     }
   },
   "work": {
@@ -1014,7 +1018,8 @@
       "issueDate": "Data emissione",
       "validUntil": "Valida fino al",
       "totalNet": "Totale netto",
-      "totalGross": "Totale lordo"
+      "totalGross": "Totale lordo",
+      "quoteDate": "Data preventivo"
     },
     "loadingList": "Caricamento preventivi...",
     "generateQuote": "Nuovo Preventivo",
@@ -1207,7 +1212,10 @@
       "trashEstimateTitle": "Eliminare il preventivo stimato {{name}}?",
       "trashTitle": "Eliminare il preventivo {{name}}?",
       "trashed": "Il preventivo è stato spostato in Preventivi Eliminati."
-    }
+    },
+    "invoiceCreatedTitle": "La fattura è stata creata",
+    "invoiceCreatedText": "La fattura {{number}} è stata creata. Verrai portato alla pagina Fatture, dove la trovi evidenziata.",
+    "viewInvoiceAction": "Vedi fattura"
   },
   "acceptedQuotes": {
     "loadingList": "Caricamento preventivi accettati...",
@@ -1339,6 +1347,40 @@
       "loadError": "Errore durante il caricamento dell'elenco.",
       "blockedTitle": "{{name}} non può essere eliminata definitivamente",
       "blockedHint": "Una fattura emessa resta come prova fiscale, con il suo PDF. Puoi tenerla qui, in Fatture Eliminate, oppure in archivio."
+    },
+    "datesOnSend": "Si compila quando la fattura passa a Emessa.",
+    "paymentDraftTitle": "La fattura è una bozza",
+    "paymentDraftText": "Sulla fattura {{number}} non si possono registrare pagamenti finché è una bozza. Portala prima su Emessa, dal pulsante Modifica.",
+    "sendDraftTitle": "La fattura è una bozza",
+    "sendDraftText": "La fattura {{number}} non può essere inviata al cliente finché è una bozza. Portala prima su Emessa, dal pulsante Modifica.",
+    "issue": {
+      "title": "Emettere la fattura significa inviarla al cliente",
+      "paper": "Consegnata su carta",
+      "paperHint": "La fattura viene inviata al tuo indirizzo email, come prova, insieme alla nota.",
+      "email": "Email cliente",
+      "emailInvalid": "Inserisci un indirizzo email valido (es. nome@azienda.it).",
+      "note": "Nota",
+      "noteRequired": "Per una fattura consegnata su carta scrivi una nota (es. «Consegnata di persona al cliente»).",
+      "noteHint": "La nota compare nell’email e resta sulla fattura.",
+      "button": "Emetti e invia",
+      "dateLabel": "Data fattura",
+      "today": "oggi",
+      "anafLabel": "Scadenza ANAF (e-Factura)",
+      "anafValue": "{{date}} ({{days}} giorni lavorativi)",
+      "foreignLabel": "e-Factura",
+      "foreignValue": "Non rientra (cliente di un altro paese UE)",
+      "d390Label": "Dichiarazione 390 (VIES)",
+      "d390Value": "ricorda di presentarla entro il {{date}}",
+      "sending": "Invio in corso…",
+      "doneTitle": "La fattura è stata emessa",
+      "doneText": "La fattura {{number}} è stata inviata a {{email}}. Data fattura: {{date}}.",
+      "doneAnaf": "Nota: ora tocca all’e-Factura — inviala all’ANAF entro il {{date}}.",
+      "doneD390": "Nota: ricorda di presentare la dichiarazione 390 (VIES) entro il {{date}}.",
+      "failTitle": "La fattura non è stata emessa",
+      "failText": "L’email a {{email}} non è stata inviata, quindi la fattura è rimasta una bozza, senza data. Controlla l’indirizzo e riprova.",
+      "anafDeadlineTop": "Scadenza ANAF",
+      "d390DeadlineTop": "Scadenza dichiarazione 390",
+      "noVat": "L’azienda non è soggetta a IVA (Impostazioni → Dati aziendali)."
     }
   },
   "materials": {
@@ -1447,7 +1489,8 @@
       "purgeOnlyRecord": "Viene eliminato solo questo materiale; nient'altro dipende da esso.",
       "blockedTitle": "{{name}} non può essere eliminato definitivamente",
       "blockedHint": "Puoi tenerlo qui, in Materiali Eliminati, oppure nell'archivio."
-    }
+    },
+    "tabLabel": "Materiali"
   },
   "reports": {
     "period": "Periodo",
@@ -3160,6 +3203,145 @@
       "sentText": "Il rapporto {{no}} è stato inviato a {{to}} con il PDF allegato. Se il cliente risponde, il messaggio arriva all'email della tua impresa.",
       "failTitle": "Non è stato possibile inviare il rapporto",
       "failText": "Controlla l'indirizzo e la connessione, poi riprova."
+    }
+  },
+  "handovers": {
+    "pageTitle": "Consegna Lavori",
+    "add": "Nuova consegna",
+    "searchPlaceholder": "Cerca per numero, lavoro o cliente...",
+    "statusAll": "Tutti gli stati",
+    "info": "Il verbale di consegna dimostra che hai consegnato il lavoro e che il cliente l'ha ricevuto. Decidi tu, da elettricista, quali documenti consegnare.",
+    "empty": "Nessuna consegna per ora. Quando finisci un lavoro, crea qui il verbale di consegna.",
+    "table": {
+      "number": "N.",
+      "work": "Lavoro",
+      "client": "Cliente",
+      "date": "Data",
+      "status": "Stato",
+      "actions": "Azioni"
+    },
+    "status": {
+      "draft": "Bozza",
+      "sent": "Inviato per la firma",
+      "signed_online": "Firmato online",
+      "signed_paper": "Firmato su carta",
+      "canceled": "Annullato"
+    },
+    "actions": {
+      "edit": "Modifica",
+      "view": "Visualizza",
+      "pdf": "Scarica PDF",
+      "send": "Invia al cliente per la firma",
+      "paper": "Firmato su carta",
+      "cancel": "Annulla il verbale",
+      "delete": "Elimina",
+      "resend": "Reinvia il PDF firmato"
+    },
+    "form": {
+      "titleNew": "Nuova consegna",
+      "titleEdit": "Modifica consegna",
+      "work": "Lavoro",
+      "workPlaceholder": "Scegli il lavoro...",
+      "noWork": "Non hai lavori con un cliente. Aggiungi prima un lavoro.",
+      "addWork": "Aggiungi un lavoro",
+      "alreadyHandover": "ha già un verbale",
+      "date": "Data di consegna",
+      "executed": "Lavori eseguiti",
+      "executedHint": "Compilato dal preventivo accettato. Puoi modificarlo.",
+      "documents": "Documenti consegnati",
+      "documentsHint": "Spunta solo ciò che consegni davvero al cliente.",
+      "otherDocs": "Altri documenti (uno per riga)",
+      "warranty": "Garanzia (mesi)",
+      "warrantyHint": "0 = la garanzia prevista dalla legge",
+      "remarks": "Osservazioni del cliente",
+      "remarksPlaceholder": "Nessuna obiezione.",
+      "save": "Salva",
+      "cancel": "Annulla",
+      "saved": "Il verbale di consegna è stato salvato.",
+      "editResets": "Il verbale è già stato inviato. Se lo modifichi, il link inviato non è più valido e lo firmi di nuovo.",
+      "errorWork": "Scegli il lavoro.",
+      "errorGeneric": "Il verbale non è stato salvato. Riprova."
+    },
+    "docs": {
+      "schema": "Schema elettrico dell'impianto",
+      "earthReport": "Rapporto di misura dell'impianto di terra",
+      "insulationReport": "Rapporto di misura della resistenza di isolamento",
+      "conformity": "Dichiarazione di conformità",
+      "warrantyCert": "Certificato di garanzia",
+      "manuals": "Istruzioni d'uso delle apparecchiature"
+    },
+    "view": {
+      "title": "Verbale di consegna {{number}}",
+      "executed": "Lavori eseguiti",
+      "documents": "Documenti consegnati",
+      "noDocuments": "Non sono stati consegnati documenti.",
+      "warranty": "Garanzia",
+      "warrantyMonths": "{{n}} mesi",
+      "warrantyLegal": "Secondo la legge",
+      "remarks": "Osservazioni del cliente",
+      "noRemarks": "Nessuna obiezione.",
+      "signatures": "Firme",
+      "providerSigned": "Tu (Impresa): firmato il {{date}}",
+      "providerMissing": "Tu (Impresa): non ancora firmato — firmi all'invio",
+      "signingSent": "Link inviato a {{email}} il {{date}}. Il cliente non ha ancora firmato.",
+      "signingOpened": "Il cliente ha aperto il link.",
+      "signedOnline": "Firmato online da {{name}} il {{date}}.",
+      "signedPaper": "Firmato su carta il {{date}}.",
+      "canceled": "Il verbale è stato annullato.",
+      "close": "Chiudi"
+    },
+    "send": {
+      "title": "Invia al cliente per la firma",
+      "intro": "Il cliente riceve un link via email e firma da telefono o computer, senza account. Dopo la firma ricevete entrambi il PDF firmato.",
+      "email": "Email del cliente",
+      "submit": "Invia",
+      "sending": "Invio in corso...",
+      "sentTitle": "Il verbale è stato inviato",
+      "sentText": "Abbiamo inviato il verbale {{number}} a {{email}}. Quando il cliente firma, ricevete entrambi il PDF firmato via email.",
+      "failedTitle": "Il verbale non è partito",
+      "failedText": "L'email non è stata inviata. Controlla l'indirizzo e riprova.",
+      "errorEmail": "Inserisci un indirizzo email valido.",
+      "close": "Chiudi"
+    },
+    "paper": {
+      "title": "Firmato su carta?",
+      "text": "Conferma solo se hai stampato il verbale e l'avete firmato entrambi. Conserva l'originale firmato.",
+      "yes": "Sì, è firmato",
+      "done": "Il verbale è segnato come firmato su carta."
+    },
+    "cancelConfirm": {
+      "title": "Annulli il verbale?",
+      "text": "Il link inviato al cliente non funziona più. Il verbale resta nell'elenco come annullato.",
+      "yes": "Sì, annulla"
+    },
+    "deleteConfirm": {
+      "title": "Elimini il verbale?",
+      "text": "La bozza viene eliminata definitivamente.",
+      "yes": "Sì, elimina"
+    },
+    "resent": "Il PDF firmato è stato reinviato via email a entrambe le parti.",
+    "actionFailed": "L'azione non è riuscita. Riprova.",
+    "notEditable": "Un verbale firmato o annullato non si può più modificare.",
+    "providerSign": {
+      "title": "Firma il verbale prima dell'invio",
+      "intro": "Il cliente riceve il verbale {{number}} già firmato da te, come Impresa. Controlla il documento, poi firma.",
+      "viewPdf": "Vedi il verbale (PDF)",
+      "nameLabel": "Nome del firmatario",
+      "savedLabel": "La tua firma salvata",
+      "redraw": "Disegna un'altra firma",
+      "drawLabel": "La tua firma",
+      "drawHint": "Firma qui con il mouse o con il dito",
+      "clear": "Cancella",
+      "save": "Salva la firma per i documenti futuri",
+      "cancel": "Annulla",
+      "submit": "Firma come Impresa",
+      "signing": "Firma in corso…",
+      "signedToast": "Il verbale è firmato da te.",
+      "errorName": "Inserisci il nome del firmatario.",
+      "errorSignature": "Disegna la firma nel riquadro.",
+      "errorLocked": "Il verbale è già firmato o annullato; la firma non si può più cambiare.",
+      "errorInvalid": "La firma o il nome non sono validi. Disegna di nuovo e riprova.",
+      "errorGeneric": "Il verbale non è stato firmato. Riprova."
     }
   }
 }

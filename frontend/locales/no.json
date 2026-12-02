@@ -196,7 +196,7 @@
     "quotes": "Foreslåtte Tilbud",
     "acceptedQuotes": "Aksepterte Tilbud",
     "invoices": "Fakturaer",
-    "materials": "Materialer",
+    "materials": "Oppdragsmaterialer",
     "reports": "Rapporter",
     "controlPanel": "Kontrollpanel",
     "settings": "Innstillinger",
@@ -208,7 +208,8 @@
     "proPlan": "PRO PLAN",
     "contracts": "Kontrakter",
     "sentQuotes": "Sendte Tilbud",
-    "estimatedMaterials": "Estimerte Materialer"
+    "estimatedMaterials": "Estimerte Materialer",
+    "handovers": "Overlevering"
   },
   "header": {
     "accountSettings": "Konto / Innstillinger",
@@ -444,7 +445,7 @@
       "saveFailed": "Kunne ikke lagre opplysningene.",
       "nameRequired": "Firmanavn er obligatorisk.",
       "sectionDocuments": "Dokumenter: land, valuta og MVA",
-      "countrySuggestionHint": "Valg av land fyller ut valuta, MVA-sats og dokumentspråk. Dette er bare forslag: du kan endre dem.",
+      "countrySuggestionHint": "Landet i adressen fyller ut valuta, mva-sats og dokumentspråk. Det er bare forslag: du kan endre dem.",
       "countryCode": "Firmaets land",
       "chooseCountry": "— Velg land —",
       "documentLanguage": "Dokumentspråk",
@@ -458,12 +459,14 @@
       "bic": "BIC / SWIFT",
       "bankAccountNumber": "Kontonummer",
       "bankRoutingCode": "Bankkode",
-      "currencyChangedInfo": "Eksisterende dokumenter beholder valutaen sin. Bare nye tilbud og kontrakter bruker den nye.",
+      "currencyChangedInfo": "Eksisterende dokumenter beholder sin opprinnelige valuta; bare nye tilbud og kontrakter vil bruke den nye valutaen.",
       "invalidCountry": "Det valgte landet er ikke i listen.",
       "invalidCurrency": "Den valgte valutaen er ikke i listen.",
       "invalidVatRate": "MVA-satsen må være mellom 0 og 100.",
       "invalidLanguage": "Dokumentspråket er ikke i listen.",
-      "invalidBic": "BIC / SWIFT-koden har 8 eller 11 tegn."
+      "invalidBic": "BIC / SWIFT-koden har 8 eller 11 tegn.",
+      "currencyChangedTitle": "Valutaen er endret",
+      "currencyChangedNote": "Merk: valutaendringen gjelder først etter at du lagrer gjeldende side."
     },
     "privacy": {
       "title": "Personvern",
@@ -744,7 +747,8 @@
       "contractSent": "Sendte eller signerte kontrakter",
       "customContractSent": "Sendte eller signerte egne kontrakter",
       "workActivity": "Oppdrag startet eller fullført",
-      "shared": "Dokumenter som også er knyttet til en annen kunde"
+      "shared": "Dokumenter som også er knyttet til en annen kunde",
+      "handoverSent": "Overleveringsprotokoller sendt eller signert"
     }
   },
   "work": {
@@ -991,7 +995,8 @@
       "issueDate": "Utstedelsesdato",
       "validUntil": "Gyldig til",
       "totalNet": "Totalt eks. mva",
-      "totalGross": "Totalt inkl. mva"
+      "totalGross": "Totalt inkl. mva",
+      "quoteDate": "Tilbudsdato"
     },
     "loadingList": "Laster tilbud...",
     "generateQuote": "Nytt Tilbud",
@@ -1184,7 +1189,10 @@
       "trashEstimateTitle": "Slette det estimerte tilbudet {{name}}?",
       "trashTitle": "Slette tilbudet {{name}}?",
       "trashed": "Tilbudet er flyttet til Slettede Tilbud."
-    }
+    },
+    "invoiceCreatedTitle": "Fakturaen er opprettet",
+    "invoiceCreatedText": "Faktura {{number}} ble opprettet. Du blir sendt til Fakturaer-siden, der den er uthevet.",
+    "viewInvoiceAction": "Se faktura"
   },
   "acceptedQuotes": {
     "loadingList": "Laster aksepterte tilbud...",
@@ -1316,6 +1324,40 @@
       "loadError": "Feil ved lasting av listen.",
       "blockedTitle": "{{name}} kan ikke slettes permanent",
       "blockedHint": "En utstedt faktura beholdes som skattemessig bevis, med PDF-en sin. Du kan beholde den her, i Slettede Fakturaer, eller i arkivet."
+    },
+    "datesOnSend": "Fylles ut når fakturaen endres til Utstedt.",
+    "paymentDraftTitle": "Fakturaen er et utkast",
+    "paymentDraftText": "Det kan ikke registreres betalinger på faktura {{number}} så lenge den er et utkast. Endre den først til Utstedt med Rediger-knappen.",
+    "sendDraftTitle": "Fakturaen er et utkast",
+    "sendDraftText": "Faktura {{number}} kan ikke sendes til kunden så lenge den er et utkast. Endre den først til Utstedt med Rediger-knappen.",
+    "issue": {
+      "title": "Å utstede fakturaen betyr å sende den til kunden",
+      "paper": "Levert på papir",
+      "paperHint": "Fakturaen sendes til din egen e-postadresse, som bevis, sammen med notatet.",
+      "email": "Kundens e-post",
+      "emailInvalid": "Skriv en gyldig e-postadresse (f.eks. navn@firma.no).",
+      "note": "Notat",
+      "noteRequired": "For en faktura levert på papir, skriv et notat (f.eks. «Levert personlig til kunden»).",
+      "noteHint": "Notatet vises i e-posten og blir stående på fakturaen.",
+      "button": "Utsted og send",
+      "dateLabel": "Fakturadato",
+      "today": "i dag",
+      "anafLabel": "ANAF-frist (e-Factura)",
+      "anafValue": "{{date}} ({{days}} virkedager)",
+      "foreignLabel": "e-Factura",
+      "foreignValue": "Inngår ikke (kunde fra et annet EU-land)",
+      "d390Label": "Erklæring 390 (VIES)",
+      "d390Value": "husk å levere den innen {{date}}",
+      "sending": "Sender…",
+      "doneTitle": "Fakturaen er utstedt",
+      "doneText": "Faktura {{number}} ble sendt til {{email}}. Fakturadato: {{date}}.",
+      "doneAnaf": "Merk: neste steg er e-Factura — send den til ANAF innen {{date}}.",
+      "doneD390": "Merk: husk å levere erklæring 390 (VIES) innen {{date}}.",
+      "failTitle": "Fakturaen ble ikke utstedt",
+      "failText": "E-posten til {{email}} kunne ikke sendes, så fakturaen forble et utkast, uten dato. Sjekk adressen og prøv igjen.",
+      "anafDeadlineTop": "ANAF-frist",
+      "d390DeadlineTop": "Frist for erklæring 390",
+      "noVat": "Firmaet er ikke MVA-registrert (Innstillinger → Firmadata)."
     }
   },
   "materials": {
@@ -1424,7 +1466,8 @@
       "purgeOnlyRecord": "Bare dette materialet slettes; ingenting annet avhenger av det.",
       "blockedTitle": "{{name}} kan ikke slettes permanent",
       "blockedHint": "Du kan beholde det her, i Slettede Materialer, eller i arkivet."
-    }
+    },
+    "tabLabel": "Materialer"
   },
   "reports": {
     "period": "Periode",
@@ -3137,6 +3180,145 @@
       "sentText": "Rapport {{no}} er sendt til {{to}} med PDF vedlagt. Svarer kunden, kommer svaret til firmaets e-post.",
       "failTitle": "Rapporten kunne ikke sendes",
       "failText": "Sjekk adressen og tilkoblingen, og prøv igjen."
+    }
+  },
+  "handovers": {
+    "pageTitle": "Overlevering",
+    "add": "Ny overlevering",
+    "searchPlaceholder": "Søk etter nummer, arbeid eller kunde...",
+    "statusAll": "Alle statuser",
+    "info": "Overleveringsprotokollen beviser at du har overlevert arbeidet og at kunden har mottatt det. Du bestemmer, som elektriker, hvilke dokumenter du overleverer.",
+    "empty": "Ingen overleveringer ennå. Når du er ferdig med en jobb, lager du overleveringsprotokollen her.",
+    "table": {
+      "number": "Nr.",
+      "work": "Arbeid",
+      "client": "Kunde",
+      "date": "Dato",
+      "status": "Status",
+      "actions": "Handlinger"
+    },
+    "status": {
+      "draft": "Utkast",
+      "sent": "Sendt til signering",
+      "signed_online": "Signert elektronisk",
+      "signed_paper": "Signert på papir",
+      "canceled": "Kansellert"
+    },
+    "actions": {
+      "edit": "Rediger",
+      "view": "Vis",
+      "pdf": "Last ned PDF",
+      "send": "Send til kunden for signering",
+      "paper": "Signert på papir",
+      "cancel": "Kanseller protokollen",
+      "delete": "Slett",
+      "resend": "Send den signerte PDF-en på nytt"
+    },
+    "form": {
+      "titleNew": "Ny overlevering",
+      "titleEdit": "Rediger overlevering",
+      "work": "Arbeid",
+      "workPlaceholder": "Velg arbeidet...",
+      "noWork": "Du har ingen arbeid med kunde. Legg til et arbeid først.",
+      "addWork": "Legg til et arbeid",
+      "alreadyHandover": "har allerede protokoll",
+      "date": "Overleveringsdato",
+      "executed": "Utført arbeid",
+      "executedHint": "Fylt ut fra det aksepterte tilbudet. Du kan endre det.",
+      "documents": "Overleverte dokumenter",
+      "documentsHint": "Kryss av bare det du faktisk overleverer til kunden.",
+      "otherDocs": "Andre dokumenter (ett per linje)",
+      "warranty": "Garanti (måneder)",
+      "warrantyHint": "0 = garantien etter loven",
+      "remarks": "Kundens merknader",
+      "remarksPlaceholder": "Ingen innvendinger.",
+      "save": "Lagre",
+      "cancel": "Avbryt",
+      "saved": "Overleveringsprotokollen er lagret.",
+      "editResets": "Protokollen er allerede sendt. Hvis du endrer den, er lenken ikke lenger gyldig, og du signerer på nytt.",
+      "errorWork": "Velg arbeidet.",
+      "errorGeneric": "Protokollen kunne ikke lagres. Prøv igjen."
+    },
+    "docs": {
+      "schema": "Koblingsskjema for installasjonen",
+      "earthReport": "Måleprotokoll for jordelektrode",
+      "insulationReport": "Måleprotokoll for isolasjonsmotstand",
+      "conformity": "Samsvarserklæring",
+      "warrantyCert": "Garantibevis",
+      "manuals": "Bruksanvisninger for utstyret"
+    },
+    "view": {
+      "title": "Overleveringsprotokoll {{number}}",
+      "executed": "Utført arbeid",
+      "documents": "Overleverte dokumenter",
+      "noDocuments": "Ingen dokumenter ble overlevert.",
+      "warranty": "Garanti",
+      "warrantyMonths": "{{n}} måneder",
+      "warrantyLegal": "I henhold til loven",
+      "remarks": "Kundens merknader",
+      "noRemarks": "Ingen innvendinger.",
+      "signatures": "Signaturer",
+      "providerSigned": "Du (Entreprenør): signert {{date}}",
+      "providerMissing": "Du (Entreprenør): ikke signert ennå — du signerer ved sending",
+      "signingSent": "Lenke sendt til {{email}} {{date}}. Kunden har ikke signert ennå.",
+      "signingOpened": "Kunden har åpnet lenken.",
+      "signedOnline": "Signert elektronisk av {{name}} {{date}}.",
+      "signedPaper": "Signert på papir {{date}}.",
+      "canceled": "Protokollen er kansellert.",
+      "close": "Lukk"
+    },
+    "send": {
+      "title": "Send til kunden for signering",
+      "intro": "Kunden får en lenke på e-post og signerer på telefon eller PC, uten konto. Etter signering får dere begge den signerte PDF-en.",
+      "email": "Kundens e-post",
+      "submit": "Send",
+      "sending": "Sender...",
+      "sentTitle": "Protokollen er sendt",
+      "sentText": "Vi sendte protokoll {{number}} til {{email}}. Når kunden signerer, får dere begge den signerte PDF-en på e-post.",
+      "failedTitle": "Protokollen ble ikke sendt",
+      "failedText": "E-posten kunne ikke sendes. Sjekk adressen og prøv igjen.",
+      "errorEmail": "Skriv en gyldig e-postadresse.",
+      "close": "Lukk"
+    },
+    "paper": {
+      "title": "Signert på papir?",
+      "text": "Bekreft bare hvis du har skrevet ut protokollen og dere begge har signert den. Ta vare på originalen.",
+      "yes": "Ja, den er signert",
+      "done": "Protokollen er merket som signert på papir."
+    },
+    "cancelConfirm": {
+      "title": "Kansellere protokollen?",
+      "text": "Lenken som er sendt til kunden slutter å virke. Protokollen blir stående i listen som kansellert.",
+      "yes": "Ja, kanseller"
+    },
+    "deleteConfirm": {
+      "title": "Slette protokollen?",
+      "text": "Utkastet slettes permanent.",
+      "yes": "Ja, slett"
+    },
+    "resent": "Den signerte PDF-en er sendt på nytt til begge parter.",
+    "actionFailed": "Handlingen mislyktes. Prøv igjen.",
+    "notEditable": "En signert eller kansellert protokoll kan ikke endres.",
+    "providerSign": {
+      "title": "Signer protokollen før sending",
+      "intro": "Kunden mottar protokoll {{number}} allerede signert av deg, som Entreprenør. Sjekk dokumentet, og signer deretter.",
+      "viewPdf": "Se protokollen (PDF)",
+      "nameLabel": "Underskriverens navn",
+      "savedLabel": "Din lagrede signatur",
+      "redraw": "Tegn en annen signatur",
+      "drawLabel": "Din signatur",
+      "drawHint": "Signer her med musen eller fingeren",
+      "clear": "Fjern",
+      "save": "Lagre signaturen for fremtidige dokumenter",
+      "cancel": "Avbryt",
+      "submit": "Signer som Entreprenør",
+      "signing": "Signerer…",
+      "signedToast": "Protokollen er signert av deg.",
+      "errorName": "Skriv underskriverens navn.",
+      "errorSignature": "Tegn signaturen i feltet.",
+      "errorLocked": "Protokollen er allerede signert eller kansellert; signaturen kan ikke endres.",
+      "errorInvalid": "Signaturen eller navnet er ikke gyldig. Tegn på nytt og prøv igjen.",
+      "errorGeneric": "Protokollen kunne ikke signeres. Prøv igjen."
     }
   }
 }
