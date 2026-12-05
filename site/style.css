@@ -2243,7 +2243,8 @@ html.watch-modal-open { overflow: hidden; }
 [data-theme="light"] .ai-signal.is-live .ai-signal-line--strong.is-active { text-shadow: none; }
 [data-theme="light"] .ai-signal-bars span { background: rgba(100, 116, 139, .22); }
 @media (max-width: 968px) {
-    .ai-signal { order: 2; margin-top: 28px; }
+    /* Telefon / tabletă (5 dec 2026, PO): imediat sub scena cosmică, ca pe calculator, apoi titlul. */
+    .ai-signal { order: -1; margin-top: 4px; }
 }
 /* Ecran lat, dar îngust (969–1150px): coloana e mai strâmtă, textul puțin mai mic ca să încapă în toate limbile. */
 @media (min-width: 969px) and (max-width: 1150px) {

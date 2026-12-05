@@ -140,7 +140,9 @@
     .mini-dashboard-mockup { order: 1; margin-top: 28px; }
     /* Titlul coboară 0,5 cm sub scenă; titlul și textul sunt centrate în pagină
        (decizia PO, 5 oct 2026). */
-    .hero-content h1 { margin-top: 19px; }
+    /* Ridicarea titlului de pe calculator (style.css: top -94px, margin-bottom -56px, 2 dec 2026) NU se aplică
+       pe o coloană — acolo titlul urca peste scenă (5 dec 2026). */
+    .hero-content h1 { margin-top: 19px; top: 0; margin-bottom: 16px; }
     .hero-content h1,
     .hero-subtitle { text-align: center; }
     .hero-content h1,
