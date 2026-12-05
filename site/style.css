@@ -1229,6 +1229,18 @@ a.mockup-body:focus-visible { outline: 2px solid var(--accent-color); outline-of
 }
 
 .workflow-chain > .arrow { margin-top: 2.1rem; }
+/* /ro/ are 12 pași (Predare Lucrări, e-Factura, Registre): pe ecran lat, 2 rânduri a câte 6, fără derulare.
+   Coloanele: pas, săgeată × 6; săgeata de la capătul primului rând duce spre rândul al doilea. */
+@media (min-width: 900px) {
+    .workflow-chain:has(> a.workflow-step:nth-of-type(10)) {
+        display: grid;
+        grid-template-columns: repeat(6, minmax(0, 1fr) auto);
+        row-gap: 28px;
+        column-gap: 10px;
+        overflow-x: visible;
+    }
+    .workflow-chain:has(> a.workflow-step:nth-of-type(10)) > .workflow-step { min-width: 0; }
+}
 
 .workflow-step {
     text-align: center;
@@ -2164,7 +2176,7 @@ html.watch-modal-open { overflow: hidden; }
    Poziția verticală (la mijloc între „Experiență umană · Era AI” și linie) o pune site/hero-align.js. */
 .ai-signal { position: relative; text-align: center; padding: 0 12px; }
 .ai-signal-title {
-    margin: 0 0 12px;
+    margin: 0 0 10px;
     font-size: 1.2rem;
     font-weight: 800;
     letter-spacing: .02em;
@@ -2185,8 +2197,9 @@ html.watch-modal-open { overflow: hidden; }
     margin: 0;
     color: var(--text-heading);
     opacity: .86;
-    font-size: .95rem;
-    line-height: 1.55;
+    font-size: .9rem;
+    line-height: 1.5;
+    text-wrap: balance; /* rânduri egale — fără un cuvânt rămas singur pe ultimul rând */
 }
 .ai-signal.is-live .ai-signal-line {
     position: absolute;
@@ -2199,7 +2212,7 @@ html.watch-modal-open { overflow: hidden; }
 .ai-signal.is-live .ai-signal-line.is-active { position: relative; opacity: .9; filter: none; transform: none; }
 .ai-signal-line--strong { font-weight: 700; letter-spacing: .01em; }
 .ai-signal.is-live .ai-signal-line--strong.is-active { opacity: 1; color: var(--accent-color); text-shadow: 0 0 18px rgba(255, 193, 7, .28); }
-.ai-signal-bars { display: none; justify-content: center; gap: 6px; margin-top: 14px; }
+.ai-signal-bars { display: none; justify-content: center; gap: 6px; margin-top: 12px; }
 .ai-signal.is-live .ai-signal-bars { display: flex; }
 .ai-signal-bars span {
     position: relative;
@@ -2231,4 +2244,38 @@ html.watch-modal-open { overflow: hidden; }
 [data-theme="light"] .ai-signal-bars span { background: rgba(100, 116, 139, .22); }
 @media (max-width: 968px) {
     .ai-signal { order: 2; margin-top: 28px; }
+}
+/* Ecran lat, dar îngust (969–1150px): coloana e mai strâmtă, textul puțin mai mic ca să încapă în toate limbile. */
+@media (min-width: 969px) and (max-width: 1150px) {
+    .ai-signal-title { font-size: 1.05rem; margin-bottom: 8px; }
+    .ai-signal-line { font-size: .84rem; }
+    .ai-signal-bars { margin-top: 10px; }
+}
+
+/* Fraza „cameleon” (5 decembrie 2026, PO): își schimbă culorile pe rând — verde, turcoaz, albastru,
+   violet, roz, auriu și înapoi la verde — cu o strălucire discretă care își schimbă și ea culoarea. */
+.ai-signal-line--alien { font-weight: 700; }
+.ai-signal.is-live .ai-signal-line--alien.is-active,
+.ai-signal.is-static .ai-signal-line--alien {
+    opacity: 1;
+    background: linear-gradient(90deg, #22c55e, #a3e635, #4ade80, #22c55e);
+    background-size: 200% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: ai-signal-chameleon 9s linear infinite;
+}
+@keyframes ai-signal-chameleon {
+    0%   { background-position: 0% 0;   filter: hue-rotate(0deg)   drop-shadow(0 0 10px rgba(74, 222, 128, .35)); }
+    100% { background-position: 200% 0; filter: hue-rotate(360deg) drop-shadow(0 0 10px rgba(74, 222, 128, .35)); }
+}
+.ai-signal.is-static .ai-signal-line--alien { animation: none; }
+[data-theme="light"] .ai-signal.is-live .ai-signal-line--alien.is-active,
+[data-theme="light"] .ai-signal.is-static .ai-signal-line--alien {
+    background-image: linear-gradient(90deg, #15803d, #4d7c0f, #047857, #15803d);
+    animation-name: ai-signal-chameleon-light;
+}
+@keyframes ai-signal-chameleon-light {
+    0%   { background-position: 0% 0;   filter: hue-rotate(0deg); }
+    100% { background-position: 200% 0; filter: hue-rotate(360deg); }
 }

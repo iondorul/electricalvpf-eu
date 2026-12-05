@@ -45,9 +45,9 @@
     <!-- Aceeași versiune Font Awesome ca aplicația (frontend/*.html) — iconițele modulelor din secțiunea Planuri. -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/site/style.css?v=20261205-ai-signal">
+    <link rel="stylesheet" href="/site/style.css?v=20261205-flow-12">
     <link rel="stylesheet" href="/site/newsletter-popup.css?v=20261021-i18n10">
-    <link rel="stylesheet" href="/site/about.css?v=20261005-field-experience">
+    <link rel="stylesheet" href="/site/about.css?v=20261205-slow-colors">
     <link rel="stylesheet" href="/site/cosmos.css?v=20261005-mobile-cosmos4">
     <link rel="stylesheet" href="/site/plans.css?v=20261015-fine-outlines-no-hover">
     <link rel="stylesheet" href="/site/module-previews.css?v=20261205-ro-modules3">
@@ -422,18 +422,20 @@
                     <span class="cosmos-caption" data-about-text="era">Experiență umană · Era AI</span>
                 </div>
                 <!-- „Creat cu AI” (5 decembrie 2026, textul PO): o „transmisie” între scena cosmică și linia subțire —
-                     titlul cu gradient care curge, apoi cele 4 fraze, pe rând (site/ai-signal.js). Tot textul e în pagină
+                     titlul cu gradient care curge, apoi cele 6 fraze, pe rând (site/ai-signal.js). Tot textul e în pagină
                      (Google, cititoare de ecran); fără mișcare (prefers-reduced-motion) frazele stau una sub alta.
                      Despre CUM e făcut softul — NU o funcție AI pentru utilizator. -->
                 <section class="ai-signal" aria-labelledby="aiSignalTitle">
-                    <h2 class="ai-signal-title" id="aiSignalTitle"><span data-i18n="aiSignalTitle">Laget med AI. Utvikles i AI-fart.</span></h2>
+                    <h2 class="ai-signal-title" id="aiSignalTitle"><span data-i18n="aiSignalTitle">Laget med AI. Utvikles sammen med AI.</span></h2>
                     <div class="ai-signal-stage">
-                        <p class="ai-signal-line is-active" data-i18n="aiSignal1">ElectricalVPF er bygget fra bunnen av med hjelp fra kunstig intelligens, og utvikler seg sammen med den.</p>
-                        <p class="ai-signal-line" data-i18n="aiSignal2">Etter hvert som AI blir bedre, øker også mulighetene for å utvikle, optimalisere og fornye ElectricalVPF.</p>
+                        <p class="ai-signal-line is-active" data-i18n="aiSignal1">ElectricalVPF er bygget fra bunnen av med hjelp fra kunstig intelligens, og fortsetter å utvikle seg sammen med den.</p>
+                        <p class="ai-signal-line" data-i18n="aiSignal2">Etter hvert som AI-teknologien blir bedre, øker også mulighetene for å utvikle, optimalisere og fornye ElectricalVPF.</p>
+                        <p class="ai-signal-line" data-i18n="aiSignal5">ElectricalVPF er bygget fra bunnen av i 2026 og utvikles kontinuerlig, slik at ideer og nyvinninger raskt blir nyttige funksjoner for bedriften din.</p>
                         <p class="ai-signal-line ai-signal-line--strong" data-i18n="aiSignal3">Mer intelligens. Mer fart. Mer verdi for bedriften din.</p>
-                        <p class="ai-signal-line" data-i18n="aiSignal4">Vi lager ikke bare programvare for i dag. Vi bygger en plattform klar for fremtiden.</p>
+                        <p class="ai-signal-line ai-signal-line--alien" data-i18n="aiSignal6">Moderne programvare som stadig utvikles sammen med AI. Det en elektriker mangler i dag, kan bli en funksjon i ElectricalVPF i morgen.</p>
+                        <p class="ai-signal-line" data-i18n="aiSignal4">Vi lager ikke bare programvare for i dag. Vi utvikler en plattform klar til å utvikle seg med fremtidens teknologi.</p>
                     </div>
-                    <div class="ai-signal-bars" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+                    <div class="ai-signal-bars" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
                 </section>
                 <!-- Preview General Panel — aceleași clase și aceleași valori vizuale ca pagina reală
                      (frontend/general-panel.html: .kpi-card/.kpi-icon/.kpi-title/.kpi-value, .content-card,
@@ -708,6 +710,7 @@
                 <h2 data-i18n="workflowTitle">Fra første telefonsamtale til betaling</h2>
                 <p data-i18n="workflowSubtitle">Samle hele oppdraget i én arbeidsflyt.</p>
             </div>
+            <!-- Pe /ro/: 12 pași, pe 2 rânduri (Predare Lucrări, e-Factura, Registre = data-ro-only; generatorul renumerotează în celelalte limbi). -->
             <div class="workflow-chain">
                 <a class="workflow-step" href="https://electricalvpf.app/frontend/login.html?returnSite=eu&return=clients" data-app-page="customers.html"><i class="fas fa-users" aria-hidden="true"></i><span>01</span><strong data-i18n="planMod_clients">Kunder</strong><span class="wf-tip-source" data-i18n="wfTip_clients" hidden="">Samle kundeopplysninger og ha dem lett tilgjengelig.</span></a>
                 <span class="arrow">→</span>
@@ -720,8 +723,14 @@
                 <a class="workflow-step" href="https://electricalvpf.app/frontend/login.html?returnSite=eu&return=offers" data-app-page="offers.html"><i class="fas fa-file-signature" aria-hidden="true"></i><span>05</span><strong data-i18n="planMod_offers">Tilbud</strong><span class="wf-tip-source" data-i18n="wfTip_offers" hidden="">Kunden vet prisen før du begynner.</span></a>
                 <span class="arrow">→</span>
                 <a class="workflow-step" href="https://electricalvpf.app/frontend/login.html?returnSite=eu&return=contracts" data-app-page="contracts.html"><i class="fas fa-file-contract" aria-hidden="true"></i><span>06</span><strong data-i18n="planMod_contracts">Kontrakter</strong><span class="wf-tip-source" data-i18n="wfTip_contracts" hidden="">Få avtalen på plass skriftlig før arbeidet starter.</span></a>
+                
+                
                 <span class="arrow">→</span>
                 <a class="workflow-step" href="https://electricalvpf.app/frontend/login.html?returnSite=eu&return=invoices" data-app-page="invoices.html"><i class="fas fa-file-invoice-dollar" aria-hidden="true"></i><span>07</span><strong data-i18n="planMod_invoices">Fakturaer</strong><span class="wf-tip-source" data-i18n="wfTip_invoices" hidden="">Utført arbeid faktureres og følges opp til det er betalt.</span></a>
+                
+                
+                
+                
                 <span class="arrow">→</span>
                 <a class="workflow-step" href="https://electricalvpf.app/frontend/login.html?returnSite=eu&return=reports" data-app-page="reports.html"><i class="fas fa-chart-line" aria-hidden="true"></i><span>08</span><strong data-i18n="planMod_reports">Rapporter</strong><span class="wf-tip-source" data-i18n="wfTip_reports" hidden="">Få en oversikt over inntekter, utgifter og resultater.</span></a>
                 <span class="arrow">→</span>
@@ -826,14 +835,14 @@
     <!-- Scripturi -->
     <!-- config.js e fișierul aplicației (nemodificat): de aici vine API_BASE_URL folosit la verificarea sesiunii. -->
     <script src="/frontend/js/config.js?v=20260928-remember"></script>
-    <script src="/site/translations.js?v=20261205-ai-signal"></script>
+    <script src="/site/translations.js?v=20261205-gold-back"></script>
     <script src="/site/plans-i18n.js?v=20261202-ro-modules"></script>
     <script src="/site/proofs-i18n.js?v=no-copy-review-1"></script>
     <script src="/site/language-dropdown.js?v=20261017-seo-10"></script>
     <script src="/site/help-menu.js?v=20260929-mail-choices"></script>
-    <script src="/site/about.js?v=20261005-field-experience"></script>
+    <script src="/site/about.js?v=20261205-no-context"></script>
     <script src="/site/cosmos.js?v=20260929-cosmos" defer=""></script>
-    <script src="/site/ai-signal.js?v=20261205-ai-signal" defer=""></script>
+    <script src="/site/ai-signal.js?v=20261205-ai-read" defer=""></script>
     <script src="/site/hero-align.js?v=20261205-ai-signal2" defer=""></script>
     <script src="/site/plans.js?v=20261202-ro-modules"></script>
     <script src="https://electricalvpf.app/frontend/js/plan-allowances.js?v=20261015-shared-outlines"></script>

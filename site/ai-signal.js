@@ -1,5 +1,5 @@
-/* Vitrina — „Creat cu AI” (5 decembrie 2026, textul PO): cele 4 fraze apar pe rând, ca o transmisie.
-   Fiecare frază stă ~4,6 s (fraza evidențiată ~5,4 s); bara ei de sub text se umple în acest timp.
+/* Vitrina — „Creat cu AI” (5 decembrie 2026, textul PO): cele 6 fraze apar pe rând, ca o transmisie.
+   Fiecare frază stă cât e nevoie s-o citești (după numărul de cuvinte) + 2 s; bara ei se umple în acest timp.
    Mouse deasupra / focus = pauză. Fără mișcare (prefers-reduced-motion) nu rulează nimic: CSS-ul arată
    frazele una sub alta. Tot textul e mereu în pagină (doar opacitatea se schimbă). */
 (function () {
@@ -14,7 +14,12 @@
   var stage = box.querySelector(".ai-signal-stage");
   var i = 0, timer = null, paused = false, started = 0, remaining = 0;
 
-  function dwell(n) { return lines[n].classList.contains("ai-signal-line--strong") ? 5400 : 4600; }
+  // Timpul pe ecran = cât îi ia unui om obișnuit să citească fraza (≈3 cuvinte pe secundă), plus 2 secunde.
+  // Se numără cuvintele textului afișat, deci fiecare limbă primește timpul ei.
+  function dwell(n) {
+    var words = (lines[n].textContent || "").trim().split(/\s+/).length;
+    return Math.max(4500, 2000 + words * 340);
+  }
 
   // Scena ia înălțimea celei mai lungi fraze (traducerile au lungimi diferite) — nimic nu „sare”.
   function fitStage() {
