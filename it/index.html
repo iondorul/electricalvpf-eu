@@ -45,7 +45,7 @@
     <!-- Aceeași versiune Font Awesome ca aplicația (frontend/*.html) — iconițele modulelor din secțiunea Planuri. -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/site/style.css?v=20261202-proof-eu2">
+    <link rel="stylesheet" href="/site/style.css?v=20261205-ai-signal">
     <link rel="stylesheet" href="/site/newsletter-popup.css?v=20261021-i18n10">
     <link rel="stylesheet" href="/site/about.css?v=20261005-field-experience">
     <link rel="stylesheet" href="/site/cosmos.css?v=20261005-mobile-cosmos4">
@@ -421,12 +421,28 @@
                     <a class="cosmos-core" href="https://electricalvpf.app/frontend/login.html?returnSite=eu" aria-label="Accedi" data-i18n-aria-label="login"><svg viewBox="0 0 30 38" aria-hidden="true"><path d="M18 3 5 22h10l-3 13 13-20H15Z"></path></svg></a>
                     <span class="cosmos-caption" data-about-text="era">Experiență umană · Era AI</span>
                 </div>
+                <!-- „Creat cu AI” (5 decembrie 2026, textul PO): o „transmisie” între scena cosmică și linia subțire —
+                     titlul cu gradient care curge, apoi cele 4 fraze, pe rând (site/ai-signal.js). Tot textul e în pagină
+                     (Google, cititoare de ecran); fără mișcare (prefers-reduced-motion) frazele stau una sub alta.
+                     Despre CUM e făcut softul — NU o funcție AI pentru utilizator. -->
+                <section class="ai-signal" aria-labelledby="aiSignalTitle">
+                    <h2 class="ai-signal-title" id="aiSignalTitle"><span data-i18n="aiSignalTitle">Creato con l'AI. Evolve alla velocità dell'AI.</span></h2>
+                    <div class="ai-signal-stage">
+                        <p class="ai-signal-line is-active" data-i18n="aiSignal1">ElectricalVPF è costruito da zero con l'aiuto dell'intelligenza artificiale ed evolve insieme a essa.</p>
+                        <p class="ai-signal-line" data-i18n="aiSignal2">Man mano che l'AI avanza, crescono anche le possibilità di sviluppo, ottimizzazione e innovazione di ElectricalVPF.</p>
+                        <p class="ai-signal-line ai-signal-line--strong" data-i18n="aiSignal3">Più intelligenza. Più velocità. Più valore per la tua attività.</p>
+                        <p class="ai-signal-line" data-i18n="aiSignal4">Non costruiamo solo software per il presente. Costruiamo una piattaforma pronta per il futuro.</p>
+                    </div>
+                    <div class="ai-signal-bars" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+                </section>
                 <!-- Preview General Panel — aceleași clase și aceleași valori vizuale ca pagina reală
                      (frontend/general-panel.html: .kpi-card/.kpi-icon/.kpi-title/.kpi-value, .content-card,
                      tabel + badge-uri de status). Stilurile sunt în site/style.css ("Preview General Panel").
                      Datele sunt DEMO. Adresa din bară e doar text (imagine, nu browser real). Tot corpul panoului e UN singur
                      link [data-panel-link] spre login; site/session-redirect.js îl îndreaptă spre General Panel
                      când există o sesiune. -->
+                <!-- Linia subțire de deasupra panoului: pe aceeași linie cu cea din stânga (poziționată de site/hero-align.js; doar pe ecran lat). -->
+                <div class="hero-rule" aria-hidden="true"></div>
                 <div class="mini-dashboard-mockup">
                     <div class="mockup-topbar">
                         <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
@@ -810,13 +826,15 @@
     <!-- Scripturi -->
     <!-- config.js e fișierul aplicației (nemodificat): de aici vine API_BASE_URL folosit la verificarea sesiunii. -->
     <script src="/frontend/js/config.js?v=20260928-remember"></script>
-    <script src="/site/translations.js?v=20261124-earth-menu"></script>
+    <script src="/site/translations.js?v=20261205-ai-signal"></script>
     <script src="/site/plans-i18n.js?v=20261202-ro-modules"></script>
     <script src="/site/proofs-i18n.js?v=no-copy-review-1"></script>
     <script src="/site/language-dropdown.js?v=20261017-seo-10"></script>
     <script src="/site/help-menu.js?v=20260929-mail-choices"></script>
     <script src="/site/about.js?v=20261005-field-experience"></script>
     <script src="/site/cosmos.js?v=20260929-cosmos" defer=""></script>
+    <script src="/site/ai-signal.js?v=20261205-ai-signal" defer=""></script>
+    <script src="/site/hero-align.js?v=20261205-ai-signal2" defer=""></script>
     <script src="/site/plans.js?v=20261202-ro-modules"></script>
     <script src="https://electricalvpf.app/frontend/js/plan-allowances.js?v=20261015-shared-outlines"></script>
     <script src="/site/proofs.js?v=20260930-seo-urls"></script>

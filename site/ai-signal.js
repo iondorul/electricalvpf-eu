@@ -1,0 +1,79 @@
+/* Vitrina — „Creat cu AI” (5 decembrie 2026, textul PO): cele 4 fraze apar pe rând, ca o transmisie.
+   Fiecare frază stă ~4,6 s (fraza evidențiată ~5,4 s); bara ei de sub text se umple în acest timp.
+   Mouse deasupra / focus = pauză. Fără mișcare (prefers-reduced-motion) nu rulează nimic: CSS-ul arată
+   frazele una sub alta. Tot textul e mereu în pagină (doar opacitatea se schimbă). */
+(function () {
+  "use strict";
+  var box = document.querySelector(".ai-signal");
+  if (!box) return;
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
+  if (reduce.matches) { box.classList.add("is-static"); return; }
+
+  var lines = box.querySelectorAll(".ai-signal-line");
+  var bars = box.querySelectorAll(".ai-signal-bars span");
+  var stage = box.querySelector(".ai-signal-stage");
+  var i = 0, timer = null, paused = false, started = 0, remaining = 0;
+
+  function dwell(n) { return lines[n].classList.contains("ai-signal-line--strong") ? 5400 : 4600; }
+
+  // Scena ia înălțimea celei mai lungi fraze (traducerile au lungimi diferite) — nimic nu „sare”.
+  function fitStage() {
+    var h = 0;
+    for (var k = 0; k < lines.length; k++) h = Math.max(h, lines[k].offsetHeight);
+    stage.style.height = h + "px";
+  }
+
+  function show(n) {
+    for (var k = 0; k < lines.length; k++) {
+      lines[k].classList.toggle("is-active", k === n);
+      lines[k].setAttribute("aria-hidden", k === n ? "false" : "true");
+      bars[k].classList.toggle("is-done", k < n);
+      bars[k].classList.remove("is-running");
+    }
+    void bars[n].offsetWidth; // repornește animația barei
+    bars[n].style.animationDuration = dwell(n) + "ms";
+    bars[n].classList.add("is-running");
+    started = Date.now();
+    remaining = dwell(n);
+    schedule(remaining);
+  }
+
+  function schedule(ms) {
+    clearTimeout(timer);
+    timer = setTimeout(function () { i = (i + 1) % lines.length; show(i); }, ms);
+  }
+
+  function pause() {
+    if (paused) return;
+    paused = true;
+    clearTimeout(timer);
+    remaining = Math.max(400, remaining - (Date.now() - started));
+    box.classList.add("is-paused");
+  }
+  function resume() {
+    if (!paused) return;
+    paused = false;
+    box.classList.remove("is-paused");
+    started = Date.now();
+    schedule(remaining);
+  }
+
+  box.addEventListener("mouseenter", pause);
+  box.addEventListener("mouseleave", resume);
+  box.addEventListener("focusin", pause);
+  box.addEventListener("focusout", resume);
+  // Click pe o bară = acea frază.
+  for (var b = 0; b < bars.length; b++) {
+    (function (n) {
+      bars[n].addEventListener("click", function () { i = n; paused = false; box.classList.remove("is-paused"); show(n); });
+    })(b);
+  }
+  document.addEventListener("visibilitychange", function () { if (document.hidden) pause(); else resume(); });
+
+  box.classList.add("is-live");
+  fitStage();
+  window.addEventListener("resize", fitStage);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitStage);
+  if (window.MutationObserver) new MutationObserver(fitStage).observe(stage, { subtree: true, characterData: true, childList: true });
+  show(0);
+})();
