@@ -4182,5 +4182,38 @@
       "reverseCharge": "TVA: taxare inversă (o plătește clientul, în țara lui)"
     },
     "foreignHint": "Clientul e din altă țară: factura nu se trimite în RO e-Factura. Pentru firmele din UE, declari operațiunea în D390."
+  },
+  "docLang": {
+    "title": "Limba documentului",
+    "yes": "Da, trimite",
+    "no": "Nu",
+    "send": "Trimite",
+    "back": "Înapoi",
+    "pickHint": "Emailul și PDF-ul vor pleca în limba aleasă.",
+    "emailInvalid": "Adresa de email nu este corectă. Corecteaz-o înainte de a continua.",
+    "quote": {
+      "doc": "Oferta",
+      "question": "Ești sigur că vrei să trimiți oferta în limba {{language}}?",
+      "change": "Modifică limba ofertei",
+      "pick": "Alege limba ofertei"
+    },
+    "invoice": {
+      "doc": "Factura",
+      "question": "Ești sigur că vrei să trimiți factura în limba {{language}}?",
+      "change": "Modifică limba facturii",
+      "pick": "Alege limba facturii"
+    },
+    "contract": {
+      "doc": "Contractul",
+      "question": "Ești sigur că vrei să trimiți contractul în limba {{language}}?",
+      "change": "Modifică limba contractului",
+      "pick": "Alege limba contractului"
+    },
+    "handover": {
+      "doc": "Procesul-verbal",
+      "question": "Ești sigur că vrei să trimiți procesul-verbal în limba {{language}}?",
+      "change": "Modifică limba procesului-verbal",
+      "pick": "Alege limba procesului-verbal"
+    }
   }
 }

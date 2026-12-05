@@ -3320,5 +3320,38 @@
       "errorInvalid": "De handtekening of naam is niet geldig. Teken opnieuw en probeer het nog eens.",
       "errorGeneric": "Het proces-verbaal kon niet worden ondertekend. Probeer het opnieuw."
     }
+  },
+  "docLang": {
+    "title": "Taal van het document",
+    "yes": "Ja, versturen",
+    "no": "Nee",
+    "send": "Versturen",
+    "back": "Terug",
+    "pickHint": "De e-mail en de pdf gaan uit in de taal die je kiest.",
+    "emailInvalid": "Het e-mailadres is niet geldig. Corrigeer het voordat je verdergaat.",
+    "quote": {
+      "doc": "Offerte",
+      "question": "Weet je zeker dat je de offerte in het {{language}} wilt versturen?",
+      "change": "Taal van de offerte wijzigen",
+      "pick": "Kies de taal van de offerte"
+    },
+    "invoice": {
+      "doc": "Factuur",
+      "question": "Weet je zeker dat je de factuur in het {{language}} wilt versturen?",
+      "change": "Taal van de factuur wijzigen",
+      "pick": "Kies de taal van de factuur"
+    },
+    "contract": {
+      "doc": "Contract",
+      "question": "Weet je zeker dat je het contract in het {{language}} wilt versturen?",
+      "change": "Taal van het contract wijzigen",
+      "pick": "Kies de taal van het contract"
+    },
+    "handover": {
+      "doc": "Opleverrapport",
+      "question": "Weet je zeker dat je het opleverrapport in het {{language}} wilt versturen?",
+      "change": "Taal van het rapport wijzigen",
+      "pick": "Kies de taal van het rapport"
+    }
   }
 }

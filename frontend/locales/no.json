@@ -3320,5 +3320,38 @@
       "errorInvalid": "Signaturen eller navnet er ikke gyldig. Tegn på nytt og prøv igjen.",
       "errorGeneric": "Protokollen kunne ikke signeres. Prøv igjen."
     }
+  },
+  "docLang": {
+    "title": "Dokumentets språk",
+    "yes": "Ja, send",
+    "no": "Nei",
+    "send": "Send",
+    "back": "Tilbake",
+    "pickHint": "E-posten og PDF-en sendes på språket du velger.",
+    "emailInvalid": "E-postadressen er ikke gyldig. Rett den før du fortsetter.",
+    "quote": {
+      "doc": "Tilbud",
+      "question": "Er du sikker på at du vil sende tilbudet på {{language}}?",
+      "change": "Endre språket på tilbudet",
+      "pick": "Velg språk for tilbudet"
+    },
+    "invoice": {
+      "doc": "Faktura",
+      "question": "Er du sikker på at du vil sende fakturaen på {{language}}?",
+      "change": "Endre språket på fakturaen",
+      "pick": "Velg språk for fakturaen"
+    },
+    "contract": {
+      "doc": "Kontrakt",
+      "question": "Er du sikker på at du vil sende kontrakten på {{language}}?",
+      "change": "Endre språket på kontrakten",
+      "pick": "Velg språk for kontrakten"
+    },
+    "handover": {
+      "doc": "Overleveringsprotokoll",
+      "question": "Er du sikker på at du vil sende protokollen på {{language}}?",
+      "change": "Endre språket på protokollen",
+      "pick": "Velg språk for protokollen"
+    }
   }
 }

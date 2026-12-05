@@ -3774,5 +3774,38 @@
       "errorInvalid": "İmza veya ad geçerli değil. Yeniden çizip tekrar deneyin.",
       "errorGeneric": "Tutanak imzalanamadı. Tekrar deneyin."
     }
+  },
+  "docLang": {
+    "title": "Belge dili",
+    "yes": "Evet, gönder",
+    "no": "Hayır",
+    "send": "Gönder",
+    "back": "Geri",
+    "pickHint": "E-posta ve PDF seçtiğiniz dilde gönderilecek.",
+    "emailInvalid": "E-posta adresi geçerli değil. Lütfen devam etmeden önce düzeltin.",
+    "quote": {
+      "doc": "Teklif",
+      "question": "Teklifi şu dilde göndermek istediğinizden emin misiniz: {{language}}?",
+      "change": "Teklifin dilini değiştir",
+      "pick": "Teklifin dilini seçin"
+    },
+    "invoice": {
+      "doc": "Fatura",
+      "question": "Faturayı şu dilde göndermek istediğinizden emin misiniz: {{language}}?",
+      "change": "Faturanın dilini değiştir",
+      "pick": "Faturanın dilini seçin"
+    },
+    "contract": {
+      "doc": "Sözleşme",
+      "question": "Sözleşmeyi şu dilde göndermek istediğinizden emin misiniz: {{language}}?",
+      "change": "Sözleşmenin dilini değiştir",
+      "pick": "Sözleşmenin dilini seçin"
+    },
+    "handover": {
+      "doc": "Teslim tutanağı",
+      "question": "Tutanağı şu dilde göndermek istediğinizden emin misiniz: {{language}}?",
+      "change": "Tutanağın dilini değiştir",
+      "pick": "Tutanağın dilini seçin"
+    }
   }
 }

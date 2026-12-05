@@ -4048,5 +4048,38 @@
       "errorInvalid": "The signature or name is not valid. Draw again and retry.",
       "errorGeneric": "The certificate could not be signed. Try again."
     }
+  },
+  "docLang": {
+    "title": "Document language",
+    "yes": "Yes, send",
+    "no": "No",
+    "send": "Send",
+    "back": "Back",
+    "pickHint": "The email and the PDF will go out in the language you choose.",
+    "emailInvalid": "The email address is not valid. Please correct it before you continue.",
+    "quote": {
+      "doc": "Quote",
+      "question": "Are you sure you want to send the quote in {{language}}?",
+      "change": "Change the quote language",
+      "pick": "Choose the quote language"
+    },
+    "invoice": {
+      "doc": "Invoice",
+      "question": "Are you sure you want to send the invoice in {{language}}?",
+      "change": "Change the invoice language",
+      "pick": "Choose the invoice language"
+    },
+    "contract": {
+      "doc": "Contract",
+      "question": "Are you sure you want to send the contract in {{language}}?",
+      "change": "Change the contract language",
+      "pick": "Choose the contract language"
+    },
+    "handover": {
+      "doc": "Handover report",
+      "question": "Are you sure you want to send the handover report in {{language}}?",
+      "change": "Change the report language",
+      "pick": "Choose the report language"
+    }
   }
 }

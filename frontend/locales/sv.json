@@ -3339,5 +3339,38 @@
       "errorInvalid": "Underskriften eller namnet är inte giltigt. Rita igen och försök på nytt.",
       "errorGeneric": "Protokollet kunde inte signeras. Försök igen."
     }
+  },
+  "docLang": {
+    "title": "Dokumentets språk",
+    "yes": "Ja, skicka",
+    "no": "Nej",
+    "send": "Skicka",
+    "back": "Tillbaka",
+    "pickHint": "E-postmeddelandet och PDF-filen skickas på det språk du väljer.",
+    "emailInvalid": "E-postadressen är inte giltig. Rätta den innan du fortsätter.",
+    "quote": {
+      "doc": "Offert",
+      "question": "Är du säker på att du vill skicka offerten på {{language}}?",
+      "change": "Ändra språk på offerten",
+      "pick": "Välj språk för offerten"
+    },
+    "invoice": {
+      "doc": "Faktura",
+      "question": "Är du säker på att du vill skicka fakturan på {{language}}?",
+      "change": "Ändra språk på fakturan",
+      "pick": "Välj språk för fakturan"
+    },
+    "contract": {
+      "doc": "Avtal",
+      "question": "Är du säker på att du vill skicka avtalet på {{language}}?",
+      "change": "Ändra språk på avtalet",
+      "pick": "Välj språk för avtalet"
+    },
+    "handover": {
+      "doc": "Överlämningsprotokoll",
+      "question": "Är du säker på att du vill skicka protokollet på {{language}}?",
+      "change": "Ändra språk på protokollet",
+      "pick": "Välj språk för protokollet"
+    }
   }
 }

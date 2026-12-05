@@ -3343,5 +3343,38 @@
       "errorInvalid": "La firma o il nome non sono validi. Disegna di nuovo e riprova.",
       "errorGeneric": "Il verbale non è stato firmato. Riprova."
     }
+  },
+  "docLang": {
+    "title": "Lingua del documento",
+    "yes": "Sì, invia",
+    "no": "No",
+    "send": "Invia",
+    "back": "Indietro",
+    "pickHint": "L’email e il PDF partiranno nella lingua scelta.",
+    "emailInvalid": "L’indirizzo email non è valido. Correggilo prima di continuare.",
+    "quote": {
+      "doc": "Preventivo",
+      "question": "Sei sicuro di voler inviare il preventivo in {{language}}?",
+      "change": "Cambia la lingua del preventivo",
+      "pick": "Scegli la lingua del preventivo"
+    },
+    "invoice": {
+      "doc": "Fattura",
+      "question": "Sei sicuro di voler inviare la fattura in {{language}}?",
+      "change": "Cambia la lingua della fattura",
+      "pick": "Scegli la lingua della fattura"
+    },
+    "contract": {
+      "doc": "Contratto",
+      "question": "Sei sicuro di voler inviare il contratto in {{language}}?",
+      "change": "Cambia la lingua del contratto",
+      "pick": "Scegli la lingua del contratto"
+    },
+    "handover": {
+      "doc": "Verbale di consegna",
+      "question": "Sei sicuro di voler inviare il verbale in {{language}}?",
+      "change": "Cambia la lingua del verbale",
+      "pick": "Scegli la lingua del verbale"
+    }
   }
 }

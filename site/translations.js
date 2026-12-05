@@ -26,7 +26,7 @@ const translations = {
     planProCtaMonthly: "Go Pro - €49/mo",
     planProCtaYearly: "Go Pro - €470.40/yr",
     heroSubtitle:
-      "Less time lost on paperwork. More time for jobs and customers. Everything in one place: Clients, Work, Electric Calculator, Materials, Quotes, Contracts, Invoices, Reports.",
+      "No more chasing paperwork, phone calls and unpaid invoices. ElectricalVPF keeps it all under control while you get on with the job. Everything in one place: Clients, Work, Electric Calculator, Materials, Quotes, Contracts, Invoices, Reports.",
     heroProofText:
       "Export it any time, and cancel the Pro plan any time with no penalty. You pay through Stripe; your card details never reach us.",
     heroProofTitle:
@@ -44,7 +44,7 @@ const translations = {
     heroProof4Text:
       "The database is hosted in the EU. Encrypted connection, two-step sign-in.",
     heroTitle:
-      "Your electrical business. Smartly organised. Digitally controlled.",
+      "The electrical app that turns your business from a chaotic building site into a company that runs itself.",
     explore: "Explore the Platform",
     exploreShort: "Explore",
     previewHint: "Preview",
@@ -141,7 +141,7 @@ const translations = {
     planProCtaMonthly: "Treci la Pro - €49/lună",
     planProCtaYearly: "Treci la Pro - €470.40/an",
     heroSubtitle:
-      "Mai puțin timp pierdut cu actele. Mai mult timp pentru lucrări și clienți. Totul într-un singur loc: Clienți, Lucrări, Calculator Electric, Materiale Lucrări, Oferte, Contracte, Facturi, e-Factura, Registre, Rapoarte.",
+      "Nu mai alergi după hârtii, telefoane și facturi neîncasate, iar evidența fiscală se completează automat din facturile și plățile tale. ElectricalVPF le ține pe toate sub control, cât tu îți vezi de meserie. Totul într-un singur loc: Clienți, Lucrări, Calculator Electric, Materiale Lucrări, Oferte, Contracte, Facturi, e-Factura, Registre, Rapoarte.",
     heroProofText:
       "Le exporți oricând, iar planul Pro îl poți anula oricând, fără penalizare. Plătești prin Stripe; datele cardului nu ajung la noi.",
     heroProofTitle:
@@ -159,7 +159,7 @@ const translations = {
     heroProof4Text:
       "Baza de date e găzduită în UE. Conexiune criptată, autentificare în doi pași.",
     heroTitle:
-      "Afacerea ta electrică. Organizată inteligent. Controlată digital.",
+      "Aplicația electrică care îți transformă firma dintr‑un șantier haotic într‑o afacere care merge singură.",
     explore: "Explorează platforma",
     exploreShort: "Explorează",
     previewHint: "Previzualizare",
@@ -256,7 +256,7 @@ const translations = {
     planProCtaMonthly: "Перейти на Pro - €49/міс",
     planProCtaYearly: "Перейти на Pro - €470.40/рік",
     heroSubtitle:
-      "Менше часу на папери. Більше часу на роботи й клієнтів. Усе в одному місці: Клієнти, Роботи, Електричний калькулятор, Матеріали, Пропозиції, Контракти, Рахунки, Звіти.",
+      "Більше не потрібно бігати за паперами, дзвінками та неоплаченими рахунками. ElectricalVPF тримає все під контролем, поки ви займаєтеся своєю справою. Усе в одному місці: Клієнти, Роботи, Електричний калькулятор, Матеріали, Пропозиції, Контракти, Рахунки, Звіти.",
     heroProofText:
       "Експорт у будь-який момент, а план Pro можна скасувати будь-коли без штрафу. Платите через Stripe; дані картки до нас не потрапляють.",
     heroProofTitle:
@@ -274,7 +274,7 @@ const translations = {
     heroProof4Text:
       "База даних розміщена в ЄС. Зашифроване з’єднання, двоетапний вхід.",
     heroTitle:
-      "Ваш електромонтажний бізнес. Розумно організований. Під цифровим контролем.",
+      "Застосунок для електриків, який перетворює вашу фірму з хаотичного будмайданчика на бізнес, що працює сам.",
     explore: "Дослідити платформу",
     exploreShort: "Огляд",
     previewHint: "Попередній перегляд",
@@ -375,7 +375,7 @@ const translations = {
     planProCtaMonthly: "Pro'ya Geç - €49/ay",
     planProCtaYearly: "Pro'ya Geç - €470.40/yıl",
     heroSubtitle:
-      "Evrak işlerine daha az, işlerinize ve müşterilerinize daha çok zaman ayırın. Hepsi tek bir yerde: Müşteriler, İşler, Elektrik Hesap Makinesi, Malzemeler, Teklifler, Sözleşmeler, Faturalar, Raporlar.",
+      "Artık evrak, telefon ve tahsil edilmemiş faturaların peşinde koşmazsınız. Siz işinizi yaparken ElectricalVPF hepsini kontrol altında tutar. Hepsi tek bir yerde: Müşteriler, İşler, Elektrik Hesap Makinesi, Malzemeler, Teklifler, Sözleşmeler, Faturalar, Raporlar.",
     heroProofText:
       "İstediğiniz zaman dışa aktarın, Pro planını istediğiniz zaman cezasız iptal edin. Ödeme Stripe üzerinden yapılır; kart bilgileriniz bize ulaşmaz.",
     heroProofTitle:
@@ -393,7 +393,7 @@ const translations = {
     heroProof4Text:
       "Veritabanı AB'de barındırılır. Şifreli bağlantı, iki adımlı giriş.",
     heroTitle:
-      "Elektrik işiniz. Akıllıca düzenlenmiş. Dijital olarak kontrol altında.",
+      "Firmanızı kaotik bir şantiyeden kendi kendine işleyen bir işletmeye dönüştüren elektrik uygulaması.",
     explore: "Platformu Keşfet",
     exploreShort: "Keşfet",
     previewHint: "Önizleme",
@@ -487,7 +487,7 @@ const translations = {
     planProCtaMonthly: "Przejdź na Pro - €49/mies.",
     planProCtaYearly: "Przejdź na Pro - €470.40/rok",
     heroSubtitle:
-      "Mniej czasu traconego na papiery. Więcej czasu na zlecenia i klientów. Wszystko w jednym miejscu: Klienci, Zlecenia, Kalkulator Elektryczny, Materiały, Oferty, Umowy, Faktury, Raporty.",
+      "Koniec z bieganiem za papierami, telefonami i niezapłaconymi fakturami. ElectricalVPF trzyma wszystko pod kontrolą, a Ty robisz swoje. Wszystko w jednym miejscu: Klienci, Zlecenia, Kalkulator Elektryczny, Materiały, Oferty, Umowy, Faktury, Raporty.",
     heroProofText:
       "Wyeksportujesz je w dowolnym momencie, a plan Pro możesz anulować w dowolnym momencie, bez kary. Płacisz przez Stripe; dane karty do nas nie trafiają.",
     heroProofTitle:
@@ -505,7 +505,7 @@ const translations = {
     heroProof4Text:
       "Baza danych jest w UE. Szyfrowane połączenie, logowanie dwuetapowe.",
     heroTitle:
-      "Twoja firma elektryczna. Inteligentnie zorganizowana. Cyfrowo kontrolowana.",
+      "Aplikacja elektryczna, która zmienia Twoją firmę z chaotycznej budowy w biznes, który działa sam.",
     explore: "Poznaj platformę",
     exploreShort: "Poznaj",
     previewHint: "Podgląd",
@@ -601,7 +601,7 @@ const translations = {
     planProCtaMonthly: "Перейти на Pro - €49/мес",
     planProCtaYearly: "Перейти на Pro - €470.40/год",
     heroSubtitle:
-      "Меньше времени на бумаги. Больше времени на работы и клиентов. Всё в одном месте: Клиенты, Работы, Электрический калькулятор, Материалы, Предложения, Контракты, Счета, Отчёты.",
+      "Больше не нужно гоняться за бумагами, звонками и неоплаченными счетами. ElectricalVPF держит всё под контролем, пока вы занимаетесь своим делом. Всё в одном месте: Клиенты, Работы, Электрический калькулятор, Материалы, Предложения, Контракты, Счета, Отчёты.",
     heroProofText:
       "Экспорт в любой момент, а план Pro можно отменить в любой момент без штрафа. Платите через Stripe; данные карты к нам не попадают.",
     heroProofTitle:
@@ -619,7 +619,7 @@ const translations = {
     heroProof4Text:
       "База данных размещена в ЕС. Зашифрованное соединение, двухэтапный вход.",
     heroTitle:
-      "Ваш электромонтажный бизнес. Умно организован. Под цифровым контролем.",
+      "Приложение для электриков, которое превращает вашу фирму из хаотичной стройки в бизнес, который работает сам.",
     explore: "Изучить платформу",
     exploreShort: "Обзор",
     previewHint: "Предпросмотр",
@@ -713,7 +713,7 @@ const translations = {
     planProCtaMonthly: "Passa a Pro - €49/mese",
     planProCtaYearly: "Passa a Pro - €470.40/anno",
     heroSubtitle:
-      "Meno tempo perso con le carte. Più tempo per i lavori e per i clienti. Tutto in un unico posto: Clienti, Lavori, Calcolatore Elettrico, Materiali, Preventivi, Contratti, Fatture, Report.",
+      "Basta rincorrere carte, telefonate e fatture non pagate. ElectricalVPF tiene tutto sotto controllo, mentre tu fai il tuo mestiere. Tutto in un unico posto: Clienti, Lavori, Calcolatore Elettrico, Materiali, Preventivi, Contratti, Fatture, Report.",
     heroProofText:
       "Li esporti quando vuoi e puoi annullare il piano Pro quando vuoi, senza penali. Paghi tramite Stripe: i dati della carta non arrivano a noi.",
     heroProofTitle:
@@ -731,7 +731,7 @@ const translations = {
     heroProof4Text:
       "Il database è ospitato nell'UE. Connessione cifrata, accesso in due passaggi.",
     heroTitle:
-      "La tua impresa elettrica. Organizzata in modo intelligente. Controllata in digitale.",
+      "L’app elettrica che trasforma la tua impresa da un cantiere caotico in un’attività che va avanti da sola.",
     explore: "Esplora la Piattaforma",
     exploreShort: "Esplora",
     previewHint: "Anteprima",
@@ -824,7 +824,7 @@ const translations = {
     planProCtaMonthly: "Upgrade naar Pro - €49/mnd",
     planProCtaYearly: "Upgrade naar Pro - €470.40/jr",
     heroSubtitle:
-      "Minder tijd kwijt aan papierwerk. Meer tijd voor klussen en klanten. Alles op één plek: Klanten, Werk, Elektrische Calculator, Materialen, Offertes, Contracten, Facturen, Rapporten.",
+      "Geen gedoe meer met papierwerk, telefoontjes en onbetaalde facturen. ElectricalVPF houdt alles onder controle, terwijl jij je vak uitoefent. Alles op één plek: Klanten, Werk, Elektrische Calculator, Materialen, Offertes, Contracten, Facturen, Rapporten.",
     heroProofText:
       "Exporteer ze wanneer je wilt en zeg het Pro-abonnement op wanneer je wilt, zonder boete. Je betaalt via Stripe; je kaartgegevens komen niet bij ons terecht.",
     heroProofTitle:
@@ -842,7 +842,7 @@ const translations = {
     heroProof4Text:
       "De database staat in de EU. Versleutelde verbinding, inloggen in twee stappen.",
     heroTitle:
-      "Jouw elektrobedrijf. Slim georganiseerd. Digitaal onder controle.",
+      "De elektro-app die je bedrijf van een chaotische bouwplaats verandert in een zaak die vanzelf loopt.",
     explore: "Verken het Platform",
     exploreShort: "Verken",
     previewHint: "Voorbeeld",
@@ -935,7 +935,7 @@ const translations = {
     planProCtaMonthly: "Oppgrader til Pro - 49 €/md.",
     planProCtaYearly: "Oppgrader til Pro - 470,40 €/år",
     heroSubtitle:
-      "Mindre papirarbeid. Mer tid til oppdrag og kunder. Alt på ett sted: kunder, oppdrag, elektrokalkulator, materialer, tilbud, kontrakter, fakturaer, rapporter.",
+      "Ikke mer jaging etter papirer, telefoner og ubetalte fakturaer. ElectricalVPF holder alt under kontroll mens du gjør jobben din. Alt på ett sted: kunder, oppdrag, elektrokalkulator, materialer, tilbud, kontrakter, fakturaer, rapporter.",
     heroProofText:
       "Eksporter dem når som helst, og si opp Pro-abonnementet når som helst uten gebyr. Du betaler via Stripe; kortopplysningene kommer aldri til oss.",
     heroProofTitle:
@@ -953,7 +953,7 @@ const translations = {
     heroProof4Text:
       "Databasen ligger i EU. Kryptert tilkobling, innlogging i to trinn.",
     heroTitle:
-      "Elektrofirmaet ditt. Smart organisert. Digitalt kontrollert.",
+      "Elektroappen som gjør firmaet ditt om fra en kaotisk byggeplass til en bedrift som går av seg selv.",
     explore: "Utforsk løsningen",
     exploreShort: "Utforsk",
     previewHint: "Forhåndsvisning",
@@ -1047,7 +1047,7 @@ const translations = {
     planProCtaMonthly: "Uppgradera till Pro - €49/mån",
     planProCtaYearly: "Uppgradera till Pro - €470.40/år",
     heroSubtitle:
-      "Mindre tid förlorad på pappersarbete. Mer tid för jobb och kunder. Allt på ett ställe: Kunder, Arbeten, Elektrisk kalkylator, Material, Offerter, Kontrakt, Fakturor, Rapporter.",
+      "Inget mer jagande efter papper, samtal och obetalda fakturor. ElectricalVPF håller allt under kontroll medan du sköter ditt jobb. Allt på ett ställe: Kunder, Arbeten, Elektrisk kalkylator, Material, Offerter, Kontrakt, Fakturor, Rapporter.",
     heroProofText:
       "Exportera den när som helst och säg upp Pro-abonnemanget när som helst utan avgift. Du betalar via Stripe; kortuppgifterna når aldrig oss.",
     heroProofTitle:
@@ -1065,7 +1065,7 @@ const translations = {
     heroProof4Text:
       "Databasen finns i EU. Krypterad anslutning, inloggning i två steg.",
     heroTitle:
-      "Ditt elföretag. Smart organiserat. Digitalt styrt.",
+      "Elappen som förvandlar ditt företag från en kaotisk byggarbetsplats till en verksamhet som går av sig själv.",
     explore: "Utforska plattformen",
     exploreShort: "Utforska",
     previewHint: "Förhandsvisning",

@@ -3349,5 +3349,38 @@
       "errorInvalid": "Podpis lub imię są nieprawidłowe. Narysuj ponownie i spróbuj jeszcze raz.",
       "errorGeneric": "Nie udało się podpisać protokołu. Spróbuj ponownie."
     }
+  },
+  "docLang": {
+    "title": "Język dokumentu",
+    "yes": "Tak, wyślij",
+    "no": "Nie",
+    "send": "Wyślij",
+    "back": "Wstecz",
+    "pickHint": "E-mail i PDF zostaną wysłane w wybranym języku.",
+    "emailInvalid": "Adres e-mail jest nieprawidłowy. Popraw go, zanim przejdziesz dalej.",
+    "quote": {
+      "doc": "Oferta",
+      "question": "Czy na pewno chcesz wysłać ofertę w języku: {{language}}?",
+      "change": "Zmień język oferty",
+      "pick": "Wybierz język oferty"
+    },
+    "invoice": {
+      "doc": "Faktura",
+      "question": "Czy na pewno chcesz wysłać fakturę w języku: {{language}}?",
+      "change": "Zmień język faktury",
+      "pick": "Wybierz język faktury"
+    },
+    "contract": {
+      "doc": "Umowa",
+      "question": "Czy na pewno chcesz wysłać umowę w języku: {{language}}?",
+      "change": "Zmień język umowy",
+      "pick": "Wybierz język umowy"
+    },
+    "handover": {
+      "doc": "Protokół odbioru",
+      "question": "Czy na pewno chcesz wysłać protokół w języku: {{language}}?",
+      "change": "Zmień język protokołu",
+      "pick": "Wybierz język protokołu"
+    }
   }
 }
