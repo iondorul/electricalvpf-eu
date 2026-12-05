@@ -40,9 +40,9 @@ const translations = {
     heroProof3Text:
       "Create your account for free. The Free plan needs no card; move to Pro only if you want to.",
     heroProof4Title:
-      "Your data stays in the European Union",
+      "Your data is safe, in the EU",
     heroProof4Text:
-      "The database is hosted in the EU. Encrypted connection, two-step sign-in.",
+      "Your data is kept in Europe, protected by GDPR. Traffic is encrypted and your account can use two-step sign-in, so nobody gets into your work.",
     heroTitle:
       "The electrical app that turns your business from a chaotic building site into a company that runs itself.",
     explore: "Explore the Platform",
@@ -155,9 +155,9 @@ const translations = {
     heroProof3Text:
       "Îți faci contul gratuit. Planul Free nu cere card; treci la Pro doar dacă vrei.",
     heroProof4Title:
-      "Datele tale stau în Uniunea Europeană",
+      "Datele tale sunt în siguranță, în UE",
     heroProof4Text:
-      "Baza de date e găzduită în UE. Conexiune criptată, autentificare în doi pași.",
+      "Datele sunt păstrate în Europa, sub protecția GDPR. Traficul e criptat, iar contul poate avea autentificare în doi pași — nu intră nimeni peste munca ta.",
     heroTitle:
       "Aplicația electrică care îți transformă firma dintr‑un șantier haotic într‑o afacere care merge singură.",
     explore: "Explorează platforma",
@@ -270,9 +270,9 @@ const translations = {
     heroProof3Text:
       "Створіть обліковий запис безкоштовно. План Free не потребує картки; переходьте на Pro, лише якщо захочете.",
     heroProof4Title:
-      "Ваші дані зберігаються в Європейському Союзі",
+      "Ваші дані в безпеці, в ЄС",
     heroProof4Text:
-      "База даних розміщена в ЄС. Зашифроване з’єднання, двоетапний вхід.",
+      "Дані зберігаються в Європі під захистом GDPR. Трафік зашифровано, а для облікового запису можна ввімкнути двоетапний вхід — ніхто не потрапить до вашої роботи.",
     heroTitle:
       "Застосунок для електриків, який перетворює вашу фірму з хаотичного будмайданчика на бізнес, що працює сам.",
     explore: "Дослідити платформу",
@@ -389,9 +389,9 @@ const translations = {
     heroProof3Text:
       "Hesabınızı ücretsiz oluşturun. Free plan kart istemez; yalnızca isterseniz Pro'ya geçin.",
     heroProof4Title:
-      "Verileriniz Avrupa Birliği'nde kalır",
+      "Verileriniz güvende, AB’de",
     heroProof4Text:
-      "Veritabanı AB'de barındırılır. Şifreli bağlantı, iki adımlı giriş.",
+      "Veriler Avrupa’da, GDPR koruması altında saklanır. Trafik şifrelidir ve hesabınızda iki adımlı giriş kullanılabilir — kimse işinize giremez.",
     heroTitle:
       "Firmanızı kaotik bir şantiyeden kendi kendine işleyen bir işletmeye dönüştüren elektrik uygulaması.",
     explore: "Platformu Keşfet",
@@ -501,9 +501,9 @@ const translations = {
     heroProof3Text:
       "Zakładasz konto za darmo. Plan Free nie wymaga karty; na Pro przechodzisz tylko wtedy, gdy chcesz.",
     heroProof4Title:
-      "Twoje dane zostają w Unii Europejskiej",
+      "Twoje dane są bezpieczne, w UE",
     heroProof4Text:
-      "Baza danych jest w UE. Szyfrowane połączenie, logowanie dwuetapowe.",
+      "Dane są przechowywane w Europie, pod ochroną RODO. Ruch jest szyfrowany, a konto może mieć logowanie dwuetapowe — nikt nie wejdzie w Twoją pracę.",
     heroTitle:
       "Aplikacja elektryczna, która zmienia Twoją firmę z chaotycznej budowy w biznes, który działa sam.",
     explore: "Poznaj platformę",
@@ -615,9 +615,9 @@ const translations = {
     heroProof3Text:
       "Создайте аккаунт бесплатно. План Free не требует карты; переходите на Pro, только если захотите.",
     heroProof4Title:
-      "Ваши данные хранятся в Европейском союзе",
+      "Ваши данные в безопасности, в ЕС",
     heroProof4Text:
-      "База данных размещена в ЕС. Зашифрованное соединение, двухэтапный вход.",
+      "Данные хранятся в Европе под защитой GDPR. Трафик зашифрован, а для аккаунта можно включить двухэтапный вход — никто не получит доступ к вашей работе.",
     heroTitle:
       "Приложение для электриков, которое превращает вашу фирму из хаотичной стройки в бизнес, который работает сам.",
     explore: "Изучить платформу",
@@ -727,9 +727,9 @@ const translations = {
     heroProof3Text:
       "Crei il tuo account gratis. Il piano Free non richiede la carta; passi a Pro solo se vuoi.",
     heroProof4Title:
-      "I tuoi dati restano nell'Unione Europea",
+      "I tuoi dati sono al sicuro, nell’UE",
     heroProof4Text:
-      "Il database è ospitato nell'UE. Connessione cifrata, accesso in due passaggi.",
+      "I dati sono conservati in Europa, protetti dal GDPR. Il traffico è cifrato e l’account può avere l’accesso in due passaggi: nessuno entra nel tuo lavoro.",
     heroTitle:
       "L’app elettrica che trasforma la tua impresa da un cantiere caotico in un’attività che va avanti da sola.",
     explore: "Esplora la Piattaforma",
@@ -838,9 +838,9 @@ const translations = {
     heroProof3Text:
       "Maak gratis je account aan. Het Free-abonnement vraagt geen kaart; stap alleen over op Pro als je dat wilt.",
     heroProof4Title:
-      "Je gegevens blijven in de Europese Unie",
+      "Je gegevens zijn veilig, in de EU",
     heroProof4Text:
-      "De database staat in de EU. Versleutelde verbinding, inloggen in twee stappen.",
+      "De gegevens worden in Europa bewaard, beschermd door de AVG. Het verkeer is versleuteld en je account kan inloggen in twee stappen gebruiken — niemand komt zomaar bij je werk.",
     heroTitle:
       "De elektro-app die je bedrijf van een chaotische bouwplaats verandert in een zaak die vanzelf loopt.",
     explore: "Verken het Platform",
@@ -949,9 +949,9 @@ const translations = {
     heroProof3Text:
       "Opprett kontoen gratis. Free-planen krever ikke kort; gå over til Pro bare hvis du vil.",
     heroProof4Title:
-      "Dataene dine blir i EU",
+      "Dataene dine er trygge, i EU",
     heroProof4Text:
-      "Databasen ligger i EU. Kryptert tilkobling, innlogging i to trinn.",
+      "Dataene lagres i Europa, beskyttet av GDPR. Trafikken er kryptert, og kontoen kan ha innlogging i to trinn — ingen kommer inn i arbeidet ditt.",
     heroTitle:
       "Elektroappen som gjør firmaet ditt om fra en kaotisk byggeplass til en bedrift som går av seg selv.",
     explore: "Utforsk løsningen",
@@ -1061,9 +1061,9 @@ const translations = {
     heroProof3Text:
       "Skapa ditt konto gratis. Free-planen kräver inget kort; gå över till Pro bara om du vill.",
     heroProof4Title:
-      "Dina uppgifter stannar i EU",
+      "Dina uppgifter är säkra, i EU",
     heroProof4Text:
-      "Databasen finns i EU. Krypterad anslutning, inloggning i två steg.",
+      "Uppgifterna lagras i Europa, skyddade av GDPR. Trafiken är krypterad och kontot kan ha inloggning i två steg — ingen kommer åt ditt arbete.",
     heroTitle:
       "Elappen som förvandlar ditt företag från en kaotisk byggarbetsplats till en verksamhet som går av sig själv.",
     explore: "Utforska plattformen",
