@@ -473,3 +473,6 @@ html.rp-lock body { overflow: hidden; }
 @media (prefers-reduced-motion: reduce) {
     .rp-modal-backdrop, .rp-modal { transition: none; }
 }
+
+/* Textul de sus al paginii (e-Factura), ca în aplicație. */
+.rp-intro { margin: 0 0 14px; color: #9aa4b2; font-size: 12.5px; line-height: 1.5; }

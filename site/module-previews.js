@@ -144,6 +144,7 @@
     pen: ["primary", "fa-pen"], trash: ["danger", "fa-trash"], send: ["success", "fa-paper-plane"],
     status: ["primary", "fa-tasks"], invoice: ["success", "fa-file-invoice-dollar"],
     pdf: ["secondary", "fa-file-pdf"], pay: ["warning", "fa-money-bill-wave"],
+    check: ["success", "fa-square-check"], xml: ["secondary", "fa-file-code"],
   };
 
   // ---------- Limba și dicționarele aplicației ----------
@@ -204,12 +205,18 @@
     var workValue = function (n) { return n.toLocaleString(lc, { minimumFractionDigits: 2 }) + " EUR"; };
     var date = function (iso) { return new Intl.DateTimeFormat(lc, { day: "2-digit", month: "2-digit", year: "numeric" }).format(new Date(iso + "T12:00:00")); };
     var num = function (n) { return n.toLocaleString(lc); };
+    var lei = function (n) { return new Intl.NumberFormat("ro", { style: "currency", currency: "RON", maximumFractionDigits: 2 }).format(n); };
     var sidebar = [
       ["dashboard", "fa-house", t("nav.dashboard")], ["clients", "fa-users", t("nav.clients")], ["work", "fa-folder-open", t("nav.work")],
       ["electricCalculator", "fa-calculator", t("nav.electricCalculator")], ["materials", "fa-boxes-stacked", t("nav.materials")],
       ["offers", "fa-file-signature", t("nav.offers")], ["contracts", "fa-file-contract", t("nav.contracts")],
       ["invoices", "fa-file-invoice-dollar", t("nav.invoices")], ["reports", "fa-chart-line", t("nav.reports")], ["jobStatus", "fa-route", t("nav.jobStatus")],
     ];
+    // Modulele doar în română (Predare Lucrări, e-Factura, Registre) apar în meniu doar pe /ro/.
+    if (lc === "ro") {
+      sidebar.splice(sidebar.findIndex(function (x) { return x[0] === "invoices"; }), 0, ["handovers", "fa-clipboard-check", t("nav.handovers")]);
+      sidebar.splice(sidebar.findIndex(function (x) { return x[0] === "reports"; }), 0, ["efactura", "fa-landmark", t("nav.efactura")], ["registers", "fa-book", t("nav.registers")]);
+    }
     var active = { t: "pill", v: t("clients.active") };
     var ws = function (k) { return t("work.status." + k); };
     var wp = function (k) { return { t: "prio", v: t("work.priority." + k) }; };
@@ -359,6 +366,43 @@
           ],
           values: [num(3.5), "15"],
         },
+        handovers: {
+          url: "handovers", title: t("nav.handovers"),
+          search: t("handovers.searchPlaceholder"),
+          select: t("handovers.statusAll"),
+          button: ["fa-circle-plus", t("handovers.add")],
+          cols: [t("handovers.table.number"), t("handovers.table.work"), t("handovers.table.client"), t("handovers.table.date"), t("handovers.table.status"), t("handovers.table.actions")],
+          rows: [
+            [{ t: "link", v: "PV-2026-0014" }, { t: "strong", v: J.officeLighting }, "Northbridge Property Ltd", date("2026-09-19"), { t: "badge", v: t("handovers.status.signed_online"), c: "success" }, ["view", "pdf"]],
+            [{ t: "link", v: "PV-2026-0013" }, { t: "strong", v: J.emergencyLighting }, "Harbourside Hotels", date("2026-09-12"), { t: "badge", v: t("handovers.status.sent"), c: "info" }, ["pen", "view", "pdf", "send"]],
+            [{ t: "link", v: "PV-2026-0012" }, { t: "strong", v: J.dbReplacement }, "Apex Facilities", date("2026-09-03"), { t: "badge", v: t("handovers.status.signed_paper"), c: "success" }, ["view", "pdf"]],
+            [{ t: "link", v: "PV-2026-0011" }, { t: "strong", v: J.evCharger }, "James Walker", date("2026-08-27"), { t: "badge", v: t("handovers.status.draft"), c: "secondary" }, ["pen", "view", "pdf", "send", "trash"]],
+          ],
+          pager: true,
+        },
+        efactura: {
+          url: "efactura", title: t("nav.efactura"), noFilters: true, intro: t("efactura.info"),
+          cols: [t("efactura.table.invoice"), t("efactura.table.client"), t("efactura.table.issued"), t("efactura.table.deadline"), t("efactura.table.status"), t("efactura.table.actions")],
+          rows: [
+            [{ t: "strong", v: "FACT-2026-0027" }, "Northbridge Property Ltd", date("2026-09-18"), { t: "stack", a: date("2026-09-25"), b: t("efactura.daysLeft", "", { n: 3 }) }, { t: "badge", v: t("efactura.status.ready"), c: "success" }, ["view", "check", "xml"]],
+            [{ t: "strong", v: "FACT-2026-0026" }, "Harbourside Hotels", date("2026-09-16"), { t: "stack", a: date("2026-09-23"), b: t("efactura.daysLeft", "", { n: 1 }) }, { t: "badge", v: t("efactura.status.missing", "", { n: 1 }), c: "warning" }, ["view", "check", "xml"]],
+            [{ t: "strong", v: "FACT-2026-0025" }, "Greenfield Construction", date("2026-09-11"), { t: "stack", a: date("2026-09-18"), b: t("efactura.daysToday", "azi") }, { t: "badge", v: t("efactura.status.ready"), c: "success" }, ["view", "check", "xml"]],
+            [{ t: "strong", v: "FACT-2026-0024" }, "Apex Facilities", date("2026-09-08"), { t: "stack", a: date("2026-09-15"), b: t("efactura.daysLeft", "", { n: 5 }) }, { t: "badge", v: t("efactura.status.ready"), c: "success" }, ["view", "check", "xml"]],
+          ],
+        },
+        registers: {
+          url: "registers", title: t("nav.registers"),
+          tabs: [["fa-toolbox", "Inventar"], ["fa-money-bill-transfer", "Încasări și plăți"], ["fa-clipboard-list", "Registrul-inventar"], ["fa-scale-balanced", "Evidența fiscală"]],
+          search: "Anul 2026", noSearchIcon: true,
+          button: ["fa-circle-plus", "Adaugă în inventar"],
+          cols: ["Denumire", "Tip", "Cantitate", "Valoare unitară", "Valoare", "Intrare", t("common.actions")],
+          rows: [
+            [{ t: "strong", v: "Rotopercutor Bosch GBH 2-26" }, { t: "badge", v: "Sculă", c: "secondary" }, "1 buc", lei(1250), { t: "strong", v: lei(1250) }, date("2026-02-14"), ["pen", "trash"]],
+            [{ t: "strong", v: "Aparat de măsură Fluke 1664 FC" }, { t: "badge", v: "Aparat", c: "info" }, "1 buc", lei(4890), { t: "strong", v: lei(4890) }, date("2026-03-02"), ["pen", "trash"]],
+            [{ t: "strong", v: "Cablu CYY-F 3×2,5 mm²" }, { t: "badge", v: "Material (stoc)", c: "dark" }, "200 m", lei(6.8), { t: "strong", v: lei(1360) }, date("2026-04-11"), ["pen", "trash"]],
+            [{ t: "strong", v: "Scară telescopică 3,8 m" }, { t: "badge", v: "Sculă", c: "secondary" }, "1 buc", lei(690), { t: "strong", v: lei(690) }, date("2026-05-20"), ["pen", "trash"]],
+          ],
+        },
       },
     };
   }
@@ -421,7 +465,8 @@
   function listPage(m, shell) {
     var cls = function (i, last) { return last ? ' class="rp-end"' : ""; };
     var h = m.tabs ? tabs(m.tabs) : "";
-    h += '<div class="rp-card rp-filters"><span class="rp-search">' + icon("fa-magnifying-glass") + esc(m.search) + "</span>" +
+    if (m.intro) h += '<p class="rp-intro">' + esc(m.intro) + "</p>";
+    if (!m.noFilters) h += '<div class="rp-card rp-filters"><span class="rp-search">' + (m.noSearchIcon ? "" : icon("fa-magnifying-glass")) + esc(m.search) + "</span>" +
       (m.select ? '<span class="rp-select">' + esc(m.select) + icon("fa-chevron-down") + "</span>" : "") +
       (m.button ? '<span class="rp-btn-primary">' + icon(m.button[0]) + esc(m.button[1]) + "</span>" : "") + "</div>";
     if (m.quickFilters) {
@@ -590,8 +635,19 @@
       modalOpen = true;
       dialog.scrollTop = 0;
       closeBtn.focus({ preventScroll: true });
-      setTimeout(snapToPixels, 220); // după animația de intrare (180 ms)
+      setTimeout(function () { snapToPixels(); revealActiveNav(); }, 220); // după animația de intrare (180 ms)
     });
+  }
+  // Pe ecrane mai mici, modulul selectat din meniul din stânga (ex. e-Factura, Registre) poate rămâne
+  // sub banda de jos. Coborâm puțin fereastra, cât să se vadă.
+  function revealActiveNav() {
+    if (!modalOpen) return;
+    var active = body.querySelector(".rp-nav.is-active");
+    var live = body.querySelector(".rp-live");
+    if (!active) return;
+    var limit = live ? live.getBoundingClientRect().top : dialog.getBoundingClientRect().bottom;
+    var over = active.getBoundingClientRect().bottom + 16 - limit;
+    if (over > 0) dialog.scrollBy({ top: Math.ceil(over), behavior: "smooth" });
   }
   // Centrarea poate lăsa fereastra la fracțiuni de pixel (ex. top 150,88) — conturul butonului X
   // ar ieși estompat. O mutăm la pixeli întregi.
