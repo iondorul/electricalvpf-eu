@@ -21,16 +21,17 @@
     ".us-soon-frame{position:relative;width:100%;max-width:600px;border-radius:26px;padding:2px;overflow:hidden;box-shadow:0 30px 90px rgba(0,0,0,.65),0 0 60px rgba(70,110,255,.25),0 0 120px rgba(220,40,60,.12);animation:usSoonRise .5s cubic-bezier(.16,1,.3,1)}" +
     ".us-soon-frame::before{content:'';position:absolute;left:50%;top:50%;width:160%;aspect-ratio:1;transform:translate(-50%,-50%);background:conic-gradient(from 0deg,#b22234,#ffffff 12%,#3c3b6e 25%,transparent 38%,#b22234 50%,#ffffff 62%,#3c3b6e 75%,transparent 88%,#b22234);animation:usSoonSpin 6s linear infinite}" +
     ".us-soon-card{position:relative;overflow:hidden;border-radius:24px;background:radial-gradient(130% 100% at 50% -10%,#1b3a86 0%,#0b1636 45%,#040817 100%);color:#eef3ff;text-align:center;padding:26px 54px 36px;font-family:Inter,system-ui,sans-serif}" +
+    // Navele sunt clare și vizibile tot timpul, și în timp ce coboară (PO, 7 dec 2026) — fără estompare la aterizare.
     // Sus: flota AI de pe About (ChatGPT, Meta AI, Claude, Codex, Gemini, Copilot) — navele aterizează pe rând, apoi plutesc.
     "@property --usShip{syntax:'<color>';inherits:true;initial-value:#8cbad5}" +
     ".us-soon-card{animation:usSoonShipColor 5s linear infinite}" +
-    ".us-soon-fleet{position:relative;z-index:2;display:flex;flex-wrap:wrap;justify-content:center;gap:24px 9px;margin:0 0 30px;padding:0;list-style:none;pointer-events:none}" +
+    ".us-soon-fleet{position:relative;z-index:2;display:flex;flex-wrap:wrap;justify-content:center;gap:24px 9px;margin:0 0 58px;padding:0;list-style:none;pointer-events:none}" +
     ".us-soon-ship{position:relative;display:inline-block;padding:4px 11px;font-size:10.5px;font-weight:600;letter-spacing:.04em;white-space:nowrap;color:color-mix(in srgb,var(--usShip) 70%,#ffffff);background:color-mix(in srgb,var(--usShip) 7%,transparent);border:1px solid color-mix(in srgb,var(--usShip) 75%,transparent);border-radius:999px;box-shadow:0 0 14px color-mix(in srgb,var(--usShip) 45%,transparent),inset 0 0 9px color-mix(in srgb,var(--usShip) 22%,transparent);text-shadow:0 0 8px color-mix(in srgb,var(--usShip) 70%,transparent);backdrop-filter:blur(1px);animation:usSoonShipLand 2.6s cubic-bezier(.22,.9,.3,1) both,usSoonShipHover 4.2s ease-in-out infinite alternate;animation-delay:calc(var(--i) * .35s),calc(2.6s + var(--i) * .35s)}" +
     ".us-soon-ship::before{content:'';display:inline-block;width:4px;height:4px;margin-right:6px;vertical-align:1px;border-radius:50%;background:color-mix(in srgb,var(--usShip) 60%,#ffffff);box-shadow:0 0 6px var(--usShip);animation:usSoonShipBlink 1.8s steps(2,jump-none) infinite;animation-delay:calc(var(--i) * -.3s)}" +
     ".us-soon-ship::after{content:'';position:absolute;left:18%;right:18%;top:100%;height:26px;background:linear-gradient(to bottom,color-mix(in srgb,var(--usShip) 40%,transparent),transparent);clip-path:polygon(30% 0,70% 0,100% 100%,0 100%);filter:blur(.5px);animation:usSoonShipBeam 2.6s ease-in-out infinite alternate;animation-delay:calc(var(--i) * -.45s)}" +
     // Culoarea navei merge în tandem cu titlul „COMING SOON” (același ciclu de 5 s: roșu → alb → albastru → alb → roșu).
     "@keyframes usSoonShipColor{0%,100%{--usShip:#ff4d5e}25%{--usShip:#ffffff}50%{--usShip:#7aa2ff}75%{--usShip:#ffffff}}" +
-    "@keyframes usSoonShipLand{0%{opacity:0;transform:translateY(-60px) scale(.6);filter:blur(5px)}25%{opacity:.6;filter:blur(2px)}75%{opacity:1;transform:translateY(3px) scale(1.02);filter:blur(0)}100%{opacity:1;transform:none;filter:blur(0)}}" +
+    "@keyframes usSoonShipLand{0%{transform:translateY(-60px) scale(.6)}75%{transform:translateY(3px) scale(1.02)}100%{transform:none}}" +
     "@keyframes usSoonShipHover{from{translate:0 1px}to{translate:0 -3px}}" +
     "@keyframes usSoonShipBeam{from{opacity:.35}to{opacity:.85}}" +
     "@keyframes usSoonShipBlink{from{opacity:.25}to{opacity:1}}" +
@@ -43,8 +44,8 @@
     ".us-soon-flag{position:relative;width:114px;height:76px;margin:0 auto 20px;border-radius:8px;overflow:hidden;box-shadow:0 0 0 1px rgba(255,255,255,.3),0 0 34px rgba(120,160,255,.55),0 0 70px rgba(220,40,60,.25);animation:usSoonWave 3.4s ease-in-out infinite}" +
     ".us-soon-flag svg{display:block;width:100%;height:100%}" +
     ".us-soon-flag::after{content:'';position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.55) 48%,transparent 62%);transform:translateX(-120%);animation:usSoonShine 3.6s ease-in-out infinite}" +
-    ".us-soon-kicker{position:relative;font-size:.7rem;letter-spacing:.32em;text-transform:uppercase;color:#a9c0ff;margin:0 0 10px}" +
-    ".us-soon-title{position:relative;margin:0 0 18px;font-size:2.15rem;line-height:1.05;font-weight:800;letter-spacing:.02em;text-transform:uppercase;background:linear-gradient(90deg,#ff4d5e,#ffffff,#7aa2ff,#ffffff,#ff4d5e);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 18px rgba(120,160,255,.35));animation:usSoonChrome 5s linear infinite}" +
+    ".us-soon-kicker{position:relative;font-size:.7rem;letter-spacing:.32em;text-transform:uppercase;color:#a9c0ff;margin:0 0 26px}" +
+    ".us-soon-title{position:relative;margin:0 0 18px;font-size:1.7rem;line-height:1.05;font-weight:800;letter-spacing:.02em;text-transform:uppercase;background:linear-gradient(90deg,#ff4d5e,#ffffff,#7aa2ff,#ffffff,#ff4d5e);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 18px rgba(120,160,255,.35));animation:usSoonChrome 5s linear infinite}" +
     ".us-soon-body{position:relative;margin:0 auto 8px;max-width:400px;font-size:.97rem;line-height:1.5;color:#e2eaff}" +
     ".us-soon-note{position:relative;margin:0 0 26px;font-size:.8rem;color:#9fb0d6}" +
     ".us-soon-ok{position:relative;border:1px solid rgba(170,195,255,.6);background:linear-gradient(180deg,rgba(255,255,255,.1),rgba(255,255,255,.02));color:#fff;border-radius:999px;padding:10px 32px;font-size:.86rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;transition:border-color .2s}" +
@@ -57,7 +58,7 @@
     "@keyframes usSoonWave{0%,100%{transform:rotate(-2deg) translateY(0)}50%{transform:rotate(2deg) translateY(-3px)}}" +
     "@keyframes usSoonShine{0%,55%{transform:translateX(-120%)}100%{transform:translateX(120%)}}" +
     "@keyframes usSoonChrome{to{background-position:200% 0}}" +
-    "@media (max-width:480px){.us-soon-card{padding:60px 22px 32px}.us-soon-x{top:14px;right:14px;width:34px;height:34px}.us-soon-fleet{gap:22px 6px;margin-bottom:30px}.us-soon-ship{padding:3px 8px;font-size:9.5px;letter-spacing:0}.us-soon-ship::before{width:3px;height:3px;margin-right:4px}.us-soon-title{font-size:1.8rem}.us-soon-flag{width:100px;height:67px}}" +
+    "@media (max-width:480px){.us-soon-card{padding:60px 22px 32px}.us-soon-x{top:14px;right:14px;width:34px;height:34px}.us-soon-fleet{gap:22px 6px;margin-bottom:50px}.us-soon-ship{padding:3px 8px;font-size:9.5px;letter-spacing:0}.us-soon-ship::before{width:3px;height:3px;margin-right:4px}.us-soon-title{font-size:1.5rem}.us-soon-flag{width:100px;height:67px}}" +
     "@media (prefers-reduced-motion:reduce){.us-soon,.us-soon-frame,.us-soon-frame::before,.us-soon-scan,.us-soon-card::after,.us-soon-flag,.us-soon-flag::after,.us-soon-title,.us-soon-card,.us-soon-ship,.us-soon-ship::before,.us-soon-ship::after{animation:none}}";
 
   var FLAG =

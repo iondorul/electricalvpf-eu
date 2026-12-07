@@ -139,7 +139,7 @@ class LanguageDropdownControl {
   showUsComingSoon() {
     if (window.showUsComingSoon) return window.showUsComingSoon();
     const script = document.createElement("script");
-    script.src = "/site/us-coming-soon.js?v=20261207-us-small";
+    script.src = "/site/us-coming-soon.js?v=20261207-us-clear";
     script.onload = () => window.showUsComingSoon && window.showUsComingSoon();
     document.head.appendChild(script);
   }
