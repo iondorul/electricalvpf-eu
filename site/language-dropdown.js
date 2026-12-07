@@ -20,6 +20,21 @@ class LanguageDropdownControl {
       { code: "tr", name: "Türkçe", flagCode: "tr" },
       { code: "uk", name: "Українська", flagCode: "ua" },
     ];
+    // Limbile arătate în selector (decizie PO, 7 decembrie 2026): ne concentrăm pe țările unde
+    // integrăm și fiscalitatea, cultura și obiceiurile. Celelalte doar se ASCUND din listă —
+    // paginile (/it/, /pl/…) și traducerile rămân și funcționează. Pentru a le readuce, scoate comentariul.
+    this.selectorCodes = [
+      "en",
+      "nl",
+      "no",
+      "ro",
+      // "it",
+      // "pl",
+      // "ru",
+      // "sv",
+      // "tr",
+      // "uk",
+    ];
     this.currentLang = this.resolveInitialLang();
     this.init();
   }
@@ -103,6 +118,7 @@ class LanguageDropdownControl {
                 </button>
                 <div id="${this.menuId}" class="lang-menu" style="display: none; position: absolute; right: 0; top: 115%; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 8px; box-shadow: 0 10px 25px var(--shadow-color); z-index: 1000; min-width: 190px; max-height: 260px; overflow-y: auto; padding: 6px 0;">
                     ${this.languages
+                      .filter((lang) => this.selectorCodes.includes(lang.code))
                       .map(
                         (lang) => `
                         <div class="lang-option ${lang.code === this.currentLang ? "active" : ""}" data-code="${lang.code}" style="padding: 9px 14px; display: flex; align-items: center; gap: 10px; cursor: pointer; font-size: 0.9rem; color: var(--text-main); transition: background 0.15s;">
