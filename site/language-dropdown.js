@@ -119,6 +119,8 @@ class LanguageDropdownControl {
                 <div id="${this.menuId}" class="lang-menu" style="display: none; position: absolute; right: 0; top: 115%; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 8px; box-shadow: 0 10px 25px var(--shadow-color); z-index: 1000; min-width: 190px; max-height: 260px; overflow-y: auto; padding: 6px 0;">
                     ${this.languages
                       .filter((lang) => this.selectorCodes.includes(lang.code))
+                      // 🇺🇸 English (US) imediat după engleză: doar fereastra „în pregătire”, nu schimbă limba.
+                      .flatMap((lang) => (lang.code === "en" ? [lang, { code: "us", name: "English", flagCode: "us" }] : [lang]))
                       .map(
                         (lang) => `
                         <div class="lang-option ${lang.code === this.currentLang ? "active" : ""}" data-code="${lang.code}" style="padding: 9px 14px; display: flex; align-items: center; gap: 10px; cursor: pointer; font-size: 0.9rem; color: var(--text-main); transition: background 0.15s;">
@@ -131,6 +133,15 @@ class LanguageDropdownControl {
                 </div>
             </div>
         `;
+  }
+
+  // Fereastra „Statele Unite — în pregătire” (decizie PO, 7 decembrie 2026), încărcată la cerere.
+  showUsComingSoon() {
+    if (window.showUsComingSoon) return window.showUsComingSoon();
+    const script = document.createElement("script");
+    script.src = "/site/us-coming-soon.js?v=20261207-us-soon";
+    script.onload = () => window.showUsComingSoon && window.showUsComingSoon();
+    document.head.appendChild(script);
   }
 
   attachEvents() {
@@ -185,6 +196,10 @@ class LanguageDropdownControl {
       option.addEventListener("click", () => {
         setOpen(false);
         const selectedLang = option.getAttribute("data-code");
+        if (selectedLang === "us") {
+          this.showUsComingSoon();
+          return;
+        }
         this.currentLang = selectedLang;
         try {
           localStorage.setItem(this.storageKey, selectedLang);
