@@ -216,3 +216,22 @@ const AuthSession = (() => {
 })();
 
 window.AuthSession = AuthSession;
+
+// Țara firmei (Setări → Date Firmă) decide modulele fiscale — ca la marii jucători („fiscal localization”):
+// România → e-Factura (ANAF), Registre, Județ/CNP. Limba aplicației e doar traducere și NU le schimbă.
+// Valoarea vine din /auth/me (document_defaults.fiscal_country, utils.js) și e ținută local, ca meniul
+// să fie corect încă de la prima afișare. <html data-company-country="RO"> ascunde/arată [data-ro-only].
+window.CompanyCountry = {
+  get() {
+    try { return String(localStorage.getItem("appCountry") || "").toUpperCase(); } catch (err) { return ""; }
+  },
+  is(code) { return this.get() === String(code || "").toUpperCase(); },
+  set(code) {
+    const value = /^[A-Za-z]{2}$/.test(String(code || "")) ? String(code).toUpperCase() : "";
+    const changed = value !== this.get();
+    try { value ? localStorage.setItem("appCountry", value) : localStorage.removeItem("appCountry"); } catch (err) { /* stocare indisponibilă */ }
+    document.documentElement.setAttribute("data-company-country", value);
+    if (changed) document.dispatchEvent(new CustomEvent("erp:company-country", { detail: value }));
+  },
+};
+document.documentElement.setAttribute("data-company-country", window.CompanyCountry.get());

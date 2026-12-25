@@ -197,7 +197,23 @@
     "contracts": "Contracts",
     "sentQuotes": "Sent Quotes",
     "estimatedMaterials": "Estimated Materials",
-    "handovers": "Work Handover"
+    "handovers": "Work Handover",
+    "efactura": "e-Factura",
+    "registers": "Registers",
+    "fiscal": {
+      "invoicing": {
+        "RO": "e-Factura",
+        "GB": "Making Tax Digital",
+        "NL": "e-invoices · Peppol",
+        "NO": "EHF · Peppol"
+      },
+      "records": {
+        "RO": "Registers",
+        "GB": "Digital records",
+        "NL": "Records and VAT",
+        "NO": "Bookkeeping"
+      }
+    }
   },
   "header": {
     "accountSettings": "Account / Settings",
@@ -231,7 +247,21 @@
     "helpWorkflow": "Workflow",
     "helpContact": "Contact",
     "display": "Display",
-    "helpAbout": "About"
+    "helpAbout": "About",
+    "companyCountry": {
+      "title": "Company country",
+      "choose": "Choose company country",
+      "intro": "The country where your company is registered decides the app's tax modules. The [[app language]] is only a translation and does not change them.",
+      "current": "Now: {{country}}",
+      "active": "Active",
+      "soon": "Coming soon",
+      "where": "You can change it here at any time, or in [[Settings → Company Details]].",
+      "confirmTitle": "Save the company country?",
+      "confirmText": "Company country: {{country}}\nTax modules: {{system}}\nStatus: {{state}}",
+      "confirmYes": "Save",
+      "saved": "Company country: {{country}}",
+      "failed": "The company country could not be saved. Please try again."
+    }
   },
   "dashboard": {
     "pageTitle": "Dashboard Overview",
@@ -454,7 +484,21 @@
       "invalidLanguage": "The document language is not in the list.",
       "invalidBic": "The BIC / SWIFT code has 8 or 11 characters.",
       "currencyChangedTitle": "Currency changed",
-      "currencyChangedNote": "Note: the currency change takes effect only after you save the current page."
+      "currencyChangedNote": "Note: the currency change takes effect only after you save the current page.",
+      "countyHint": "Required by ANAF on the invoice (e-Factura).",
+      "euVatCode": "Intra-EU VAT code (art. 317)",
+      "euVatCodeInvalid": "Write the code starting with RO, e.g. RO12345678.",
+      "euVatCodeHint": "Only for invoices to companies in other EU countries (reverse charge).",
+      "fiscal": {
+        "title": "Your company's country decides the tax system",
+        "text": "Choose the country where your company is registered. The app's tax modules depend on it. The app language is only a translation and does not change them.",
+        "active": "Active",
+        "soon": "Coming soon",
+        "ro": "e-Factura (ANAF) and the PFA registers appear in the menu.",
+        "later": "The tax module for this country is being prepared. Until then, the app shows nothing tax-related for it.",
+        "other": "The app has no tax modules for this country yet.",
+        "none": "Choose the country to see which tax modules you get."
+      }
     },
     "privacy": {
       "title": "Privacy",
@@ -733,6 +777,21 @@
       "workActivity": "Work started or completed",
       "shared": "Documents also linked to another client",
       "handoverSent": "Handover certificates sent or signed"
+    },
+    "ro": {
+      "street": "Address (street, number)",
+      "streetPlaceholder": "e.g. Str. Lungă nr. 5, bl. 2, ap. 3",
+      "locality": "Town",
+      "localityPlaceholder": "e.g. Brașov",
+      "county": "County",
+      "countyPlaceholder": "Choose the county...",
+      "cui": "CUI (companies only)",
+      "cnp": "CNP (optional)",
+      "invalidCnp": "The CNP is not valid. Check the digits.",
+      "invalidCounty": "Choose the county from the list.",
+      "hint": "For the invoice sent to ANAF. The CNP is not required: if the client doesn't give it, the invoice goes without it.",
+      "country": "Country",
+      "euVat": "Company VAT code (e.g. DE123456789)"
     }
   },
   "work": {
@@ -2636,7 +2695,9 @@
       "offers": "Estimate the cost, send the quote to the client and see the accepted quotes, ready to invoice - all in one place.",
       "contracts": "Generate the contract from a quote or from scratch, PDF ready to email to the client.",
       "invoices": "Issue the invoice, track payment, and keep a clear record of the money collected.",
-      "reports": "See at a glance what you've invoiced, what you've collected, and the profit on each work item."
+      "reports": "See at a glance what you've invoiced, what you've collected, and the profit on each work item.",
+      "efactura": "Your invoices, ready for ANAF: see what is missing, download the checked XML file and the 5-working-day deadline.",
+      "registers": "The company inventory and the PFA registers (receipts and payments, inventory register, tax record), filled in from your invoices and payments."
     },
     "moduleWorkflowLabel": "Workflow",
     "downgradeModal": {
@@ -4080,6 +4141,377 @@
       "question": "Are you sure you want to send the handover report in {{language}}?",
       "change": "Change the report language",
       "pick": "Choose the report language"
+    }
+  },
+  "efactura": {
+    "solutionLabel": "Solution:",
+    "problemLabel": "Problem:",
+    "daysLeft": "{{n}} working days",
+    "daysLate": "{{n}} working days overdue",
+    "daysToday": "due today",
+    "empty": "You have no issued invoices yet.",
+    "foreignHint": "The client is from another country: the invoice is not sent to RO e-Factura. For EU companies you declare the transaction in D390.",
+    "status": {
+      "foreign": "Foreign client — not part of e-Factura",
+      "ready": "Ready",
+      "missing": "Missing data ({{n}})"
+    },
+    "actions": {
+      "view": "View",
+      "check": "Check",
+      "xml": "Download XML",
+      "validate": "Check with ANAF"
+    },
+    "loadFailed": "The list could not be loaded. Try again.",
+    "anaf": {
+      "testShort": "test",
+      "testEnv": "ANAF test environment — invoices have no tax value",
+      "connected": "The account is connected to ANAF.",
+      "reconnectBy": "You send invoices straight from the app. Reconnect with your certificate by {{date}}.",
+      "disconnect": "Disconnect",
+      "notConnected": "Send invoices to ANAF straight from the app.",
+      "connectHint": "You connect the account once, with your digital certificate. The certificate and its password stay with you: the app only receives permission to send from ANAF.",
+      "connect": "Connect to ANAF",
+      "connectFailedTitle": "The connection did not start",
+      "connectFailed": "The server could not start the connection to ANAF. Try again.",
+      "ok": "Got it",
+      "disconnectTitle": "Disconnect the account from ANAF?",
+      "disconnectText": "The app can no longer send invoices to ANAF until you connect again with your certificate. Invoices already sent stay at ANAF.",
+      "disconnectYes": "Yes, disconnect",
+      "connectedTitle": "The account is connected to ANAF",
+      "errorTitle": "The connection to ANAF failed",
+      "connectedText": "From now on you send invoices to ANAF straight from the app: open the invoice → Check with ANAF → Send to ANAF.",
+      "error": {
+        "denied": "You cancelled the authorisation on the ANAF page. You can try again at any time.",
+        "expired": "More than 10 minutes have passed since the connection started. Click “Connect to ANAF” again.",
+        "failed": "ANAF did not confirm the connection. Check your certificate (switched on and enrolled in SPV for your company) and try again."
+      },
+      "status": {
+        "sending": "Sending to ANAF…",
+        "processing": "Sent — ANAF is processing it",
+        "ok": "Accepted by ANAF",
+        "nok": "Rejected by ANAF",
+        "rejected": "Refused by ANAF on upload",
+        "failed": "Not sent"
+      },
+      "hint": {
+        "processing": "ANAF is checking the invoice (usually a few minutes). Click “Check status” later.",
+        "ok": "The invoice reached ANAF and the buyer. The ZIP archive with the invoice signed by the Ministry of Finance is your proof.",
+        "nok": "ANAF found errors: the invoice did NOT reach the buyer. The errors are in the ZIP archive. Correct them and send again.",
+        "rejected": "ANAF refused the file. Correct what is written below and send again.",
+        "failed": "The invoice was not sent. You can try again."
+      },
+      "sectionTitle": "Sending to ANAF",
+      "index": "Upload index: {{index}}",
+      "checkStatus": "Check status",
+      "downloadZip": "Download the ANAF response (ZIP)",
+      "connectToSend": "Connect to ANAF to send directly",
+      "send": "Send to ANAF",
+      "sendHint": "The invoice is sent only once; the app cannot send it a second time.",
+      "sendTitle": "Send invoice {{number}} to ANAF?",
+      "sendTextTest": "Test environment: the invoice only reaches the ANAF test system, with no tax value.",
+      "sendText": "The invoice officially reaches ANAF and the buyer. Once accepted it can no longer be changed (correction = credit note + new invoice).",
+      "sendYes": "Yes, send",
+      "sending": "Sending to ANAF…",
+      "sentTitle": "The invoice was sent to ANAF",
+      "refusedTitle": "ANAF refused the invoice",
+      "sentText": "Upload index: {{index}}. ANAF processes it within a few minutes; you see the status in the list (“Check status”).",
+      "refusedText": "Correct it and send again.",
+      "sendFailedTitle": "The invoice was not sent",
+      "err": {
+        "already": "The invoice has already been sent to ANAF. It is not sent a second time.",
+        "notConnected": "The connection to ANAF has expired. Click “Connect to ANAF” and then send again.",
+        "unreachable": "ANAF did not respond. Try again in a few minutes.",
+        "missing": "The invoice has missing data. Complete it (Check) and send again.",
+        "foreign": "The client is from another country: the invoice is not part of RO e-Factura.",
+        "generic": "Something went wrong. Try again."
+      },
+      "checking": "Asking ANAF…",
+      "statusFailedTitle": "The status could not be retrieved",
+      "zipFailed": "The ZIP archive could not be downloaded."
+    },
+    "checkTitle": "Invoice {{number}} for ANAF",
+    "readyTitle": "The data is complete.",
+    "readyText": "You can download the XML file or check it now with ANAF (the official validator).",
+    "missingIntro": "First complete what is missing. Then come back here.",
+    "editorTitle": "Edit",
+    "validating": "Checking with ANAF...",
+    "validTitle": "ANAF: the file is correct.",
+    "validText": "The official ANAF validator accepted the invoice. It can be uploaded to e-Factura.",
+    "manualTitle": "How to upload it on the ANAF website:",
+    "manualTest": "Just want to try? In the same menu choose “Test factură electronică” instead of “Transmitere / Răspunsuri”: you upload the same way and get the response, but the invoice goes nowhere and has no tax value.",
+    "manualUpload": "Upload manually in SPV (ANAF)",
+    "manualStep1": "Click the button below: the XML file downloads and the SPV (ANAF Virtual Private Space) login page opens.",
+    "manualStep2": "Choose “Autentificare cu certificat” and your digital certificate (on a token or in the cloud — for example AlfaCloud, started from the bar next to the clock).",
+    "manualStep3": "In SPV, in the left menu: “Factură electronică” → “Transmitere / Răspunsuri” → the “Transmitere factură” tab. Choose the XML syntax and your CIF, upload the downloaded XML file and send it.",
+    "manualStep4": "ANAF gives you an “Index de încărcare” (the proof of sending). In the “Răspunsuri factură” tab you then see the invoice status and download the ANAF response.",
+    "unreachable": "The ANAF server did not respond. Try again in a few minutes.",
+    "invalidTitle": "ANAF found problems in the file:",
+    "view": {
+      "vatId": "VAT ID",
+      "cui": "CUI / CNP",
+      "title": "Invoice {{number}}, as ANAF receives it",
+      "reverseCharge": "VAT: reverse charge (paid by the client, in their country)",
+      "noVat": "VAT not applied (not VAT registered)",
+      "vat": "VAT {{rate}}%",
+      "notReady": "Data is missing: as it is, ANAF would reject the invoice. See “Check”.",
+      "invoice": "INVOICE",
+      "issued": "Issue date",
+      "due": "Due date",
+      "currency": "Currency",
+      "seller": "Supplier",
+      "buyer": "Buyer",
+      "item": "Description",
+      "qty": "Qty",
+      "unit": "Unit",
+      "price": "Unit price",
+      "total": "Amount",
+      "discount": "Discount",
+      "net": "Total excl. VAT",
+      "payable": "Total payable",
+      "source": "The form is read from the XML file for ANAF. To change something, correct it at the source with the buttons below, then come back here.",
+      "failed": "The invoice could not be displayed. Try again.",
+      "fixInvoice": "Correct the invoice",
+      "fixClient": "Correct the client",
+      "fixCompany": "Correct the company details"
+    },
+    "xmlFailed": "The XML file could not be downloaded.",
+    "info": "Every issued invoice must be sent to ANAF within 5 working days. Here you see what is missing, download the XML file and check it with ANAF.",
+    "onlyRomanian": "The e-Factura module is for companies from Romania. Choose Romania under Settings → Company Details → Country.",
+    "table": {
+      "invoice": "Invoice",
+      "client": "Client",
+      "issued": "Issued",
+      "deadline": "ANAF deadline",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "where": {
+      "company": "Your company",
+      "client": "The client",
+      "invoice": "The invoice"
+    },
+    "whereLink": {
+      "company": "Open Company Details",
+      "client": "Open the client",
+      "invoice": "Open the invoice"
+    },
+    "problems": {
+      "COMPANY_NAME_MISSING": "The company name is missing.",
+      "COMPANY_CUI_MISSING": "Your company's CUI is missing.",
+      "COMPANY_NOT_ROMANIAN": "Your company does not have Romania as its country in Company Details.",
+      "CLIENT_NAME_MISSING": "The client name is missing.",
+      "ADDRESS_MISSING": "The street is missing (the full address, not just the town).",
+      "CITY_MISSING": "The town is missing.",
+      "COUNTY_MISSING": "The county is missing.",
+      "BUCHAREST_SECTOR": "In Bucharest, the town must be the sector (e.g. “Sector 3”).",
+      "INVOICE_NUMBER_MISSING": "The invoice has no number.",
+      "INVOICE_DATE_MISSING": "The invoice has no issue date.",
+      "INVOICE_NOT_ISSUED": "The invoice is still a Draft.",
+      "VAT_ON_NON_VAT_INVOICE": "The invoice has VAT, but your company is not VAT registered.",
+      "INVOICE_NO_LINES": "The invoice has no lines.",
+      "UNIT_UNKNOWN": "A unit of measure has no ANAF code: {{units}}.",
+      "ADDRESS_TOO_LONG": "The street is too long for ANAF (maximum 150 characters).",
+      "CITY_TOO_LONG": "The town is too long for ANAF (maximum 50 characters).",
+      "NAME_TOO_LONG": "The name is too long for ANAF (maximum 200 characters).",
+      "INVOICE_NUMBER_INVALID": "The invoice number must have at most 30 characters and at least one digit.",
+      "FOREIGN_CURRENCY_VAT": "The invoice is in {{currency}} and has VAT, and ANAF also requires the VAT in lei, at the BNR rate (the app does not do this conversion yet)."
+    },
+    "solutions": {
+      "COMPANY_NAME_MISSING": "Click “Open Company Details”, enter the company name and click Save.",
+      "COMPANY_CUI_MISSING": "Click “Open Company Details”, enter the company's CUI and click Save.",
+      "COMPANY_NOT_ROMANIAN": "Click “Open Company Details”, choose Romania under Country, fill in the county and click Save.",
+      "CLIENT_NAME_MISSING": "Click “Open the client”, enter the client's name (or their company's) and click Save.",
+      "ADDRESS_MISSING": "Click “{{link}}”, enter the street and number under Address and click Save.",
+      "CITY_MISSING": "Click “{{link}}”, enter the town and click Save.",
+      "COUNTY_MISSING": "Click “{{link}}”, choose the county and click Save.",
+      "BUCHAREST_SECTOR": "Click “{{link}}”, enter the sector under Town (e.g. “Sector 3”) and click Save.",
+      "INVOICE_NUMBER_MISSING": "The invoice cannot be sent without a number: make a new invoice from the quote (the number is added automatically).",
+      "INVOICE_DATE_MISSING": "Click “Open the invoice”, fill in the Issue Date and click Save.",
+      "INVOICE_NOT_ISSUED": "Click “Open the invoice”, set Status: Issued and send it to the client (only then does it enter e-Factura).",
+      "VAT_ON_NON_VAT_INVOICE": "Click “Open the invoice”, set VAT (%) to 0 and click Save. If the invoice already reached the client with VAT, send it again, corrected.",
+      "INVOICE_NO_LINES": "Make a new invoice from a quote that has at least one line.",
+      "UNIT_UNKNOWN": "The invoice lines come from the quote and cannot be changed on the invoice: make a new quote with a unit from the list (pcs, m, m², kg, h…) and a new invoice from it.",
+      "ADDRESS_TOO_LONG": "Click “{{link}}”, shorten the address to at most 150 characters and click Save.",
+      "CITY_TOO_LONG": "Click “{{link}}”, shorten the town to at most 50 characters and click Save.",
+      "NAME_TOO_LONG": "Click “{{link}}”, shorten the name to at most 200 characters and click Save.",
+      "INVOICE_NUMBER_INVALID": "Make a new invoice from the quote: the number the app adds automatically (FACT-YYYY-NNNN) is always correct.",
+      "FOREIGN_CURRENCY_VAT": "If you are not VAT registered: click “Open the invoice”, set VAT (%) to 0 and click Save. If you are VAT registered: issue the invoice in lei (RON)."
+    }
+  },
+  "registers": {
+    "title": "Registers",
+    "year": "Year",
+    "info": "The registers of a Romanian PFA (real system) are filled in by the app: payments received on invoices go in automatically, and you add the expenses here. You download each register as a PDF and keep it. Check them with your accountant.",
+    "tabs": {
+      "inventory": "Inventory",
+      "journal": "Receipts and payments",
+      "invreg": "Inventory register",
+      "fiscal": "Tax record"
+    },
+    "inv": {
+      "hint": "The company's tools, equipment and stock of materials (not the materials of a job).",
+      "statusActive": "In use",
+      "statusAll": "All (including disposed)",
+      "add": "Add to inventory",
+      "edit": "Edit inventory item",
+      "disposedOn": "disposed {{date}}",
+      "empty": "Nothing in the inventory yet. Add the company's tools and equipment.",
+      "saved": "Saved to the inventory.",
+      "disposeTitle": "Dispose of this item?",
+      "disposeText": "“{{name}}” (sold, scrapped or lost) stays in the history, but no longer appears in the inventory register from today on.",
+      "disposeYes": "Yes, dispose",
+      "deleteTitle": "Delete from the inventory?",
+      "deleteText": "“{{name}}” is deleted permanently. If it existed but you sold or scrapped it, use “Dispose”."
+    },
+    "col": {
+      "name": "Name",
+      "kind": "Type",
+      "qty": "Quantity",
+      "unitValue": "Unit value",
+      "value": "Value",
+      "entry": "Acquired",
+      "actions": "Actions",
+      "nr": "No.",
+      "date": "Date",
+      "document": "Document",
+      "description": "Description",
+      "inCash": "Cash receipts",
+      "inBank": "Bank receipts",
+      "outCash": "Cash payments",
+      "outBank": "Bank payments",
+      "items": "Inventoried items",
+      "invValue": "Inventory value",
+      "notes": "Notes"
+    },
+    "kind": {
+      "tool": "Tool",
+      "equipment": "Equipment",
+      "material": "Material (stock)"
+    },
+    "kindForm": {
+      "equipment": "Device / equipment"
+    },
+    "journal": {
+      "hint": "The receipts and payments journal. Payments received on invoices appear by themselves; add expenses here (materials, tools, fuel, rent) and other receipts.",
+      "foreign": "{{n}} invoice payments in another currency do not appear here: the register is kept in lei (your accountant enters them at the day's exchange rate).",
+      "empty": "No receipts or payments in {{year}}.",
+      "nonDeductible": "non-deductible",
+      "fromInvoice": "from invoice",
+      "monthTotal": "Total for {{month}}",
+      "yearTotal": "TOTAL FOR {{year}}",
+      "saved": "Saved to the register.",
+      "deleteTitle": "Delete the row?"
+    },
+    "downloadPdf": "Download PDF",
+    "entry": {
+      "add": "Add payment / receipt",
+      "edit": "Edit payment / receipt"
+    },
+    "invreg": {
+      "hint": "What the company had on 31 December (the annual inventory).",
+      "hintDate": "What the company had on {{date}} (the annual inventory), from the Inventory tab.",
+      "empty": "Nothing in the inventory on {{date}}."
+    },
+    "fiscal": {
+      "hint": "The tax record register: the year's net income, for the Declarația unică (annual tax return).",
+      "income": "1. Gross income (receipts from the business)",
+      "deductible": "2. Deductible expenses",
+      "net": "3. Net income (1 − 2)",
+      "note": "Non-deductible expenses (for information): {{amount}} lei. The amounts come from “Receipts and payments” for {{year}}. The net income goes into the Declarația unică — check it with your accountant."
+    },
+    "form": {
+      "name": "Name *",
+      "namePh": "e.g. Bosch hammer drill",
+      "nameRequired": "Enter the name.",
+      "kind": "Type",
+      "qty": "Quantity",
+      "unit": "Unit",
+      "unitValue": "Unit value (lei)",
+      "acquired": "Acquisition date",
+      "document": "Acquisition document",
+      "documentPh": "e.g. Invoice DED-1234",
+      "details": "Details (serial no., model)",
+      "cancel": "Cancel",
+      "save": "Save",
+      "dirOut": "Payment (expense)",
+      "dirIn": "Receipt",
+      "date": "Date *",
+      "amount": "Amount (lei) *",
+      "amountRequired": "Enter the amount.",
+      "docType": "Document *",
+      "docTypePh": "e.g. Factură furnizor (supplier invoice)",
+      "docTypeRequired": "Enter the type of document.",
+      "docNo": "Number",
+      "desc": "Description *",
+      "descPh": "e.g. Cables and boxes for the Popescu job",
+      "descRequired": "Briefly describe what it is.",
+      "method": "How",
+      "bank": "By bank / card",
+      "cash": "Cash",
+      "deductible": "Deductible expense"
+    },
+    "loadFailed": "Could not load. Try again.",
+    "failed": "That didn't work. Try again.",
+    "saveFailed": "Could not save. Check the data.",
+    "pdfFailed": "The PDF could not be downloaded.",
+    "actions": {
+      "edit": "Edit",
+      "dispose": "Dispose",
+      "delete": "Delete"
+    },
+    "deleteYes": "Yes, delete",
+    "total": "TOTAL",
+    "onlyRomanian": "The registers are for PFAs (sole traders) from Romania. Choose Romania under Settings → Company Details → Country."
+  },
+  "fiscalSoon": {
+    "badge": "Coming soon",
+    "eyebrow": "Tax module · {{country}}",
+    "institutionLabel": "Government authority",
+    "systemLabel": "System",
+    "planTitle": "What the module will do for you",
+    "plan": {
+      "invoicing": [
+        "Your data sent in the format {{institution}} requires, straight from the app.",
+        "A check before sending: you see exactly what is missing and where to fill it in.",
+        "The status of every document and the proof of receipt, in one place."
+      ],
+      "records": [
+        "The records the law requires, filled in automatically from your invoices and payments.",
+        "Clear reports, ready for your accountant.",
+        "Everything kept for as long as the country's law requires."
+      ]
+    },
+    "lawTitle": "What the law requires now",
+    "source": "Official source",
+    "verified": "Checked on the official website: 25 December 2026.",
+    "meanwhileTitle": "Until then",
+    "meanwhile": "Your quotes, contracts and invoices work as usual in the app (PDF and email). Only the submission to {{institution}} is not automatic yet — you do it yourself, as now.",
+    "romania": "Is your company in Romania?",
+    "romaniaLink": "Choose Romania in Company Details",
+    "GB": {
+      "institution": "HM Revenue & Customs (HMRC)",
+      "law": [
+        "Making Tax Digital for VAT: VAT-registered businesses keep digital records and submit their VAT returns through compatible software.",
+        "Making Tax Digital for Income Tax: mandatory from 6 April 2026 for sole traders with gross income over £50,000; from April 2027 over £30,000; from April 2028 over £20,000.",
+        "Quarterly updates to HMRC, sent from compatible software."
+      ]
+    },
+    "NL": {
+      "institution": "Belastingdienst",
+      "law": [
+        "Business records are kept for 7 years (10 years for invoices about real estate).",
+        "The Dutch government sends and receives e-invoices through the Peppol network.",
+        "The VAT return (btw-aangifte) is filed with the Belastingdienst."
+      ]
+    },
+    "NO": {
+      "institution": "Skatteetaten",
+      "law": [
+        "From 1 January 2027, businesses with a bookkeeping obligation send e-invoices (EHF / Peppol) to other businesses registered in the ELMA register.",
+        "Businesses with a turnover of no more than NOK 50,000 a year have an exemption.",
+        "Records are kept under the Bookkeeping Act (bokføringsloven)."
+      ]
     }
   }
 }

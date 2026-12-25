@@ -209,7 +209,21 @@
     "contracts": "Contracten",
     "sentQuotes": "Verzonden Offertes",
     "estimatedMaterials": "Geschatte Materialen",
-    "handovers": "Oplevering"
+    "handovers": "Oplevering",
+    "fiscal": {
+      "invoicing": {
+        "RO": "e-Factura",
+        "GB": "Making Tax Digital",
+        "NL": "e-facturen · Peppol",
+        "NO": "EHF · Peppol"
+      },
+      "records": {
+        "RO": "Registers",
+        "GB": "Digitale administratie",
+        "NL": "Administratie en btw",
+        "NO": "Boekhouding"
+      }
+    }
   },
   "header": {
     "accountSettings": "Account / Instellingen",
@@ -243,7 +257,21 @@
     "helpWorkflow": "Workflow",
     "helpContact": "Contact",
     "display": "Display",
-    "helpAbout": "Over"
+    "helpAbout": "Over",
+    "companyCountry": {
+      "title": "Land van het bedrijf",
+      "choose": "Kies het land van je bedrijf",
+      "intro": "Het land waar je bedrijf is ingeschreven bepaalt de belastingmodules van de app. De [[taal van de app]] is alleen een vertaling en verandert ze niet.",
+      "current": "Nu: {{country}}",
+      "active": "Actief",
+      "soon": "In voorbereiding",
+      "where": "Je kunt het hier altijd wijzigen, of bij [[Instellingen → Bedrijfsgegevens]].",
+      "confirmTitle": "Land van het bedrijf opslaan?",
+      "confirmText": "Land van het bedrijf: {{country}}\nBelastingmodules: {{system}}\nStatus: {{state}}",
+      "confirmYes": "Opslaan",
+      "saved": "Land van het bedrijf: {{country}}",
+      "failed": "Het land kon niet worden opgeslagen. Probeer het opnieuw."
+    }
   },
   "dashboard": {
     "modal": {
@@ -466,7 +494,17 @@
       "invalidLanguage": "De taal van de documenten staat niet in de lijst.",
       "invalidBic": "De BIC / SWIFT-code heeft 8 of 11 tekens.",
       "currencyChangedTitle": "Valuta gewijzigd",
-      "currencyChangedNote": "Let op: de valutawijziging geldt pas nadat je de huidige pagina opslaat."
+      "currencyChangedNote": "Let op: de valutawijziging geldt pas nadat je de huidige pagina opslaat.",
+      "fiscal": {
+        "title": "Het land van je bedrijf bepaalt het belastingsysteem",
+        "text": "Kies het land waar je bedrijf is ingeschreven. De belastingmodules van de app hangen ervan af. De taal van de app is alleen een vertaling en verandert ze niet.",
+        "active": "Actief",
+        "soon": "In voorbereiding",
+        "ro": "e-Factura (ANAF) en de PFA-registers verschijnen in het menu.",
+        "later": "De belastingmodule voor dit land is in voorbereiding. Tot die tijd toont de app er niets fiscaals voor.",
+        "other": "De app heeft nog geen belastingmodules voor dit land.",
+        "none": "Kies het land om te zien welke belastingmodules je krijgt."
+      }
     },
     "privacy": {
       "title": "Privacy",
@@ -3352,6 +3390,56 @@
       "question": "Weet je zeker dat je het opleverrapport in het {{language}} wilt versturen?",
       "change": "Taal van het rapport wijzigen",
       "pick": "Kies de taal van het rapport"
+    }
+  },
+  "fiscalSoon": {
+    "badge": "In voorbereiding",
+    "eyebrow": "Belastingmodule · {{country}}",
+    "institutionLabel": "Overheidsinstantie",
+    "systemLabel": "Systeem",
+    "planTitle": "Wat de module voor je gaat doen",
+    "plan": {
+      "invoicing": [
+        "Je gegevens verstuurd in het formaat dat {{institution}} vraagt, rechtstreeks vanuit de app.",
+        "Een controle vóór verzending: je ziet precies wat ontbreekt en waar je het invult.",
+        "De status van elk document en het bewijs van ontvangst, op één plek."
+      ],
+      "records": [
+        "De administratie die de wet vraagt, automatisch ingevuld vanuit je facturen en betalingen.",
+        "Duidelijke overzichten, klaar voor je boekhouder.",
+        "Alles bewaard zolang de wet van het land vraagt."
+      ]
+    },
+    "lawTitle": "Wat de wet nu vraagt",
+    "source": "Officiële bron",
+    "verified": "Gecontroleerd op de officiële website: 25 december 2026.",
+    "meanwhileTitle": "Tot die tijd",
+    "meanwhile": "Je offertes, contracten en facturen werken gewoon in de app (pdf en e-mail). Alleen het indienen bij {{institution}} is nog niet automatisch — dat doe je zelf, zoals nu.",
+    "romania": "Zit je bedrijf in Roemenië?",
+    "romaniaLink": "Kies Roemenië bij Bedrijfsgegevens",
+    "GB": {
+      "institution": "HM Revenue & Customs (HMRC)",
+      "law": [
+        "Making Tax Digital voor btw: btw-geregistreerde bedrijven houden een digitale administratie bij en dienen hun aangiften in via geschikte software.",
+        "Making Tax Digital voor inkomstenbelasting: verplicht vanaf 6 april 2026 voor sole traders met een bruto-inkomen boven £50.000; vanaf april 2027 boven £30.000; vanaf april 2028 boven £20.000.",
+        "Kwartaalupdates aan HMRC, verstuurd vanuit geschikte software."
+      ]
+    },
+    "NL": {
+      "institution": "Belastingdienst",
+      "law": [
+        "De administratie bewaar je 7 jaar (10 jaar voor facturen over onroerende zaken).",
+        "De Nederlandse overheid verstuurt en ontvangt e-facturen via het Peppol-netwerk.",
+        "De btw-aangifte doe je bij de Belastingdienst."
+      ]
+    },
+    "NO": {
+      "institution": "Skatteetaten",
+      "law": [
+        "Vanaf 1 januari 2027 sturen boekhoudplichtige bedrijven e-facturen (EHF / Peppol) naar andere bedrijven die in het ELMA-register staan.",
+        "Bedrijven met een omzet van maximaal NOK 50.000 per jaar hebben een uitzondering.",
+        "De administratie volgt de boekhoudwet (bokføringsloven)."
+      ]
     }
   }
 }

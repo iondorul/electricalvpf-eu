@@ -489,7 +489,17 @@
       "invalidLanguage": "Języka dokumentów nie ma na liście.",
       "invalidBic": "Kod BIC / SWIFT ma 8 lub 11 znaków.",
       "currencyChangedTitle": "Waluta zmieniona",
-      "currencyChangedNote": "Uwaga: zmiana waluty zacznie obowiązywać dopiero po zapisaniu bieżącej strony."
+      "currencyChangedNote": "Uwaga: zmiana waluty zacznie obowiązywać dopiero po zapisaniu bieżącej strony.",
+      "fiscal": {
+        "title": "Kraj firmy decyduje o systemie podatkowym",
+        "text": "Wybierz kraj, w którym zarejestrowana jest Twoja firma. Od niego zależą moduły podatkowe aplikacji. Język aplikacji to tylko tłumaczenie i ich nie zmienia.",
+        "active": "Aktywne",
+        "soon": "W przygotowaniu",
+        "ro": "e-Factura (ANAF) i rejestry PFA pojawiają się w menu.",
+        "later": "Moduł podatkowy dla tego kraju jest w przygotowaniu. Do tego czasu aplikacja nie pokazuje dla niego nic podatkowego.",
+        "other": "Aplikacja nie ma jeszcze modułów podatkowych dla tego kraju.",
+        "none": "Wybierz kraj, aby zobaczyć, jakie moduły podatkowe otrzymasz."
+      }
     },
     "privacy": {
       "title": "Prywatność",

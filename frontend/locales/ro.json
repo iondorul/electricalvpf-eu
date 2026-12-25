@@ -199,7 +199,21 @@
     "estimatedMaterials": "Materiale Estimate",
     "handovers": "Predare Lucrări",
     "efactura": "e-Factura",
-    "registers": "Registre"
+    "registers": "Registre",
+    "fiscal": {
+      "invoicing": {
+        "RO": "e-Factura",
+        "GB": "Making Tax Digital",
+        "NL": "e-facturen · Peppol",
+        "NO": "EHF · Peppol"
+      },
+      "records": {
+        "RO": "Registre",
+        "GB": "Evidențe digitale",
+        "NL": "Administrație și btw",
+        "NO": "Contabilitate"
+      }
+    }
   },
   "header": {
     "accountSettings": "Date cont / Setări",
@@ -233,7 +247,21 @@
     "helpWorkflow": "Workflow",
     "helpContact": "Contact",
     "display": "Display",
-    "helpAbout": "Despre"
+    "helpAbout": "Despre",
+    "companyCountry": {
+      "title": "Țara firmei",
+      "choose": "Alege țara firmei",
+      "intro": "Țara în care e înregistrată firma ta decide modulele fiscale ale aplicației. [[Limba aplicației]] e doar traducere și nu le schimbă.",
+      "current": "Acum: {{country}}",
+      "active": "Activ",
+      "soon": "În pregătire",
+      "where": "Poți schimba oricând aici sau la [[Setări → Date Firmă]].",
+      "confirmTitle": "Salvezi țara firmei?",
+      "confirmText": "Țara firmei: {{country}}\nModulele fiscale: {{system}}\nStare: {{state}}",
+      "confirmYes": "Salvează",
+      "saved": "Țara firmei: {{country}}",
+      "failed": "Țara firmei nu s-a putut salva. Încearcă din nou."
+    }
   },
   "dashboard": {
     "pageTitle": "Prezentare Generală",
@@ -460,7 +488,17 @@
       "euVatCodeInvalid": "Scrie codul cu RO în față, ex. RO12345678.",
       "euVatCodeHint": "Doar pentru facturile către firme din alte țări UE (taxare inversă).",
       "currencyChangedTitle": "Moneda s-a schimbat",
-      "currencyChangedNote": "Notă: schimbarea monedei va avea efect doar după salvarea paginii curente."
+      "currencyChangedNote": "Notă: schimbarea monedei va avea efect doar după salvarea paginii curente.",
+      "fiscal": {
+        "title": "Țara firmei decide sistemul fiscal",
+        "text": "Alege țara în care e înregistrată firma ta. De ea depind modulele fiscale ale aplicației. Limba aplicației e doar traducere și nu le schimbă.",
+        "active": "Activ",
+        "soon": "În pregătire",
+        "ro": "e-Factura (ANAF) și Registrele PFA apar în meniu.",
+        "later": "Modulul fiscal al acestei țări e în pregătire. Până atunci, aplicația nu arată nimic fiscal pentru ea.",
+        "other": "Aplicația nu are încă module fiscale pentru această țară.",
+        "none": "Alege țara ca să vezi ce module fiscale primești."
+      }
     },
     "privacy": {
       "title": "Confidențialitate",
@@ -4080,7 +4118,7 @@
   },
   "efactura": {
     "info": "Fiecare factură emisă trebuie trimisă la ANAF în 5 zile lucrătoare. Aici vezi ce lipsește, descarci fișierul XML și îl verifici la ANAF.",
-    "onlyRomanian": "Modulul e-Factura e pentru firmele din România și se folosește cu aplicația în limba română.",
+    "onlyRomanian": "Modulul e-Factura e pentru firmele din România. Alege România la Setări → Date Firmă → Țară.",
     "nextStep": "Pasul următor: trimiterea automată la ANAF, după ce conectezi contul cu certificatul digital.",
     "table": {
       "invoice": "Factura",
@@ -4205,7 +4243,75 @@
       "INVOICE_NUMBER_INVALID": "Fă o factură nouă din ofertă: numărul pus automat de aplicație (FACT-AAAA-NNNN) e mereu corect.",
       "FOREIGN_CURRENCY_VAT": "Dacă nu ești plătitor de TVA: apasă „Deschide factura”, pune TVA (%) pe 0 și apasă Salvează. Dacă ești plătitor de TVA: emite factura în lei (RON)."
     },
-    "problemLabel": "Problema:"
+    "problemLabel": "Problema:",
+    "anaf": {
+      "testShort": "test",
+      "testEnv": "Mediu de test ANAF — facturile nu au valoare fiscală",
+      "connected": "Contul e conectat la ANAF.",
+      "reconnectBy": "Trimiți facturile direct din aplicație. Te reconectezi cu certificatul până la {{date}}.",
+      "disconnect": "Deconectează",
+      "notConnected": "Trimite facturile la ANAF direct din aplicație.",
+      "connectHint": "Conectezi contul o singură dată, cu certificatul tău digital. Certificatul și parola rămân la tine: aplicația primește doar permisiunea de trimitere de la ANAF.",
+      "connect": "Conectează la ANAF",
+      "connectFailedTitle": "Conectarea nu a pornit",
+      "connectFailed": "Serverul nu a putut porni conectarea la ANAF. Încearcă din nou.",
+      "ok": "Am înțeles",
+      "disconnectTitle": "Deconectezi contul de la ANAF?",
+      "disconnectText": "Aplicația nu mai poate trimite facturi la ANAF până te conectezi din nou cu certificatul. Facturile deja trimise rămân la ANAF.",
+      "disconnectYes": "Da, deconectează",
+      "connectedTitle": "Contul e conectat la ANAF",
+      "errorTitle": "Conectarea la ANAF nu a reușit",
+      "connectedText": "De acum trimiți facturile la ANAF direct din aplicație: deschide factura → Verifică la ANAF → Trimite la ANAF.",
+      "error": {
+        "denied": "Ai renunțat la autorizare pe pagina ANAF. Poți încerca oricând din nou.",
+        "expired": "Au trecut mai mult de 10 minute de la începerea conectării. Apasă din nou „Conectează la ANAF”.",
+        "failed": "ANAF nu a confirmat conectarea. Verifică certificatul (să fie pornit și înrolat în SPV pe firma ta) și încearcă din nou."
+      },
+      "status": {
+        "sending": "Se trimite la ANAF…",
+        "processing": "Trimisă — ANAF o prelucrează",
+        "ok": "Acceptată de ANAF",
+        "nok": "Respinsă de ANAF",
+        "rejected": "Refuzată de ANAF la încărcare",
+        "failed": "Netrimisă"
+      },
+      "hint": {
+        "processing": "ANAF verifică factura (de obicei câteva minute). Apasă „Verifică starea” mai târziu.",
+        "ok": "Factura a ajuns la ANAF și la cumpărător. Arhiva ZIP cu factura semnată de Ministerul Finanțelor e dovada ta.",
+        "nok": "ANAF a găsit erori: factura NU a ajuns la cumpărător. Erorile sunt în arhiva ZIP. Corectează și trimite din nou.",
+        "rejected": "ANAF a refuzat fișierul. Corectează ce scrie mai jos și trimite din nou.",
+        "failed": "Factura nu a plecat. Poți încerca din nou."
+      },
+      "sectionTitle": "Trimiterea la ANAF",
+      "index": "Index de încărcare: {{index}}",
+      "checkStatus": "Verifică starea",
+      "downloadZip": "Descarcă răspunsul ANAF (ZIP)",
+      "connectToSend": "Conectează-te la ANAF ca să trimiți direct",
+      "send": "Trimite la ANAF",
+      "sendHint": "Factura pleacă o singură dată; aplicația nu o mai poate trimite a doua oară.",
+      "sendTitle": "Trimiți factura {{number}} la ANAF?",
+      "sendTextTest": "Mediu de test: factura ajunge doar în sistemul de test ANAF, fără valoare fiscală.",
+      "sendText": "Factura ajunge oficial la ANAF și la cumpărător. După acceptare nu se mai poate modifica (corectura = stornare + factură nouă).",
+      "sendYes": "Da, trimite",
+      "sending": "Se trimite la ANAF…",
+      "sentTitle": "Factura a plecat la ANAF",
+      "refusedTitle": "ANAF a refuzat factura",
+      "sentText": "Index de încărcare: {{index}}. ANAF o prelucrează în câteva minute; starea o vezi în listă („Verifică starea”).",
+      "refusedText": "Corectează și trimite din nou.",
+      "sendFailedTitle": "Factura nu a plecat",
+      "err": {
+        "already": "Factura a fost deja trimisă la ANAF. Nu se trimite a doua oară.",
+        "notConnected": "Legătura cu ANAF a expirat. Apasă „Conectează la ANAF” și apoi trimite din nou.",
+        "unreachable": "ANAF nu a răspuns. Încearcă din nou peste câteva minute.",
+        "missing": "Factura are date lipsă. Completează-le (Verifică) și trimite din nou.",
+        "foreign": "Clientul e din altă țară: factura nu intră în RO e-Factura.",
+        "generic": "A apărut o eroare. Încearcă din nou."
+      },
+      "checking": "Întreb ANAF…",
+      "statusFailedTitle": "Starea nu s-a putut afla",
+      "zipFailed": "Arhiva ZIP nu s-a putut descărca."
+    },
+    "editorTitle": "Editare"
   },
   "docLang": {
     "title": "Limba documentului",
@@ -4238,6 +4344,181 @@
       "question": "Ești sigur că vrei să trimiți procesul-verbal în limba {{language}}?",
       "change": "Modifică limba procesului-verbal",
       "pick": "Alege limba procesului-verbal"
+    }
+  },
+  "registers": {
+    "title": "Registre",
+    "year": "Anul",
+    "info": "Registrele PFA în sistem real se fac singure din aplicație: încasările de pe facturi intră automat, cheltuielile le adaugi tu aici. Descarci fiecare registru în PDF și îl păstrezi. Verifică-le cu contabilul.",
+    "tabs": {
+      "inventory": "Inventar",
+      "journal": "Încasări și plăți",
+      "invreg": "Registrul-inventar",
+      "fiscal": "Evidența fiscală"
+    },
+    "inv": {
+      "hint": "Sculele, aparatele și stocul de materiale ale firmei (nu materialele unei lucrări).",
+      "statusActive": "În folosință",
+      "statusAll": "Toate (și scoase din uz)",
+      "add": "Adaugă în inventar",
+      "edit": "Editează în inventar",
+      "disposedOn": "scos din uz {{date}}",
+      "empty": "Nu ai încă nimic în inventar. Adaugă sculele și aparatele firmei.",
+      "saved": "Salvat în inventar.",
+      "disposeTitle": "Scoți din uz?",
+      "disposeText": "„{{name}}” (vândut, casat sau pierdut) rămâne în istoric, dar nu mai apare în registrul-inventar de azi încolo.",
+      "disposeYes": "Da, scoate din uz",
+      "deleteTitle": "Ștergi din inventar?",
+      "deleteText": "„{{name}}” se șterge definitiv. Dacă a existat dar l-ai vândut sau casat, folosește „Scoate din uz”."
+    },
+    "col": {
+      "name": "Denumire",
+      "kind": "Tip",
+      "qty": "Cantitate",
+      "unitValue": "Valoare unitară",
+      "value": "Valoare",
+      "entry": "Intrare",
+      "actions": "Acțiuni",
+      "nr": "Nr.",
+      "date": "Data",
+      "document": "Document",
+      "description": "Explicații",
+      "inCash": "Încasări numerar",
+      "inBank": "Încasări bancă",
+      "outCash": "Plăți numerar",
+      "outBank": "Plăți bancă",
+      "items": "Elementele inventariate",
+      "invValue": "Valoarea de inventar",
+      "notes": "Observații"
+    },
+    "kind": {
+      "tool": "Sculă",
+      "equipment": "Aparat",
+      "material": "Material (stoc)"
+    },
+    "kindForm": {
+      "equipment": "Aparat / echipament"
+    },
+    "journal": {
+      "hint": "Registrul-jurnal de încasări și plăți. Încasările pe facturi apar singure; adaugă aici cheltuielile (materiale, scule, combustibil, chirie) și alte încasări.",
+      "foreign": "{{n}} încasări pe facturi în altă monedă nu apar aici: registrul se ține în lei (le trece contabilul, la cursul zilei).",
+      "empty": "Nicio încasare sau plată în {{year}}.",
+      "nonDeductible": "nedeductibilă",
+      "fromInvoice": "din factură",
+      "monthTotal": "Total luna {{month}}",
+      "yearTotal": "TOTAL ANUL {{year}}",
+      "saved": "Salvat în registru.",
+      "deleteTitle": "Ștergi rândul?"
+    },
+    "downloadPdf": "Descarcă PDF",
+    "entry": {
+      "add": "Adaugă plată / încasare",
+      "edit": "Editează plata / încasarea"
+    },
+    "invreg": {
+      "hint": "Ce avea firma la 31 decembrie (inventarul anual).",
+      "hintDate": "Ce avea firma la {{date}} (inventarul anual), din tabul Inventar.",
+      "empty": "Nimic în inventar la {{date}}."
+    },
+    "fiscal": {
+      "hint": "Registrul de evidență fiscală: venitul net al anului, pentru Declarația unică.",
+      "income": "1. Venit brut (încasări din activitate)",
+      "deductible": "2. Cheltuieli deductibile",
+      "net": "3. Venit net (1 − 2)",
+      "note": "Cheltuieli nedeductibile (informativ): {{amount}} lei. Sumele vin din „Încasări și plăți” pe {{year}}. Venitul net se trece în Declarația unică — verifică-l cu contabilul."
+    },
+    "form": {
+      "name": "Denumire *",
+      "namePh": "ex. Rotopercutor Bosch",
+      "nameRequired": "Scrie denumirea.",
+      "kind": "Tip",
+      "qty": "Cantitate",
+      "unit": "UM",
+      "unitValue": "Valoare unitară (lei)",
+      "acquired": "Data intrării",
+      "document": "Documentul de intrare",
+      "documentPh": "ex. Factura DED-1234",
+      "details": "Detalii (serie, model)",
+      "cancel": "Anulează",
+      "save": "Salvează",
+      "dirOut": "Plată (cheltuială)",
+      "dirIn": "Încasare",
+      "date": "Data *",
+      "amount": "Suma (lei) *",
+      "amountRequired": "Scrie suma.",
+      "docType": "Documentul *",
+      "docTypePh": "ex. Factură furnizor",
+      "docTypeRequired": "Scrie felul documentului.",
+      "docNo": "Numărul",
+      "desc": "Explicații *",
+      "descPh": "ex. Cabluri și doze pentru lucrarea Popescu",
+      "descRequired": "Scrie pe scurt ce e.",
+      "method": "Cum",
+      "bank": "Prin bancă / card",
+      "cash": "Numerar",
+      "deductible": "Cheltuială deductibilă"
+    },
+    "loadFailed": "Nu s-a putut încărca. Reîncearcă.",
+    "failed": "Nu s-a putut. Reîncearcă.",
+    "saveFailed": "Nu s-a putut salva. Verifică datele.",
+    "pdfFailed": "PDF-ul nu s-a putut descărca.",
+    "actions": {
+      "edit": "Editează",
+      "dispose": "Scoate din uz",
+      "delete": "Șterge"
+    },
+    "deleteYes": "Da, șterge",
+    "total": "TOTAL",
+    "onlyRomanian": "Registrele sunt pentru PFA-urile din România. Alege România la Setări → Date Firmă → Țară."
+  },
+  "fiscalSoon": {
+    "badge": "În pregătire",
+    "eyebrow": "Modul fiscal · {{country}}",
+    "institutionLabel": "Instituția statului",
+    "systemLabel": "Sistemul",
+    "planTitle": "Ce va face modulul pentru tine",
+    "plan": {
+      "invoicing": [
+        "Datele tale trimise în formatul cerut de {{institution}}, direct din aplicație.",
+        "Verificare înainte de trimitere: vezi exact ce lipsește și unde se completează.",
+        "Starea fiecărui document și dovada primirii, într-un singur loc."
+      ],
+      "records": [
+        "Evidențele cerute de lege, completate singure din facturile și plățile tale.",
+        "Rapoarte clare, gata de dat contabilului.",
+        "Totul păstrat atât cât cere legea țării."
+      ]
+    },
+    "lawTitle": "Ce cere legea acum",
+    "source": "Sursa oficială",
+    "verified": "Verificat pe site-ul oficial: 25 decembrie 2026.",
+    "meanwhileTitle": "Până atunci",
+    "meanwhile": "Ofertele, contractele și facturile tale merg normal din aplicație (PDF și email). Doar trimiterea către {{institution}} nu e încă automată — o faci tu, ca acum.",
+    "romania": "Firma ta e din România?",
+    "romaniaLink": "Alege România la Date Firmă",
+    "GB": {
+      "institution": "HM Revenue & Customs (HMRC)",
+      "law": [
+        "Making Tax Digital pentru TVA: firmele înregistrate în scopuri de TVA țin evidența digital și trimit declarațiile prin software compatibil.",
+        "Making Tax Digital pentru impozitul pe venit: obligatoriu din 6 aprilie 2026 pentru sole traders cu venituri brute peste £50.000; din aprilie 2027 peste £30.000; din aprilie 2028 peste £20.000.",
+        "Actualizări trimestriale către HMRC, trimise din software compatibil."
+      ]
+    },
+    "NL": {
+      "institution": "Belastingdienst",
+      "law": [
+        "Administrația firmei se păstrează 7 ani (10 ani pentru facturile despre bunuri imobile).",
+        "Statul olandez primește și trimite facturi electronice prin rețeaua Peppol.",
+        "Declarația de TVA (btw-aangifte) se depune la Belastingdienst."
+      ]
+    },
+    "NO": {
+      "institution": "Skatteetaten",
+      "law": [
+        "Din 1 ianuarie 2027, firmele cu obligație de evidență contabilă trimit facturi electronice (EHF / Peppol) altor firme înregistrate în registrul ELMA.",
+        "Firmele cu o cifră de afaceri de cel mult 50.000 NOK pe an au o excepție.",
+        "Evidența se ține după legea contabilității (bokføringsloven)."
+      ]
     }
   }
 }

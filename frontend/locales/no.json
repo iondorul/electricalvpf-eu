@@ -209,7 +209,21 @@
     "contracts": "Kontrakter",
     "sentQuotes": "Sendte Tilbud",
     "estimatedMaterials": "Estimerte Materialer",
-    "handovers": "Overlevering"
+    "handovers": "Overlevering",
+    "fiscal": {
+      "invoicing": {
+        "RO": "e-Factura",
+        "GB": "Making Tax Digital",
+        "NL": "e-fakturaer · Peppol",
+        "NO": "EHF · Peppol"
+      },
+      "records": {
+        "RO": "Registre",
+        "GB": "Digitale regnskap",
+        "NL": "Regnskap og mva",
+        "NO": "Bokføring"
+      }
+    }
   },
   "header": {
     "accountSettings": "Konto / Innstillinger",
@@ -243,7 +257,21 @@
     "helpWorkflow": "Arbeidsflyt",
     "helpContact": "Kontakt",
     "display": "Display",
-    "helpAbout": "Om"
+    "helpAbout": "Om",
+    "companyCountry": {
+      "title": "Firmaets land",
+      "choose": "Velg firmaets land",
+      "intro": "Landet der firmaet ditt er registrert, bestemmer appens skattemoduler. [[Appens språk]] er bare en oversettelse og endrer dem ikke.",
+      "current": "Nå: {{country}}",
+      "active": "Aktiv",
+      "soon": "Under arbeid",
+      "where": "Du kan endre det her når som helst, eller under [[Innstillinger → Firmaopplysninger]].",
+      "confirmTitle": "Lagre firmaets land?",
+      "confirmText": "Firmaets land: {{country}}\nSkattemoduler: {{system}}\nStatus: {{state}}",
+      "confirmYes": "Lagre",
+      "saved": "Firmaets land: {{country}}",
+      "failed": "Landet kunne ikke lagres. Prøv igjen."
+    }
   },
   "dashboard": {
     "modal": {
@@ -466,7 +494,17 @@
       "invalidLanguage": "Dokumentspråket er ikke i listen.",
       "invalidBic": "BIC / SWIFT-koden har 8 eller 11 tegn.",
       "currencyChangedTitle": "Valutaen er endret",
-      "currencyChangedNote": "Merk: valutaendringen gjelder først etter at du lagrer gjeldende side."
+      "currencyChangedNote": "Merk: valutaendringen gjelder først etter at du lagrer gjeldende side.",
+      "fiscal": {
+        "title": "Landet til firmaet ditt bestemmer skattesystemet",
+        "text": "Velg landet der firmaet ditt er registrert. Skattemodulene i appen avhenger av det. Språket i appen er bare en oversettelse og endrer dem ikke.",
+        "active": "Aktiv",
+        "soon": "Under arbeid",
+        "ro": "e-Factura (ANAF) og PFA-registrene vises i menyen.",
+        "later": "Skattemodulen for dette landet er under arbeid. Inntil da viser appen ingenting skatterelatert for det.",
+        "other": "Appen har ennå ingen skattemoduler for dette landet.",
+        "none": "Velg landet for å se hvilke skattemoduler du får."
+      }
     },
     "privacy": {
       "title": "Personvern",
@@ -3352,6 +3390,56 @@
       "question": "Er du sikker på at du vil sende protokollen på {{language}}?",
       "change": "Endre språket på protokollen",
       "pick": "Velg språk for protokollen"
+    }
+  },
+  "fiscalSoon": {
+    "badge": "Under arbeid",
+    "eyebrow": "Skattemodul · {{country}}",
+    "institutionLabel": "Offentlig myndighet",
+    "systemLabel": "System",
+    "planTitle": "Hva modulen skal gjøre for deg",
+    "plan": {
+      "invoicing": [
+        "Dataene dine sendt i formatet {{institution}} krever, rett fra appen.",
+        "En kontroll før sending: du ser nøyaktig hva som mangler og hvor det fylles ut.",
+        "Status for hvert dokument og bevis på mottak, på ett sted."
+      ],
+      "records": [
+        "Regnskapet loven krever, fylt ut automatisk fra fakturaene og betalingene dine.",
+        "Tydelige rapporter, klare for regnskapsføreren.",
+        "Alt oppbevart så lenge landets lov krever."
+      ]
+    },
+    "lawTitle": "Hva loven krever nå",
+    "source": "Offisiell kilde",
+    "verified": "Kontrollert på det offisielle nettstedet: 25. desember 2026.",
+    "meanwhileTitle": "Inntil da",
+    "meanwhile": "Tilbudene, kontraktene og fakturaene dine fungerer som vanlig i appen (PDF og e-post). Bare innsendingen til {{institution}} er ikke automatisk ennå — den gjør du selv, som nå.",
+    "romania": "Er firmaet ditt i Romania?",
+    "romaniaLink": "Velg Romania under Firmaopplysninger",
+    "GB": {
+      "institution": "HM Revenue & Customs (HMRC)",
+      "law": [
+        "Making Tax Digital for mva: mva-registrerte foretak fører digitalt regnskap og sender mva-meldingene via kompatibel programvare.",
+        "Making Tax Digital for inntektsskatt: obligatorisk fra 6. april 2026 for sole traders med bruttoinntekt over £50 000; fra april 2027 over £30 000; fra april 2028 over £20 000.",
+        "Kvartalsvise oppdateringer til HMRC, sendt fra kompatibel programvare."
+      ]
+    },
+    "NL": {
+      "institution": "Belastingdienst",
+      "law": [
+        "Regnskapet oppbevares i 7 år (10 år for fakturaer om fast eiendom).",
+        "Den nederlandske staten sender og mottar e-fakturaer via Peppol-nettverket.",
+        "Mva-meldingen (btw-aangifte) sendes til Belastingdienst."
+      ]
+    },
+    "NO": {
+      "institution": "Skatteetaten",
+      "law": [
+        "Fra 1. januar 2027 sender bokføringspliktige foretak e-faktura (EHF / Peppol) til andre foretak som er registrert i ELMA-registeret.",
+        "Foretak med omsetning på høyst 50 000 kroner i året har unntak.",
+        "Regnskapet føres etter bokføringsloven."
+      ]
     }
   }
 }

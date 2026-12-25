@@ -1690,7 +1690,17 @@
       "invalidLanguage": "Dokumentspråket finns inte i listan.",
       "invalidBic": "BIC / SWIFT-koden har 8 eller 11 tecken.",
       "currencyChangedTitle": "Valutan har ändrats",
-      "currencyChangedNote": "Obs: valutabytet gäller först när du sparar den aktuella sidan."
+      "currencyChangedNote": "Obs: valutabytet gäller först när du sparar den aktuella sidan.",
+      "fiscal": {
+        "title": "Ditt företags land avgör skattesystemet",
+        "text": "Välj landet där ditt företag är registrerat. Appens skattemoduler beror på det. Appens språk är bara en översättning och ändrar dem inte.",
+        "active": "Aktiv",
+        "soon": "Under arbete",
+        "ro": "e-Factura (ANAF) och PFA-registren visas i menyn.",
+        "later": "Skattemodulen för detta land är under arbete. Tills dess visar appen inget skatterelaterat för det.",
+        "other": "Appen har ännu inga skattemoduler för detta land.",
+        "none": "Välj landet för att se vilka skattemoduler du får."
+      }
     },
     "privacy": {
       "title": "Integritet",

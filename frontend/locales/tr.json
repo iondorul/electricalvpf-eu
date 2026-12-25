@@ -489,7 +489,17 @@
       "invalidLanguage": "Belge dili listede yok.",
       "invalidBic": "BIC / SWIFT kodu 8 veya 11 karakterdir.",
       "currencyChangedTitle": "Para birimi değişti",
-      "currencyChangedNote": "Not: para birimi değişikliği yalnızca geçerli sayfayı kaydettikten sonra etkili olur."
+      "currencyChangedNote": "Not: para birimi değişikliği yalnızca geçerli sayfayı kaydettikten sonra etkili olur.",
+      "fiscal": {
+        "title": "Şirketinizin ülkesi vergi sistemini belirler",
+        "text": "Şirketinizin kayıtlı olduğu ülkeyi seçin. Uygulamanın vergi modülleri buna bağlıdır. Uygulamanın dili yalnızca bir çeviridir ve bunları değiştirmez.",
+        "active": "Etkin",
+        "soon": "Hazırlanıyor",
+        "ro": "e-Factura (ANAF) ve PFA defterleri menüde görünür.",
+        "later": "Bu ülkenin vergi modülü hazırlanıyor. O zamana kadar uygulama bu ülke için vergiyle ilgili hiçbir şey göstermez.",
+        "other": "Uygulamada bu ülke için henüz vergi modülü yok.",
+        "none": "Hangi vergi modüllerini alacağınızı görmek için ülkeyi seçin."
+      }
     },
     "privacy": {
       "title": "Gizlilik",
