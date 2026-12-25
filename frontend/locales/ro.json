@@ -4113,12 +4113,13 @@
     "validating": "Se verifică la ANAF...",
     "validTitle": "ANAF: fișierul e corect.",
     "validText": "Validatorul oficial ANAF a acceptat factura. Poate fi încărcată în e-Factura.",
-    "manualUpload": "Încarcă manual pe site-ul ANAF",
+    "manualUpload": "Încarcă manual în SPV (ANAF)",
     "manualTitle": "Cum o încarci pe site-ul ANAF:",
-    "manualStep1": "Apasă butonul de mai jos: fișierul XML se descarcă și se deschide anaf.ro.",
-    "manualStep2": "Pe anaf.ro apasă „Autentificare RO e-Factura” și intră cu certificatul digital (tokenul).",
-    "manualStep3": "Meniul „Factura electronică” → „Trimitere factură” → alegi fișierul descărcat → „Transmitere XML Factură”.",
-    "manualStep4": "Notează „Indexul de încărcare” pe care ți-l dă ANAF (dovada trimiterii).",
+    "manualStep1": "Apasă butonul de mai jos: fișierul XML se descarcă și se deschide pagina de intrare în SPV (Spațiul Privat Virtual ANAF).",
+    "manualStep2": "Alege „Autentificare cu certificat” și certificatul tău digital (pe token sau în cloud — de exemplu AlfaCloud, pornit în bara de lângă ceas).",
+    "manualStep3": "În SPV, în meniul din stânga: „Factură electronică” → „Transmitere / Răspunsuri” → tabul „Transmitere factură”. Alegi sintaxa XML și CIF-ul tău, încarci fișierul XML descărcat și îl transmiți.",
+    "manualStep4": "ANAF îți dă un „Index de încărcare” (dovada trimiterii). În tabul „Răspunsuri factură” vezi apoi starea facturii și descarci răspunsul ANAF.",
+    "manualTest": "Vrei doar să încerci? În același meniu alege „Test factură electronică” în loc de „Transmitere / Răspunsuri”: încarci la fel și primești răspunsul, dar factura nu pleacă nicăieri și nu are valoare fiscală.",
     "invalidTitle": "ANAF a găsit probleme în fișier:",
     "unreachable": "Serverul ANAF nu a răspuns. Încearcă din nou peste câteva minute.",
     "xmlFailed": "Fișierul XML nu s-a putut descărca.",
@@ -4129,8 +4130,8 @@
     },
     "whereLink": {
       "company": "Deschide Date Firmă",
-      "client": "Deschide Clienți",
-      "invoice": "Deschide Facturi"
+      "client": "Deschide clientul",
+      "invoice": "Deschide factura"
     },
     "problems": {
       "COMPANY_NAME_MISSING": "Lipsește numele firmei.",
@@ -4151,7 +4152,7 @@
       "CITY_TOO_LONG": "Localitatea e prea lungă pentru ANAF (maximum 50 de caractere).",
       "NAME_TOO_LONG": "Numele e prea lung pentru ANAF (maximum 200 de caractere).",
       "INVOICE_NUMBER_INVALID": "Numărul facturii trebuie să aibă cel mult 30 de caractere și cel puțin o cifră.",
-      "FOREIGN_CURRENCY_VAT": "Factura e în {{currency}} și are TVA: ANAF cere TVA-ul și în lei, la cursul zilei. Aplicația nu face încă asta — emite factura în lei sau întreabă contabilul."
+      "FOREIGN_CURRENCY_VAT": "Factura e în {{currency}} și are TVA, iar ANAF cere TVA-ul și în lei, la cursul BNR (aplicația nu face încă această conversie)."
     },
     "view": {
       "title": "Factura {{number}}, așa cum o primește ANAF",
@@ -4181,7 +4182,30 @@
       "fixCompany": "Corectează datele firmei",
       "reverseCharge": "TVA: taxare inversă (o plătește clientul, în țara lui)"
     },
-    "foreignHint": "Clientul e din altă țară: factura nu se trimite în RO e-Factura. Pentru firmele din UE, declari operațiunea în D390."
+    "foreignHint": "Clientul e din altă țară: factura nu se trimite în RO e-Factura. Pentru firmele din UE, declari operațiunea în D390.",
+    "solutionLabel": "Soluția:",
+    "solutions": {
+      "COMPANY_NAME_MISSING": "Apasă „Deschide Date Firmă”, scrie numele firmei și apasă Salvează.",
+      "COMPANY_CUI_MISSING": "Apasă „Deschide Date Firmă”, scrie CUI-ul firmei și apasă Salvează.",
+      "COMPANY_NOT_ROMANIAN": "Apasă „Deschide Date Firmă”, alege România la Țară, completează județul și apasă Salvează.",
+      "CLIENT_NAME_MISSING": "Apasă „Deschide clientul”, scrie numele clientului (sau al firmei lui) și apasă Salvează.",
+      "ADDRESS_MISSING": "Apasă „{{link}}”, scrie strada și numărul la Adresă și apasă Salvează.",
+      "CITY_MISSING": "Apasă „{{link}}”, scrie localitatea și apasă Salvează.",
+      "COUNTY_MISSING": "Apasă „{{link}}”, alege județul și apasă Salvează.",
+      "BUCHAREST_SECTOR": "Apasă „{{link}}”, scrie la Localitate sectorul (ex. „Sector 3”) și apasă Salvează.",
+      "INVOICE_NUMBER_MISSING": "Factura nu se poate trimite fără număr: fă o factură nouă din ofertă (numărul se pune automat).",
+      "INVOICE_DATE_MISSING": "Apasă „Deschide factura”, completează Data Emiterii și apasă Salvează.",
+      "INVOICE_NOT_ISSUED": "Apasă „Deschide factura”, pune Status: Emisă și trimite-o clientului (abia atunci intră în e-Factura).",
+      "VAT_ON_NON_VAT_INVOICE": "Apasă „Deschide factura”, pune TVA (%) pe 0 și apasă Salvează. Dacă factura a ajuns deja la client cu TVA, trimite-i-o din nou, corectată.",
+      "INVOICE_NO_LINES": "Fă o factură nouă dintr-o ofertă care are cel puțin o linie.",
+      "UNIT_UNKNOWN": "Liniile facturii vin din ofertă și nu se pot schimba pe factură: fă o ofertă nouă cu o unitate din listă (buc, m, mp, kg, h…) și o factură nouă din ea.",
+      "ADDRESS_TOO_LONG": "Apasă „{{link}}”, scurtează adresa la cel mult 150 de caractere și apasă Salvează.",
+      "CITY_TOO_LONG": "Apasă „{{link}}”, scurtează localitatea la cel mult 50 de caractere și apasă Salvează.",
+      "NAME_TOO_LONG": "Apasă „{{link}}”, scurtează numele la cel mult 200 de caractere și apasă Salvează.",
+      "INVOICE_NUMBER_INVALID": "Fă o factură nouă din ofertă: numărul pus automat de aplicație (FACT-AAAA-NNNN) e mereu corect.",
+      "FOREIGN_CURRENCY_VAT": "Dacă nu ești plătitor de TVA: apasă „Deschide factura”, pune TVA (%) pe 0 și apasă Salvează. Dacă ești plătitor de TVA: emite factura în lei (RON)."
+    },
+    "problemLabel": "Problema:"
   },
   "docLang": {
     "title": "Limba documentului",
