@@ -1,0 +1,158 @@
+/* „Drumul de lumină” — fluxul simplificat din hero (27 decembrie 2026).
+   O linie verticală de lumină; un foton coboară de la Client la Registre și aprinde,
+   pe rând, fiecare pas. Calm: contururi de 1px, strălucire doar când trece fotonul. */
+
+.flow-beam {
+    grid-column: 1 / -1;
+    position: relative;
+    max-width: 640px;
+    width: 100%;
+    margin: 56px auto 0;
+    padding: 34px 28px 28px;
+    border-radius: 22px;
+    border: 1px solid rgba(148, 163, 184, .18);
+    background:
+        radial-gradient(120% 70% at 50% 0%, rgba(99, 102, 241, .16), transparent 60%),
+        radial-gradient(90% 60% at 50% 100%, rgba(45, 212, 191, .1), transparent 65%),
+        rgba(9, 13, 22, .55);
+    backdrop-filter: blur(6px);
+    overflow: hidden;
+    text-align: center;
+}
+/* praf stelar discret */
+.flow-beam::before {
+    content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .55;
+    background-image:
+        radial-gradient(1px 1px at 12% 18%, #fff, transparent), radial-gradient(1px 1px at 82% 12%, #c7d2fe, transparent),
+        radial-gradient(1px 1px at 68% 46%, #fff, transparent), radial-gradient(1px 1px at 22% 72%, #a5f3fc, transparent),
+        radial-gradient(1px 1px at 90% 80%, #fff, transparent), radial-gradient(1px 1px at 40% 92%, #fde68a, transparent);
+    animation: flowTwinkle 7s ease-in-out infinite;
+}
+@keyframes flowTwinkle { 50% { opacity: .25; } }
+
+.flow-kicker {
+    position: relative; margin: 0 0 6px; font-size: .72rem; font-weight: 600; letter-spacing: .16em;
+    text-transform: uppercase; color: #5eead4;
+}
+.flow-title {
+    position: relative; margin: 0 0 26px; font-size: 1.45rem; font-weight: 700; line-height: 1.25;
+    background: linear-gradient(90deg, #f8fafc, #c7d2fe 45%, #5eead4 80%, #f8fafc);
+    background-size: 220% 100%;
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+    animation: flowShine 9s linear infinite;
+}
+@keyframes flowShine { to { background-position: -220% 0; } }
+
+.flow-path {
+    --cycle: 7.2s;
+    --orb: 44px;
+    position: relative; list-style: none; margin: 0 auto; padding: 0; max-width: 440px;
+    display: grid; gap: 14px; text-align: left;
+}
+/* linia de lumină */
+.flow-path::before {
+    content: ""; position: absolute; left: calc(var(--orb) / 2); top: calc(var(--orb) / 2);
+    bottom: calc(var(--orb) / 2); width: 1px; transform: translateX(-.5px);
+    background: linear-gradient(180deg, rgba(165, 180, 252, .55), rgba(94, 234, 212, .45), rgba(250, 204, 21, .5));
+}
+/* fotonul: capul lui ajunge în centrul pasului i la i/5 din ciclu — atunci se aprinde pasul */
+.flow-path::after {
+    content: ""; position: absolute; left: calc(var(--orb) / 2); top: calc(var(--orb) / 2 - 34px);
+    width: 7px; height: 34px; margin-left: -3.5px; border-radius: 999px;
+    background: linear-gradient(180deg, transparent, #e0e7ff 55%, #fff);
+    box-shadow: 0 0 10px #a5b4fc, 0 0 22px rgba(94, 234, 212, .7);
+    animation: flowPhoton var(--cycle) linear infinite;
+}
+@keyframes flowPhoton {
+    0% { top: calc(var(--orb) / 2 - 34px); opacity: 0; }
+    4% { opacity: 1; }
+    94% { opacity: 1; }
+    100% { top: calc(100% - var(--orb) / 2 - 34px); opacity: 0; }
+}
+
+.flow-node a {
+    position: relative; display: flex; align-items: center; gap: 16px; text-decoration: none; color: inherit;
+    border-radius: 14px; padding: 2px 10px 2px 0;
+}
+.flow-orb {
+    position: relative; z-index: 1; flex: 0 0 var(--orb); width: var(--orb); height: var(--orb);
+    display: grid; place-items: center; border-radius: 50%;
+    color: #c7d2fe; font-size: .95rem;
+    background: radial-gradient(circle at 35% 30%, #312e81, #0b1020 72%);
+    border: 1px solid rgba(165, 180, 252, .38);
+    animation: flowLight var(--cycle) ease-in-out infinite;
+    animation-delay: calc(var(--i) * var(--cycle) / 5 - var(--cycle) * .08);
+}
+/* inel care se lărgește când trece fotonul */
+.flow-orb::after {
+    content: ""; position: absolute; inset: -1px; border-radius: 50%; border: 1px solid rgba(94, 234, 212, .7);
+    opacity: 0; animation: flowRing var(--cycle) ease-out infinite;
+    animation-delay: calc(var(--i) * var(--cycle) / 5 - var(--cycle) * .08);
+}
+@keyframes flowLight {
+    0%, 22%, 100% { color: #c7d2fe; border-color: rgba(165, 180, 252, .38); box-shadow: none; }
+    8% { color: #fff; border-color: #5eead4; box-shadow: 0 0 14px rgba(94, 234, 212, .55), 0 0 30px rgba(99, 102, 241, .35); }
+}
+@keyframes flowRing {
+    0% { opacity: 0; transform: scale(1); }
+    6% { opacity: .9; transform: scale(1); }
+    24% { opacity: 0; transform: scale(1.6); }
+    100% { opacity: 0; transform: scale(1.6); }
+}
+.flow-text { display: grid; gap: 2px; padding: 6px 0; }
+.flow-text strong {
+    font-size: .8rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #f8fafc;
+}
+.flow-text span { font-size: .9rem; line-height: 1.4; color: #94a3b8; }
+.flow-node a:hover .flow-orb, .flow-node a:focus-visible .flow-orb { border-color: var(--accent-color); }
+.flow-node a:focus-visible { outline: 1px solid var(--accent-color); outline-offset: 4px; }
+
+/* ultimul pas = destinația: auriu */
+.flow-node:last-child .flow-orb { color: #fde68a; border-color: rgba(250, 204, 21, .5); }
+.flow-node:last-child .flow-orb::after { border-color: rgba(250, 204, 21, .8); }
+
+.flow-foot {
+    position: relative; margin: 24px 0 0; font-size: .95rem; font-weight: 600; color: #e2e8f0;
+}
+.flow-foot::before {
+    content: ""; display: block; width: 64px; height: 1px; margin: 0 auto 16px;
+    background: linear-gradient(90deg, transparent, rgba(94, 234, 212, .7), transparent);
+}
+
+@media (max-width: 600px) {
+    .flow-beam { margin-top: 40px; padding: 26px 18px 22px; border-radius: 18px; }
+    .flow-title { font-size: 1.2rem; }
+    .flow-path { --orb: 40px; gap: 12px; }
+    .flow-text span { font-size: .85rem; }
+}
+
+/* Tema luminoasă: același drum, pe cer de zi. */
+[data-theme="light"] .flow-beam {
+    border-color: #cbd5e1;
+    background:
+        radial-gradient(120% 70% at 50% 0%, rgba(99, 102, 241, .1), transparent 60%),
+        radial-gradient(90% 60% at 50% 100%, rgba(13, 148, 136, .08), transparent 65%),
+        #ffffff;
+}
+[data-theme="light"] .flow-beam::before { opacity: 0; }
+[data-theme="light"] .flow-kicker { color: #0d9488; }
+[data-theme="light"] .flow-title { background-image: linear-gradient(90deg, #0f172a, #4338ca 45%, #0d9488 80%, #0f172a); }
+[data-theme="light"] .flow-text strong { color: #0f172a; }
+[data-theme="light"] .flow-text span { color: #475569; }
+[data-theme="light"] .flow-orb { color: #4338ca; background: radial-gradient(circle at 35% 30%, #eef2ff, #e0e7ff 72%); }
+[data-theme="light"] .flow-foot { color: #0f172a; }
+
+@media (prefers-reduced-motion: reduce) {
+    .flow-beam::before, .flow-title, .flow-path::after, .flow-orb, .flow-orb::after { animation: none; }
+    .flow-path::after { display: none; }
+}
+
+/* În fereastra Despre: aceeași schemă, mai aproape de punctele 01–05. */
+.about-content .flow-beam { margin: 28px auto 20px; }
+.about-window .about-content .flow-beam .flow-title {
+    margin: 0 0 26px; font-size: 1.45rem; font-weight: 700; line-height: 1.25; letter-spacing: normal;
+    background: linear-gradient(90deg, #f8fafc, #c7d2fe 45%, #5eead4 80%, #f8fafc); background-size: 220% 100%;
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+[data-theme="light"] .about-window .about-content .flow-beam .flow-title { background-image: linear-gradient(90deg, #0f172a, #4338ca 45%, #0d9488 80%, #0f172a); }
+@media (max-width: 600px) { .about-window .about-content .flow-beam .flow-title { font-size: 1.2rem; } }

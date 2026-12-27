@@ -203,7 +203,7 @@
     "fiscal": {
       "invoicing": {
         "RO": "e-Factura",
-        "GB": "Making Tax Digital",
+        "GB": "E-invoicing",
         "NL": "e-facturen · Peppol",
         "NO": "EHF · Peppol"
       },
@@ -216,6 +216,10 @@
     }
   },
   "header": {
+    "groupDisplay": "Afișare",
+    "groupHelp": "Ajutor",
+    "groupApp": "Aplicație",
+    "appLanguage": "Limba aplicației",
     "accountSettings": "Date cont / Setări",
     "avatar": "Avatar",
     "settings": "Setări",
@@ -257,10 +261,11 @@
       "soon": "În pregătire",
       "where": "Poți schimba oricând aici sau la [[Setări → Date Firmă]].",
       "confirmTitle": "Salvezi țara firmei?",
-      "confirmText": "Țara firmei: {{country}}\nModulele fiscale: {{system}}\nStare: {{state}}",
+      "confirmText": "Țara firmei: {{country}}\nModulele fiscale: {{system}}\nStare: {{state}}\nMoneda pentru documentele noi: {{currency}}",
       "confirmYes": "Salvează",
       "saved": "Țara firmei: {{country}}",
-      "failed": "Țara firmei nu s-a putut salva. Încearcă din nou."
+      "failed": "Țara firmei nu s-a putut salva. Încearcă din nou.",
+      "confirmNote": "Nu se schimbă: documentele existente (își păstrează moneda pentru totdeauna), limba documentelor și statutul TVA."
     }
   },
   "dashboard": {
@@ -4472,6 +4477,18 @@
     "onlyRomanian": "Registrele sunt pentru PFA-urile din România. Alege România la Setări → Date Firmă → Țară."
   },
   "fiscalSoon": {
+    "registers": {
+      "eyebrowSoon": "Evidența firmei · {{country}}",
+      "rules": "După",
+      "eyebrow": "Evidența PFA · România",
+      "title": "Registrele firmei",
+      "system": "Sistem real",
+      "year": "anul fiscal {{year}}",
+      "in": "Încasări",
+      "out": "Plăți",
+      "basis": "Modelele registrelor: OMFP 170/2015."
+    },
+    "active": "Activ",
     "badge": "În pregătire",
     "eyebrow": "Modul fiscal · {{country}}",
     "institutionLabel": "Instituția statului",
@@ -4498,6 +4515,9 @@
     "romaniaLink": "Alege România la Date Firmă",
     "GB": {
       "institution": "HM Revenue & Customs (HMRC)",
+      "law_invoicing": ["Din 1 aprilie 2029, firmele înregistrate în scopuri de TVA trebuie să emită facturile cu TVA ca facturi electronice.", "Facturile circulă prin rețeaua Peppol, prin furnizori certificați (Access Points).", "Facturile către persoane fizice nu sunt cuprinse; regulile tehnice detaliate se publică între 2027 și 2028."],
+      "plan_invoicing": ["Facturile tale trimise ca e-facturi prin rețeaua Peppol, direct din aplicație.", "Verificare înainte de trimitere: vezi exact ce lipsește și unde se completează.", "Starea fiecărei facturi și dovada livrării, într-un singur loc."],
+      "meanwhile_invoicing": "Până în aprilie 2029 facturile electronice nu sunt obligatorii: ofertele, contractele și facturile tale merg normal din aplicație (PDF și email).",
       "law": [
         "Making Tax Digital pentru TVA: firmele înregistrate în scopuri de TVA țin evidența digital și trimit declarațiile prin software compatibil.",
         "Making Tax Digital pentru impozitul pe venit: obligatoriu din 6 aprilie 2026 pentru sole traders cu venituri brute peste £50.000; din aprilie 2027 peste £30.000; din aprilie 2028 peste £20.000.",

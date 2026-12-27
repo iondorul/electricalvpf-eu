@@ -213,7 +213,7 @@
     "fiscal": {
       "invoicing": {
         "RO": "e-Factura",
-        "GB": "Making Tax Digital",
+        "GB": "E-invoicing",
         "NL": "e-fakturaer · Peppol",
         "NO": "EHF · Peppol"
       },
@@ -226,6 +226,10 @@
     }
   },
   "header": {
+    "groupDisplay": "Visning",
+    "groupHelp": "Hjelp",
+    "groupApp": "Appen",
+    "appLanguage": "Appens språk",
     "accountSettings": "Konto / Innstillinger",
     "avatar": "Avatar",
     "settings": "Innstillinger",
@@ -267,10 +271,11 @@
       "soon": "Under arbeid",
       "where": "Du kan endre det her når som helst, eller under [[Innstillinger → Firmaopplysninger]].",
       "confirmTitle": "Lagre firmaets land?",
-      "confirmText": "Firmaets land: {{country}}\nSkattemoduler: {{system}}\nStatus: {{state}}",
+      "confirmText": "Firmaets land: {{country}}\nSkattemoduler: {{system}}\nStatus: {{state}}\nValuta for nye dokumenter: {{currency}}",
       "confirmYes": "Lagre",
       "saved": "Firmaets land: {{country}}",
-      "failed": "Landet kunne ikke lagres. Prøv igjen."
+      "failed": "Landet kunne ikke lagres. Prøv igjen.",
+      "confirmNote": "Endres ikke: eksisterende dokumenter (de beholder valutaen sin for alltid), dokumentspråket og mva-statusen din."
     }
   },
   "dashboard": {
@@ -3393,6 +3398,18 @@
     }
   },
   "fiscalSoon": {
+    "registers": {
+      "eyebrowSoon": "Firmaets regnskap · {{country}}",
+      "rules": "Etter",
+      "eyebrow": "PFA-regnskap · Romania",
+      "title": "Firmaets registre",
+      "system": "Reelt system",
+      "year": "skatteår {{year}}",
+      "in": "Innbetalinger",
+      "out": "Utbetalinger",
+      "basis": "Registermodeller: OMFP 170/2015."
+    },
+    "active": "Aktiv",
     "badge": "Under arbeid",
     "eyebrow": "Skattemodul · {{country}}",
     "institutionLabel": "Offentlig myndighet",
@@ -3419,6 +3436,9 @@
     "romaniaLink": "Velg Romania under Firmaopplysninger",
     "GB": {
       "institution": "HM Revenue & Customs (HMRC)",
+      "law_invoicing": ["Fra 1. april 2029 må mva-registrerte foretak utstede mva-fakturaene sine som e-fakturaer.", "E-fakturaene sendes via Peppol-nettverket, gjennom sertifiserte aksesspunkter.", "Fakturaer til forbrukere omfattes ikke; de detaljerte tekniske reglene publiseres mellom 2027 og 2028."],
+      "plan_invoicing": ["Fakturaene dine sendt som e-fakturaer via Peppol-nettverket, rett fra appen.", "Kontroll før sending: du ser nøyaktig hva som mangler og hvor det fylles ut.", "Status for hver faktura og bevis på levering, på ett sted."],
+      "meanwhile_invoicing": "Fram til april 2029 er e-faktura ikke påbudt: tilbud, kontrakter og fakturaer fungerer som vanlig fra appen (PDF og e-post).",
       "law": [
         "Making Tax Digital for mva: mva-registrerte foretak fører digitalt regnskap og sender mva-meldingene via kompatibel programvare.",
         "Making Tax Digital for inntektsskatt: obligatorisk fra 6. april 2026 for sole traders med bruttoinntekt over £50 000; fra april 2027 over £30 000; fra april 2028 over £20 000.",

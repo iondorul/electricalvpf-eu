@@ -235,6 +235,10 @@
     "handovers": "Передача робіт"
   },
   "header": {
+    "groupDisplay": "Вигляд",
+    "groupHelp": "Допомога",
+    "groupApp": "Застосунок",
+    "appLanguage": "Мова застосунку",
     "accountSettings": "Обліковий запис / Налаштування",
     "avatar": "Аватар",
     "settings": "Налаштування",

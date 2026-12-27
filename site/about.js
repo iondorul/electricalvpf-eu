@@ -263,6 +263,15 @@
       block.append(node("span", "about-number", "0" + (index + 1)), content);
       body.append(block);
     });
+    // „Drumul de lumină” (27 decembrie 2026, PO): aceeași schemă ca în Fluxul de lucru al paginii, sub punctele 01–05.
+    // Copiată din pagină (deja în limba ei); doar pe paginile care o au (vitrina), nu în aplicație.
+    const flow = document.querySelector("#workflow .flow-beam");
+    if (flow) {
+      const copyFlow = flow.cloneNode(true);
+      copyFlow.removeAttribute("aria-labelledby");
+      copyFlow.querySelector("[id]")?.removeAttribute("id");
+      body.append(copyFlow);
+    }
     const footer = node("div", "about-footer");
     footer.append(node("span", null, "✦"), node("span", null, t.footer));
     body.append(footer);

@@ -436,6 +436,10 @@
     "handovers": "Överlämnande"
   },
   "header": {
+    "groupDisplay": "Visning",
+    "groupHelp": "Hjälp",
+    "groupApp": "Appen",
+    "appLanguage": "Appens språk",
     "accountSettings": "Konto / Inställningar",
     "avatar": "Avatar",
     "logout": "Logga ut",

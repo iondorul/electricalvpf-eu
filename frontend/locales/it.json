@@ -235,6 +235,10 @@
     "handovers": "Consegna Lavori"
   },
   "header": {
+    "groupDisplay": "Aspetto",
+    "groupHelp": "Aiuto",
+    "groupApp": "App",
+    "appLanguage": "Lingua dell'app",
     "accountSettings": "Account / Impostazioni",
     "avatar": "Avatar",
     "settings": "Impostazioni",

@@ -207,6 +207,10 @@
     "handovers": "Сдача работ"
   },
   "header": {
+    "groupDisplay": "Вид",
+    "groupHelp": "Помощь",
+    "groupApp": "Приложение",
+    "appLanguage": "Язык приложения",
     "accountSettings": "Аккаунт / Настройки",
     "avatar": "Аватар",
     "settings": "Настройки",

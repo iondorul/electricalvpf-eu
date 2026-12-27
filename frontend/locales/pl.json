@@ -235,6 +235,10 @@
     "handovers": "Odbiór Robót"
   },
   "header": {
+    "groupDisplay": "Wygląd",
+    "groupHelp": "Pomoc",
+    "groupApp": "Aplikacja",
+    "appLanguage": "Język aplikacji",
     "accountSettings": "Konto / Ustawienia",
     "avatar": "Awatar",
     "settings": "Ustawienia",

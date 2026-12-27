@@ -235,6 +235,10 @@
     "handovers": "İş Teslimi"
   },
   "header": {
+    "groupDisplay": "Görünüm",
+    "groupHelp": "Yardım",
+    "groupApp": "Uygulama",
+    "appLanguage": "Uygulama dili",
     "accountSettings": "Hesap / Ayarlar",
     "avatar": "Avatar",
     "settings": "Ayarlar",

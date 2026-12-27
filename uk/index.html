@@ -49,6 +49,7 @@
     <link rel="stylesheet" href="/site/newsletter-popup.css?v=20261021-i18n10">
     <link rel="stylesheet" href="/site/about.css?v=20261205-slow-colors">
     <link rel="stylesheet" href="/site/cosmos.css?v=20261205-mobile-title">
+    <link rel="stylesheet" href="/site/flow-beam.css?v=20261227-flow4">
     <link rel="stylesheet" href="/site/plans.css?v=20261015-fine-outlines-no-hover">
     <link rel="stylesheet" href="/site/module-previews.css?v=20261205-ro-modules3">
     <style>
@@ -736,6 +737,21 @@
                 <span class="arrow">→</span>
                 <a class="workflow-step" href="https://electricalvpf.app/frontend/login.html?returnSite=eu&return=jobStatus" data-app-page="job-status.html"><i class="fas fa-route" aria-hidden="true"></i><span>09</span><strong data-i18n="planMod_jobStatus">Стан робіт</strong><span class="wf-tip-source" data-i18n="wfTip_jobStatus" hidden="">Ви завжди знаєте, на якому етапі кожна робота.</span></a>
             </div>
+            <!-- „Drumul de lumină” (27 decembrie 2026, sub lanțul Fluxului de lucru, ideea PO din schema ChatGPT): fluxul simplificat, de sus în jos;
+                 un foton coboară pe linie și aprinde pe rând fiecare pas (site/flow-beam.css). Textele spun doar ce face aplicația. -->
+            <section class="flow-beam" aria-labelledby="flowTitle">
+                <p class="flow-kicker" data-i18n="flowKicker">Ваш робочий процес, спрощений</p>
+                <h2 class="flow-title" id="flowTitle" data-i18n="flowTitle">Від клієнта до оплати — одним шляхом</h2>
+                <ol class="flow-path">
+                    <li class="flow-node" style="--i:0"><a href="https://electricalvpf.app/frontend/login.html?returnSite=eu&return=clients"><span class="flow-orb" aria-hidden="true"><i class="fas fa-users"></i></span><span class="flow-text"><strong data-i18n="flowStep1T">Клієнт</strong><span data-i18n="flowStep1D">Його дані, записані лише один раз.</span></span></a></li>
+                    <li class="flow-node" style="--i:1"><a href="https://electricalvpf.app/frontend/login.html?returnSite=eu&return=work"><span class="flow-orb" aria-hidden="true"><i class="fas fa-folder-open"></i></span><span class="flow-text"><strong data-i18n="flowStep2T">Робота</strong><span data-i18n="flowStep2D">Матеріали, робота й витрати.</span></span></a></li>
+                    <li class="flow-node" style="--i:2"><a href="https://electricalvpf.app/frontend/login.html?returnSite=eu&return=offers"><span class="flow-orb" aria-hidden="true"><i class="fas fa-file-signature"></i></span><span class="flow-text"><strong data-i18n="flowStep3T">Пропозиція</strong><span data-i18n="flowStep3D">PDF надіслано електронною поштою, прийнято онлайн.</span></span></a></li>
+                    <li class="flow-node" style="--i:3"><a href="https://electricalvpf.app/frontend/login.html?returnSite=eu&return=invoices"><span class="flow-orb" aria-hidden="true"><i class="fas fa-file-invoice-dollar"></i></span><span class="flow-text"><strong data-i18n="flowStep4T">Рахунок</strong><span data-i18n="flowStep4D">Створюється з пропозиції одним кліком.</span></span></a></li>
+                    <li class="flow-node" style="--i:4"><a href="https://electricalvpf.app/frontend/login.html?returnSite=eu&return=invoices"><span class="flow-orb" aria-hidden="true"><i class="fas fa-coins"></i></span><span class="flow-text"><strong data-i18n="flowStep5T">Оплата</strong><span data-i18n="flowStep5D">Записується в рахунку.</span></span></a></li>
+                    <li class="flow-node" style="--i:5"><a href="https://electricalvpf.app/frontend/login.html?returnSite=eu&return=reports"><span class="flow-orb" aria-hidden="true"><i class="fas fa-chart-line"></i></span><span class="flow-text"><strong data-i18n="flowStep6T">Звіти</strong><span data-i18n="flowStep6D">Ваші цифри, заповнені з рахунків і платежів.</span></span></a></li>
+                </ol>
+                <p class="flow-foot" data-i18n="flowFoot">Той самий документ ніколи не пишеться тричі.</p>
+            </section>
         </div>
     </section>
 
@@ -835,12 +851,12 @@
     <!-- Scripturi -->
     <!-- config.js e fișierul aplicației (nemodificat): de aici vine API_BASE_URL folosit la verificarea sesiunii. -->
     <script src="/frontend/js/config.js?v=20261225-company-country"></script>
-    <script src="/site/translations.js?v=20261205-gold-back"></script>
+    <script src="/site/translations.js?v=20261227-flow"></script>
     <script src="/site/plans-i18n.js?v=20261202-ro-modules"></script>
     <script src="/site/proofs-i18n.js?v=no-copy-review-1"></script>
     <script src="/site/language-dropdown.js?v=20261225-no-us"></script>
     <script src="/site/help-menu.js?v=20260929-mail-choices"></script>
-    <script src="/site/about.js?v=20261205-no-context"></script>
+    <script src="/site/about.js?v=20261227-flow"></script>
     <script src="/site/cosmos.js?v=20260929-cosmos" defer=""></script>
     <script src="/site/ai-signal.js?v=20261205-ai-read" defer=""></script>
     <script src="/site/hero-align.js?v=20261205-ai-signal2" defer=""></script>

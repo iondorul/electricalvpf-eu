@@ -213,7 +213,7 @@
     "fiscal": {
       "invoicing": {
         "RO": "e-Factura",
-        "GB": "Making Tax Digital",
+        "GB": "E-invoicing",
         "NL": "e-facturen · Peppol",
         "NO": "EHF · Peppol"
       },
@@ -226,6 +226,10 @@
     }
   },
   "header": {
+    "groupDisplay": "Weergave",
+    "groupHelp": "Hulp",
+    "groupApp": "App",
+    "appLanguage": "Taal van de app",
     "accountSettings": "Account / Instellingen",
     "avatar": "Avatar",
     "settings": "Instellingen",
@@ -267,10 +271,11 @@
       "soon": "In voorbereiding",
       "where": "Je kunt het hier altijd wijzigen, of bij [[Instellingen → Bedrijfsgegevens]].",
       "confirmTitle": "Land van het bedrijf opslaan?",
-      "confirmText": "Land van het bedrijf: {{country}}\nBelastingmodules: {{system}}\nStatus: {{state}}",
+      "confirmText": "Land van het bedrijf: {{country}}\nBelastingmodules: {{system}}\nStatus: {{state}}\nValuta voor nieuwe documenten: {{currency}}",
       "confirmYes": "Opslaan",
       "saved": "Land van het bedrijf: {{country}}",
-      "failed": "Het land kon niet worden opgeslagen. Probeer het opnieuw."
+      "failed": "Het land kon niet worden opgeslagen. Probeer het opnieuw.",
+      "confirmNote": "Blijft gelijk: bestaande documenten (die houden hun valuta voorgoed), de taal van de documenten en je btw-status."
     }
   },
   "dashboard": {
@@ -3393,6 +3398,18 @@
     }
   },
   "fiscalSoon": {
+    "registers": {
+      "eyebrowSoon": "Administratie van je bedrijf · {{country}}",
+      "rules": "Volgens",
+      "eyebrow": "PFA-administratie · Roemenië",
+      "title": "De registers van je bedrijf",
+      "system": "Werkelijk stelsel",
+      "year": "belastingjaar {{year}}",
+      "in": "Ontvangsten",
+      "out": "Betalingen",
+      "basis": "Modellen van de registers: OMFP 170/2015."
+    },
+    "active": "Actief",
     "badge": "In voorbereiding",
     "eyebrow": "Belastingmodule · {{country}}",
     "institutionLabel": "Overheidsinstantie",
@@ -3419,6 +3436,9 @@
     "romaniaLink": "Kies Roemenië bij Bedrijfsgegevens",
     "GB": {
       "institution": "HM Revenue & Customs (HMRC)",
+      "law_invoicing": ["Vanaf 1 april 2029 moeten btw-geregistreerde bedrijven hun btw-facturen als e-facturen uitreiken.", "E-facturen lopen via het Peppol-netwerk, via gecertificeerde Access Points.", "Facturen aan consumenten vallen erbuiten; de gedetailleerde technische regels volgen tussen 2027 en 2028."],
+      "plan_invoicing": ["Je facturen verstuurd als e-facturen via het Peppol-netwerk, rechtstreeks vanuit de app.", "Controle vóór verzending: je ziet precies wat ontbreekt en waar je het invult.", "De status van elke factuur en het bewijs van levering, op één plek."],
+      "meanwhile_invoicing": "Tot april 2029 zijn e-facturen niet verplicht: je offertes, contracten en facturen werken gewoon vanuit de app (pdf en e-mail).",
       "law": [
         "Making Tax Digital voor btw: btw-geregistreerde bedrijven houden een digitale administratie bij en dienen hun aangiften in via geschikte software.",
         "Making Tax Digital voor inkomstenbelasting: verplicht vanaf 6 april 2026 voor sole traders met een bruto-inkomen boven £50.000; vanaf april 2027 boven £30.000; vanaf april 2028 boven £20.000.",

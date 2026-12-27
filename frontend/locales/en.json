@@ -203,7 +203,7 @@
     "fiscal": {
       "invoicing": {
         "RO": "e-Factura",
-        "GB": "Making Tax Digital",
+        "GB": "E-invoicing",
         "NL": "e-invoices · Peppol",
         "NO": "EHF · Peppol"
       },
@@ -216,6 +216,10 @@
     }
   },
   "header": {
+    "groupDisplay": "Display",
+    "groupHelp": "Help",
+    "groupApp": "App",
+    "appLanguage": "App language",
     "accountSettings": "Account / Settings",
     "avatar": "Avatar",
     "settings": "Settings",
@@ -257,10 +261,11 @@
       "soon": "Coming soon",
       "where": "You can change it here at any time, or in [[Settings → Company Details]].",
       "confirmTitle": "Save the company country?",
-      "confirmText": "Company country: {{country}}\nTax modules: {{system}}\nStatus: {{state}}",
+      "confirmText": "Company country: {{country}}\nTax modules: {{system}}\nStatus: {{state}}\nCurrency for new documents: {{currency}}",
       "confirmYes": "Save",
       "saved": "Company country: {{country}}",
-      "failed": "The company country could not be saved. Please try again."
+      "failed": "The company country could not be saved. Please try again.",
+      "confirmNote": "Not changed: existing documents (they keep their currency forever), the document language and your VAT status."
     }
   },
   "dashboard": {
@@ -4465,6 +4470,18 @@
     "onlyRomanian": "The registers are for PFAs (sole traders) from Romania. Choose Romania under Settings → Company Details → Country."
   },
   "fiscalSoon": {
+    "registers": {
+      "eyebrowSoon": "Business records · {{country}}",
+      "rules": "Rules",
+      "eyebrow": "PFA records · Romania",
+      "title": "Your company's registers",
+      "system": "Real system",
+      "year": "tax year {{year}}",
+      "in": "Income",
+      "out": "Payments",
+      "basis": "Register models: OMFP 170/2015."
+    },
+    "active": "Active",
     "badge": "Coming soon",
     "eyebrow": "Tax module · {{country}}",
     "institutionLabel": "Government authority",
@@ -4491,6 +4508,9 @@
     "romaniaLink": "Choose Romania in Company Details",
     "GB": {
       "institution": "HM Revenue & Customs (HMRC)",
+      "law_invoicing": ["From 1 April 2029, VAT-registered businesses must issue their VAT invoices as e-invoices.", "E-invoices travel over the Peppol network, through certified Access Points.", "Invoices to consumers are not included; the detailed technical rules will be published between 2027 and 2028."],
+      "plan_invoicing": ["Your invoices sent as e-invoices over the Peppol network, straight from the app.", "A check before sending: you see exactly what is missing and where to fill it in.", "The status of every invoice and proof of delivery, in one place."],
+      "meanwhile_invoicing": "Until April 2029 e-invoices are not mandatory: your quotes, contracts and invoices work as usual from the app (PDF and email).",
       "law": [
         "Making Tax Digital for VAT: VAT-registered businesses keep digital records and submit their VAT returns through compatible software.",
         "Making Tax Digital for Income Tax: mandatory from 6 April 2026 for sole traders with gross income over £50,000; from April 2027 over £30,000; from April 2028 over £20,000.",
