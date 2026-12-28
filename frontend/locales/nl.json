@@ -1821,7 +1821,8 @@
       "backToWebsite": "Terug naar de website",
       "turnstileRequired": "Voltooi de beveiligingscontrole.",
       "turnstileFailed": "De beveiligingscontrole is mislukt. Probeer het opnieuw.",
-      "ok": "OK"
+      "ok": "OK",
+      "register": "Registreren"
     },
     "login": {
       "tagline": "Elektrische calculatie • CRM • Werk • Facturering",
@@ -1869,10 +1870,11 @@
         "missingTokenLocation": "Server → POST /auth/login → HTTP 200-antwoord zonder token",
         "missingTokenCause": "De server heeft de authenticatie bevestigd, maar geen geldig JWT-token in het antwoord meegestuurd.",
         "missingTokenSolutions": "1) Controleer backend/controllers/authController.js#login — die moet { token } teruggeven.<br>2) Controleer JWT_SECRET in backend/.env."
-      }
+      },
+      "headline": "Log in op je account"
     },
     "register": {
-      "subtitle": "Maak een nieuw account aan",
+      "subtitle": "Registreer een nieuw account",
       "fullNameLabel": "Volledige naam",
       "fullNameRequired": "Volledige naam is verplicht!",
       "companyNameLabel": "Bedrijfsnaam / Eenmanszaak",

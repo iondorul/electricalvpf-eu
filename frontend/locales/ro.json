@@ -2890,7 +2890,8 @@
       "ok": "OK",
       "backToWebsite": "Înapoi la site",
       "turnstileRequired": "Te rugăm să completezi verificarea de securitate.",
-      "turnstileFailed": "Verificarea de securitate a eșuat. Încearcă din nou."
+      "turnstileFailed": "Verificarea de securitate a eșuat. Încearcă din nou.",
+      "register": "Înregistrare"
     },
     "login": {
       "tagline": "Estimări electrice • CRM • Proiecte • Facturare",
@@ -2938,10 +2939,11 @@
         "missingTokenLocation": "Server → POST /auth/login → răspuns HTTP 200 fără token",
         "missingTokenCause": "Serverul a confirmat autentificarea dar nu a inclus un token JWT valid în răspuns.",
         "missingTokenSolutions": "1) Verifică backend/controllers/authController.js#login — trebuie să returneze { token }.<br>2) Verifică JWT_SECRET din backend/.env."
-      }
+      },
+      "headline": "Autentifică-te în contul tău"
     },
     "register": {
-      "subtitle": "Creează un cont nou",
+      "subtitle": "Înregistrează un cont nou",
       "fullNameLabel": "Nume complet",
       "fullNameRequired": "Numele complet este obligatoriu!",
       "companyNameLabel": "Nume firmă / PFA",

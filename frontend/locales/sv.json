@@ -624,7 +624,8 @@
       "ok": "OK",
       "backToWebsite": "Tillbaka till webbplatsen",
       "turnstileRequired": "Slutför säkerhetskontrollen.",
-      "turnstileFailed": "Säkerhetskontrollen misslyckades. Försök igen."
+      "turnstileFailed": "Säkerhetskontrollen misslyckades. Försök igen.",
+      "register": "Registrera dig"
     },
     "login": {
       "tagline": "Elkalkylering • CRM • Arbete • Fakturering",
@@ -672,10 +673,11 @@
         "missingTokenLocation": "Server → POST /auth/login → HTTP 200-svar utan token",
         "missingTokenCause": "Servern bekräftade inloggningen men skickade ingen giltig JWT-token i svaret.",
         "missingTokenSolutions": "1) Kontrollera backend/controllers/authController.js#login — den måste returnera { token }.<br>2) Kontrollera JWT_SECRET i backend/.env."
-      }
+      },
+      "headline": "Logga in på ditt konto"
     },
     "register": {
-      "subtitle": "Skapa ett nytt konto",
+      "subtitle": "Registrera ett nytt konto",
       "fullNameLabel": "Fullständigt namn",
       "companyNameLabel": "Företag eller enskild firma",
       "passwordLabel": "Lösenord",

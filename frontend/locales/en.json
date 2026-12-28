@@ -2884,7 +2884,8 @@
       "ok": "OK",
       "backToWebsite": "Back to website",
       "turnstileRequired": "Please complete the security check.",
-      "turnstileFailed": "The security check failed. Please try again."
+      "turnstileFailed": "The security check failed. Please try again.",
+      "register": "Register"
     },
     "login": {
       "tagline": "Electrical Estimating • CRM • Work • Invoicing",
@@ -2932,10 +2933,11 @@
         "missingTokenLocation": "Server → POST /auth/login → HTTP 200 response without a token",
         "missingTokenCause": "The server confirmed authentication but didn't include a valid JWT token in the response.",
         "missingTokenSolutions": "1) Check backend/controllers/authController.js#login — it must return { token }.<br>2) Check JWT_SECRET in backend/.env."
-      }
+      },
+      "headline": "Sign in to your account"
     },
     "register": {
-      "subtitle": "Create a new account",
+      "subtitle": "Register a new account",
       "fullNameLabel": "Full name",
       "fullNameRequired": "Full name is required!",
       "companyNameLabel": "Company / sole trader name",

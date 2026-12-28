@@ -1794,7 +1794,8 @@
       "backToWebsite": "Siteye dön",
       "turnstileRequired": "Lütfen güvenlik doğrulamasını tamamlayın.",
       "turnstileFailed": "Güvenlik doğrulaması başarısız oldu. Lütfen tekrar deneyin.",
-      "ok": "Tamam"
+      "ok": "Tamam",
+      "register": "Kayıt Ol"
     },
     "login": {
       "tagline": "Elektrik Maliyet Hesabı • CRM • İşler • Faturalandırma",
@@ -1842,10 +1843,11 @@
         "missingTokenLocation": "Sunucu → POST /auth/login → belirteç içermeyen HTTP 200 yanıtı",
         "missingTokenCause": "Sunucu kimlik doğrulamasını onayladı, ancak yanıta geçerli bir JWT belirteci eklemedi.",
         "missingTokenSolutions": "1) backend/controllers/authController.js#login işlevini kontrol edin; { token } döndürmelidir.<br>2) backend/.env dosyasındaki JWT_SECRET değerini kontrol edin."
-      }
+      },
+      "headline": "Hesabınıza giriş yapın"
     },
     "register": {
-      "subtitle": "Yeni hesap oluşturun",
+      "subtitle": "Yeni hesap kaydet",
       "fullNameLabel": "Ad Soyad",
       "fullNameRequired": "Ad Soyad zorunludur!",
       "companyNameLabel": "Şirket / şahıs işletmesi adı",

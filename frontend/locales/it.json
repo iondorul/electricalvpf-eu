@@ -1794,7 +1794,8 @@
       "backToWebsite": "Torna al sito",
       "turnstileRequired": "Completa la verifica di sicurezza.",
       "turnstileFailed": "La verifica di sicurezza non è riuscita. Riprova.",
-      "ok": "OK"
+      "ok": "OK",
+      "register": "Registrati"
     },
     "login": {
       "tagline": "Preventivi elettrici • CRM • Lavori • Fatturazione",
@@ -1842,10 +1843,11 @@
         "missingTokenLocation": "Server → POST /auth/login → risposta HTTP 200 senza token",
         "missingTokenCause": "Il server ha confermato l'autenticazione ma non ha incluso un token JWT valido nella risposta.",
         "missingTokenSolutions": "1) Controlla backend/controllers/authController.js#login — deve restituire { token }.<br>2) Controlla JWT_SECRET in backend/.env."
-      }
+      },
+      "headline": "Accedi al tuo account"
     },
     "register": {
-      "subtitle": "Crea un nuovo account",
+      "subtitle": "Registra un nuovo account",
       "fullNameLabel": "Nome completo",
       "fullNameRequired": "Il nome completo è obbligatorio!",
       "companyNameLabel": "Nome azienda / Ditta individuale",

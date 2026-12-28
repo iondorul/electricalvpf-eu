@@ -1798,7 +1798,8 @@
       "backToWebsite": "Powrót do strony",
       "turnstileRequired": "Wykonaj weryfikację bezpieczeństwa.",
       "turnstileFailed": "Weryfikacja bezpieczeństwa nie powiodła się. Spróbuj ponownie.",
-      "ok": "OK"
+      "ok": "OK",
+      "register": "Zarejestruj się"
     },
     "login": {
       "tagline": "Kosztorysowanie elektryczne • CRM • Zlecenia • Fakturowanie",
@@ -1846,10 +1847,11 @@
         "missingTokenLocation": "Serwer → POST /auth/login → odpowiedź HTTP 200 bez tokenu",
         "missingTokenCause": "Serwer potwierdził uwierzytelnienie, ale nie dołączył prawidłowego tokenu JWT do odpowiedzi.",
         "missingTokenSolutions": "1) Sprawdź backend/controllers/authController.js#login — musi zwracać { token }.<br>2) Sprawdź JWT_SECRET w backend/.env."
-      }
+      },
+      "headline": "Zaloguj się na swoje konto"
     },
     "register": {
-      "subtitle": "Utwórz nowe konto",
+      "subtitle": "Zarejestruj nowe konto",
       "fullNameLabel": "Imię i nazwisko",
       "fullNameRequired": "Imię i nazwisko jest wymagane!",
       "companyNameLabel": "Nazwa firmy / Działalność jednoosobowa",

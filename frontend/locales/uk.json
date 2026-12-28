@@ -1798,7 +1798,8 @@
       "backToWebsite": "Назад на сайт",
       "turnstileRequired": "Будь ласка, пройдіть перевірку безпеки.",
       "turnstileFailed": "Перевірка безпеки не пройшла. Спробуйте ще раз.",
-      "ok": "OK"
+      "ok": "OK",
+      "register": "Реєстрація"
     },
     "login": {
       "tagline": "Кошторис електромонтажних робіт • CRM • Роботи • Виставлення рахунків",
@@ -1846,10 +1847,11 @@
         "missingTokenLocation": "Сервер → POST /auth/login → відповідь HTTP 200 без токена",
         "missingTokenCause": "Сервер підтвердив автентифікацію, але не додав у відповідь дійсний токен JWT.",
         "missingTokenSolutions": "1) Перевірте backend/controllers/authController.js#login — він має повертати { token }.<br>2) Перевірте JWT_SECRET у backend/.env."
-      }
+      },
+      "headline": "Увійдіть у свій обліковий запис"
     },
     "register": {
-      "subtitle": "Створити новий обліковий запис",
+      "subtitle": "Зареєструвати новий обліковий запис",
       "fullNameLabel": "Повне ім'я",
       "fullNameRequired": "Повне ім'я є обов'язковим!",
       "companyNameLabel": "Назва компанії / ФОП",

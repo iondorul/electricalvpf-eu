@@ -1821,7 +1821,8 @@
       "backToWebsite": "Tilbake til nettstedet",
       "turnstileRequired": "Fullfør sikkerhetskontrollen.",
       "turnstileFailed": "Sikkerhetskontrollen mislyktes. Prøv igjen.",
-      "ok": "OK"
+      "ok": "OK",
+      "register": "Registrer deg"
     },
     "login": {
       "tagline": "Elektrisk kalkulasjon • CRM • Arbeid • Fakturering",
@@ -1869,10 +1870,11 @@
         "missingTokenLocation": "Server → POST /auth/login → HTTP 200-svar uten token",
         "missingTokenCause": "Serveren bekreftet innloggingen, men svaret inneholdt ikke et gyldig JWT-token.",
         "missingTokenSolutions": "1) Sjekk backend/controllers/authController.js#login — den må returnere { token }.<br>2) Sjekk JWT_SECRET i backend/.env."
-      }
+      },
+      "headline": "Logg inn på kontoen din"
     },
     "register": {
-      "subtitle": "Opprett en ny konto",
+      "subtitle": "Registrer en ny konto",
       "fullNameLabel": "Fullt navn",
       "fullNameRequired": "Fullt navn er obligatorisk!",
       "companyNameLabel": "Firmanavn / Enkeltpersonforetak",
