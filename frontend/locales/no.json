@@ -215,13 +215,15 @@
         "RO": "e-Factura",
         "GB": "E-invoicing",
         "NL": "e-fakturaer · Peppol",
-        "NO": "EHF · Peppol"
+        "NO": "EHF · Peppol",
+        "US": "Fakturaer · Sales tax"
       },
       "records": {
         "RO": "Registre",
         "GB": "Digitale regnskap",
         "NL": "Regnskap og mva",
-        "NO": "Bokføring"
+        "NO": "Bokføring",
+        "US": "Regnskap"
       }
     }
   },
@@ -275,7 +277,26 @@
       "confirmYes": "Lagre",
       "saved": "Firmaets land: {{country}}",
       "failed": "Landet kunne ikke lagres. Prøv igjen.",
-      "confirmNote": "Endres ikke: eksisterende dokumenter (de beholder valutaen sin for alltid), dokumentspråket og mva-statusen din."
+      "confirmNote": "Endres ikke: eksisterende dokumenter (de beholder valutaen sin for alltid), dokumentspråket og mva-statusen din.",
+      "lockedTitle": "Firmaets land forblir {{country}}",
+      "lockedText": "Firmaet ditt har allerede utstedt fakturaer i {{country}}, så {{institution}} forblir skattemyndigheten for denne kontoen.",
+      "lockedNote": "Har du en enhet registrert i {{target}}? Hvis ja, velg eller legg til en ny konto knyttet til det {{targetAdj}} firmaet fra menyen **«Mine firmaer»** (i topplinjen).",
+      "lockedShort": "Firmaets land er {{country}} og forblir det: firmaet har allerede utstedt fakturaer her. For et annet land: legg til et firma fra «Mine firmaer».",
+      "companyAdjective": {
+        "GB": "britiske",
+        "NL": "nederlandske",
+        "NO": "norske",
+        "RO": "rumenske",
+        "US": "amerikanske"
+      }
+    },
+    "accounts": {
+      "button": "Mine firmaer",
+      "title": "Mine firmaer",
+      "intro": "Hvert firma er en egen konto. Bytt mellom dem her.",
+      "needsLogin": "krever passord",
+      "add": "Legg til et firma",
+      "addHint": "Logg inn eller opprett en ny konto"
     }
   },
   "dashboard": {
@@ -1877,7 +1898,11 @@
       "agreeB2bRequired": "Du må bekrefte at du registrerer deg i profesjonell sammenheng for å fortsette.",
       "successTitle": "Kontoen din er opprettet",
       "fullNamePlaceholder": "Ola Nordmann",
-      "companyNamePlaceholder": "Nordmann Elektro AS"
+      "companyNamePlaceholder": "Nordmann Elektro AS",
+      "countryLabel": "Firmaets land",
+      "countryChoose": "— Velg land —",
+      "countryRequired": "Velg landet til firmaet.",
+      "countryHint": "Landet der firmaet er registrert. Det bestemmer skattereglene; du kan endre det frem til første faktura."
     },
     "forgotPassword": {
       "subtitle": "Gjenopprett kontopassordet",
@@ -3436,8 +3461,16 @@
     "romaniaLink": "Velg Romania under Firmaopplysninger",
     "GB": {
       "institution": "HM Revenue & Customs (HMRC)",
-      "law_invoicing": ["Fra 1. april 2029 må mva-registrerte foretak utstede mva-fakturaene sine som e-fakturaer.", "E-fakturaene sendes via Peppol-nettverket, gjennom sertifiserte aksesspunkter.", "Fakturaer til forbrukere omfattes ikke; de detaljerte tekniske reglene publiseres mellom 2027 og 2028."],
-      "plan_invoicing": ["Fakturaene dine sendt som e-fakturaer via Peppol-nettverket, rett fra appen.", "Kontroll før sending: du ser nøyaktig hva som mangler og hvor det fylles ut.", "Status for hver faktura og bevis på levering, på ett sted."],
+      "law_invoicing": [
+        "Fra 1. april 2029 må mva-registrerte foretak utstede mva-fakturaene sine som e-fakturaer.",
+        "E-fakturaene sendes via Peppol-nettverket, gjennom sertifiserte aksesspunkter.",
+        "Fakturaer til forbrukere omfattes ikke; de detaljerte tekniske reglene publiseres mellom 2027 og 2028."
+      ],
+      "plan_invoicing": [
+        "Fakturaene dine sendt som e-fakturaer via Peppol-nettverket, rett fra appen.",
+        "Kontroll før sending: du ser nøyaktig hva som mangler og hvor det fylles ut.",
+        "Status for hver faktura og bevis på levering, på ett sted."
+      ],
       "meanwhile_invoicing": "Fram til april 2029 er e-faktura ikke påbudt: tilbud, kontrakter og fakturaer fungerer som vanlig fra appen (PDF og e-post).",
       "law": [
         "Making Tax Digital for mva: mva-registrerte foretak fører digitalt regnskap og sender mva-meldingene via kompatibel programvare.",
@@ -3460,6 +3493,71 @@
         "Foretak med omsetning på høyst 50 000 kroner i året har unntak.",
         "Regnskapet føres etter bokføringsloven."
       ]
+    },
+    "US": {
+      "institution": "Internal Revenue Service (IRS)",
+      "law_invoicing": [
+        "Det finnes ingen føderal plikt til e-faktura mellom bedrifter.",
+        "Det finnes ingen føderal sales tax: hver delstat fastsetter sales tax, med egne satser og regler.",
+        "Føderal e-faktura gjelder bare når kunden er en føderal myndighet."
+      ],
+      "law_records": [
+        "Ta vare på bilag som dokumenterer inntekter og kostnader (IRS Publication 583, Starting a Business and Keeping Records).",
+        "En sole proprietor rapporterer næringsinntekten på Schedule C (Form 1040) og betaler self-employment tax.",
+        "Forskuddsskatt betales vanligvis kvartalsvis (Form 1040-ES)."
+      ],
+      "meanwhile_invoicing": "Inntil da fungerer tilbud, kontrakter og fakturaer i dollar som vanlig fra appen (PDF og e-post).",
+      "meanwhile_records": "Inntil da er fakturaene, betalingene og rapportene i appen grunnlaget for regnskapet ditt. Delstatens regler sjekker regnskapsføreren.",
+      "plan_invoicing": [
+        "Fakturaer i dollar, med sales tax for kundens delstat på hver faktura.",
+        "En kontroll før sending: du ser nøyaktig hva som mangler og hvor du fyller det inn.",
+        "Summer for inntekt og sales tax per delstat, klare for regnskapsføreren."
+      ]
+    }
+  },
+  "fiscalNo": {
+    "title": "Kontroller fakturaene",
+    "intro": "Hver faktura kontrolleres mot de norske reglene for salgsdokumenter (bokføringsforskriften): org.nr med MVA, kunden, leveringsdato og -sted, forfallsdato, MVA i NOK. Faktura-PDF-en viser også leveringsdato og -sted.",
+    "colNumber": "Faktura",
+    "colClient": "Kunde",
+    "colDate": "Dato",
+    "colTotal": "Sum",
+    "colStatus": "Status",
+    "check": "Kontroller",
+    "ok": "Korrekt",
+    "warnings": "{{count}} merknad(er)",
+    "missing": "{{count}} å rette",
+    "draft": "Utkast",
+    "empty": "Ingen fakturaer ennå.",
+    "loadFailed": "Fakturaene kunne ikke lastes.",
+    "source": "Regler: bokføringsforskriften §§ 5-1-1, 5-1-2, 5-2-2 (lovdata.no, kontrollert 28. desember 2026)",
+    "modalTitle": "Faktura {{number}}",
+    "notOk": "Rett dette før du sender fakturaen:",
+    "okWithWarnings": "Fakturaen er korrekt, med én merknad:",
+    "allOk": "Fakturaen oppfyller de norske reglene.",
+    "deliveryTitle": "På faktura-PDF-en",
+    "deliveryDate": "Leveringsdato",
+    "deliveryPlace": "Leveringssted",
+    "fixCompany": "Firmaopplysninger",
+    "fixClient": "Kunder",
+    "fixWork": "Arbeider",
+    "fixInvoice": "Fakturaer",
+    "problems": {
+      "COMPANY_NAME_MISSING": "Firmanavnet mangler.",
+      "ORGNR_MISSING": "Organisasjonsnummeret (org.nr) mangler. Skriv det i Firmaopplysninger.",
+      "ORGNR_INVALID": "Org.nr er ikke gyldig (9 sifre, med riktig kontrollsiffer).",
+      "HEAD_OFFICE_MISSING": "Et AS må vise adressen til hovedkontoret. Fyll inn adresse og sted i Firmaopplysninger.",
+      "CLIENT_NAME_MISSING": "Kunden har ikke navn.",
+      "CLIENT_ADDRESS_MISSING": "Kunden trenger adresse eller org.nr.",
+      "INVOICE_NOT_ISSUED": "Fakturaen er fortsatt et utkast. Send den til kunden først.",
+      "DUE_DATE_MISSING": "Forfallsdato mangler.",
+      "NO_LINES": "Fakturaen har ingen linjer.",
+      "LANGUAGE_NOT_ALLOWED": "Fakturaen er på {{language}}. I Norge må den være på norsk, svensk, dansk eller engelsk.",
+      "DELIVERY_DATE_MISSING": "Leveringsdato mangler. Sett ferdigdato (eller sluttdato) på arbeidet.",
+      "DELIVERY_PLACE_MISSING": "Leveringssted mangler. Sett adressen til arbeidet (eller kundens adresse).",
+      "ISSUED_LATE": "Fakturaen ble utstedt mer enn én måned etter levering (regelen: senest én måned etter).",
+      "VAT_ON_NON_VAT_INVOICE": "Fakturaen har MVA, men firmaet ditt er ikke registrert i Merverdiavgiftsregisteret.",
+      "VAT_NOT_IN_NOK": "Fakturaen er i {{currency}} med MVA. MVA må også angis i norske kroner."
     }
   }
 }

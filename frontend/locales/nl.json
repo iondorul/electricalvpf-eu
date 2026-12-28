@@ -215,13 +215,15 @@
         "RO": "e-Factura",
         "GB": "E-invoicing",
         "NL": "e-facturen · Peppol",
-        "NO": "EHF · Peppol"
+        "NO": "EHF · Peppol",
+        "US": "Facturen · Sales tax"
       },
       "records": {
         "RO": "Registers",
         "GB": "Digitale administratie",
         "NL": "Administratie en btw",
-        "NO": "Boekhouding"
+        "NO": "Boekhouding",
+        "US": "Administratie"
       }
     }
   },
@@ -275,7 +277,26 @@
       "confirmYes": "Opslaan",
       "saved": "Land van het bedrijf: {{country}}",
       "failed": "Het land kon niet worden opgeslagen. Probeer het opnieuw.",
-      "confirmNote": "Blijft gelijk: bestaande documenten (die houden hun valuta voorgoed), de taal van de documenten en je btw-status."
+      "confirmNote": "Blijft gelijk: bestaande documenten (die houden hun valuta voorgoed), de taal van de documenten en je btw-status.",
+      "lockedTitle": "Het land van het bedrijf blijft {{country}}",
+      "lockedText": "Je bedrijf heeft al facturen uitgereikt in {{country}}, dus {{institution}} blijft de belastinginstantie van dit account.",
+      "lockedNote": "Heb je een entiteit geregistreerd in {{target}}? Zo ja, selecteer of voeg een nieuw account toe dat gekoppeld is aan het {{targetAdj}} bedrijf via het menu **„Mijn bedrijven”** (in de bovenbalk).",
+      "lockedShort": "Het land van het bedrijf is {{country}} en blijft dat: het bedrijf heeft hier al facturen uitgereikt. Voor een ander land: voeg een bedrijf toe via „Mijn bedrijven”.",
+      "companyAdjective": {
+        "GB": "Britse",
+        "NL": "Nederlandse",
+        "NO": "Noorse",
+        "RO": "Roemeense",
+        "US": "Amerikaanse"
+      }
+    },
+    "accounts": {
+      "button": "Mijn bedrijven",
+      "title": "Mijn bedrijven",
+      "intro": "Elk bedrijf is een apart account. Wissel hier tussen bedrijven.",
+      "needsLogin": "wachtwoord nodig",
+      "add": "Bedrijf toevoegen",
+      "addHint": "Log in of maak een nieuw account"
     }
   },
   "dashboard": {
@@ -1877,7 +1898,11 @@
       "agreeB2bRequired": "Om verder te gaan moet je bevestigen dat je je in een professionele hoedanigheid registreert.",
       "successTitle": "Je account is aangemaakt",
       "fullNamePlaceholder": "Jan de Vries",
-      "companyNamePlaceholder": "De Vries Elektrotechniek B.V."
+      "companyNamePlaceholder": "De Vries Elektrotechniek B.V.",
+      "countryLabel": "Land van het bedrijf",
+      "countryChoose": "— Kies het land —",
+      "countryRequired": "Kies het land van je bedrijf.",
+      "countryHint": "Het land waar je bedrijf is ingeschreven. Het bepaalt de belastingregels; je kunt het wijzigen tot je eerste factuur."
     },
     "forgotPassword": {
       "subtitle": "Herstel je accountwachtwoord",
@@ -3436,8 +3461,16 @@
     "romaniaLink": "Kies Roemenië bij Bedrijfsgegevens",
     "GB": {
       "institution": "HM Revenue & Customs (HMRC)",
-      "law_invoicing": ["Vanaf 1 april 2029 moeten btw-geregistreerde bedrijven hun btw-facturen als e-facturen uitreiken.", "E-facturen lopen via het Peppol-netwerk, via gecertificeerde Access Points.", "Facturen aan consumenten vallen erbuiten; de gedetailleerde technische regels volgen tussen 2027 en 2028."],
-      "plan_invoicing": ["Je facturen verstuurd als e-facturen via het Peppol-netwerk, rechtstreeks vanuit de app.", "Controle vóór verzending: je ziet precies wat ontbreekt en waar je het invult.", "De status van elke factuur en het bewijs van levering, op één plek."],
+      "law_invoicing": [
+        "Vanaf 1 april 2029 moeten btw-geregistreerde bedrijven hun btw-facturen als e-facturen uitreiken.",
+        "E-facturen lopen via het Peppol-netwerk, via gecertificeerde Access Points.",
+        "Facturen aan consumenten vallen erbuiten; de gedetailleerde technische regels volgen tussen 2027 en 2028."
+      ],
+      "plan_invoicing": [
+        "Je facturen verstuurd als e-facturen via het Peppol-netwerk, rechtstreeks vanuit de app.",
+        "Controle vóór verzending: je ziet precies wat ontbreekt en waar je het invult.",
+        "De status van elke factuur en het bewijs van levering, op één plek."
+      ],
       "meanwhile_invoicing": "Tot april 2029 zijn e-facturen niet verplicht: je offertes, contracten en facturen werken gewoon vanuit de app (pdf en e-mail).",
       "law": [
         "Making Tax Digital voor btw: btw-geregistreerde bedrijven houden een digitale administratie bij en dienen hun aangiften in via geschikte software.",
@@ -3460,6 +3493,71 @@
         "Bedrijven met een omzet van maximaal NOK 50.000 per jaar hebben een uitzondering.",
         "De administratie volgt de boekhoudwet (bokføringsloven)."
       ]
+    },
+    "US": {
+      "institution": "Internal Revenue Service (IRS)",
+      "law_invoicing": [
+        "Er is geen federale e-factuurplicht voor facturen tussen bedrijven.",
+        "Er is geen federale sales tax: elke staat bepaalt zelf de sales tax, met eigen tarieven en regels.",
+        "Federale e-facturatie geldt alleen als de klant een federale overheidsinstantie is."
+      ],
+      "law_records": [
+        "Bewaar de administratie die je inkomsten en kosten onderbouwt (IRS Publication 583, Starting a Business and Keeping Records).",
+        "Een sole proprietor geeft de winst aan op Schedule C (Form 1040) en betaalt self-employment tax.",
+        "Voorlopige belasting wordt meestal per kwartaal betaald (Form 1040-ES)."
+      ],
+      "meanwhile_invoicing": "Tot die tijd werken je offertes, contracten en facturen in dollars gewoon vanuit de app (pdf en e-mail).",
+      "meanwhile_records": "Tot die tijd vormen je facturen, betalingen en rapporten in de app de basis van je administratie. De regels van de staat controleert je boekhouder.",
+      "plan_invoicing": [
+        "Facturen in dollars, met de sales tax van de staat van de klant op elke factuur.",
+        "Een controle vóór het versturen: je ziet precies wat ontbreekt en waar je het invult.",
+        "Totalen van inkomsten en sales tax per staat, klaar voor je boekhouder."
+      ]
+    }
+  },
+  "fiscalNo": {
+    "title": "Controleer je facturen",
+    "intro": "Elke factuur wordt gecontroleerd op de Noorse regels voor verkoopdocumenten (bokføringsforskriften): org.nr met MVA, de klant, leverdatum en -plaats, vervaldatum, btw in NOK. De factuur-pdf toont ook leverdatum en -plaats.",
+    "colNumber": "Factuur",
+    "colClient": "Klant",
+    "colDate": "Datum",
+    "colTotal": "Totaal",
+    "colStatus": "Status",
+    "check": "Controleer",
+    "ok": "Correct",
+    "warnings": "{{count}} opmerking(en)",
+    "missing": "{{count}} te herstellen",
+    "draft": "Concept",
+    "empty": "Nog geen facturen.",
+    "loadFailed": "De facturen konden niet worden geladen.",
+    "source": "Regels: bokføringsforskriften §§ 5-1-1, 5-1-2, 5-2-2 (lovdata.no, gecontroleerd 28 december 2026)",
+    "modalTitle": "Factuur {{number}}",
+    "notOk": "Herstel dit voordat je de factuur verstuurt:",
+    "okWithWarnings": "De factuur is correct, met één opmerking:",
+    "allOk": "De factuur voldoet aan de Noorse regels.",
+    "deliveryTitle": "Op de factuur-pdf",
+    "deliveryDate": "Leverdatum",
+    "deliveryPlace": "Plaats van levering",
+    "fixCompany": "Bedrijfsgegevens",
+    "fixClient": "Klanten",
+    "fixWork": "Klussen",
+    "fixInvoice": "Facturen",
+    "problems": {
+      "COMPANY_NAME_MISSING": "De bedrijfsnaam ontbreekt.",
+      "ORGNR_MISSING": "Het organisatienummer (org.nr) ontbreekt. Vul het in bij Bedrijfsgegevens.",
+      "ORGNR_INVALID": "Het org.nr is niet geldig (9 cijfers, met juist controlecijfer).",
+      "HEAD_OFFICE_MISSING": "Een AS moet het adres van het hoofdkantoor tonen. Vul adres en plaats in bij Bedrijfsgegevens.",
+      "CLIENT_NAME_MISSING": "De klant heeft geen naam.",
+      "CLIENT_ADDRESS_MISSING": "De klant heeft een adres of een org.nr nodig.",
+      "INVOICE_NOT_ISSUED": "De factuur is nog een concept. Verstuur hem eerst naar de klant.",
+      "DUE_DATE_MISSING": "De vervaldatum ontbreekt.",
+      "NO_LINES": "De factuur heeft geen regels.",
+      "LANGUAGE_NOT_ALLOWED": "De factuur is in het {{language}}. In Noorwegen moet hij in het Noors, Zweeds, Deens of Engels zijn.",
+      "DELIVERY_DATE_MISSING": "De leverdatum ontbreekt. Vul de opleverdatum (of einddatum) van de klus in.",
+      "DELIVERY_PLACE_MISSING": "De plaats van levering ontbreekt. Vul het adres van de klus (of van de klant) in.",
+      "ISSUED_LATE": "De factuur is meer dan een maand na levering uitgereikt (de regel: uiterlijk een maand erna).",
+      "VAT_ON_NON_VAT_INVOICE": "De factuur heeft MVA, maar je bedrijf is niet geregistreerd voor MVA.",
+      "VAT_NOT_IN_NOK": "De factuur is in {{currency}} met MVA. De MVA moet ook in Noorse kronen staan."
     }
   }
 }

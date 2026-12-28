@@ -205,13 +205,15 @@
         "RO": "e-Factura",
         "GB": "E-invoicing",
         "NL": "e-facturen · Peppol",
-        "NO": "EHF · Peppol"
+        "NO": "EHF · Peppol",
+        "US": "Facturi · Sales tax"
       },
       "records": {
         "RO": "Registre",
         "GB": "Evidențe digitale",
         "NL": "Administrație și btw",
-        "NO": "Contabilitate"
+        "NO": "Contabilitate",
+        "US": "Evidențe contabile"
       }
     }
   },
@@ -265,7 +267,26 @@
       "confirmYes": "Salvează",
       "saved": "Țara firmei: {{country}}",
       "failed": "Țara firmei nu s-a putut salva. Încearcă din nou.",
-      "confirmNote": "Nu se schimbă: documentele existente (își păstrează moneda pentru totdeauna), limba documentelor și statutul TVA."
+      "confirmNote": "Nu se schimbă: documentele existente (își păstrează moneda pentru totdeauna), limba documentelor și statutul TVA.",
+      "lockedTitle": "Țara firmei rămâne {{country}}",
+      "lockedText": "Firma ta a emis deja facturi în {{country}}, așa că {{institution}} rămâne instituția fiscală a acestui cont.",
+      "lockedNote": "Ai o entitate înregistrată în {{target}}? Dacă da, selectează sau adaugă un cont nou asociat companiei {{targetAdj}} din meniul **„Firmele mele”** (în bara de sus).",
+      "lockedShort": "Țara firmei e {{country}} și rămâne așa: firma a emis deja facturi aici. Pentru altă țară, adaugă o firmă din „Firmele mele”.",
+      "companyAdjective": {
+        "GB": "britanice",
+        "NL": "olandeze",
+        "NO": "norvegiene",
+        "RO": "românești",
+        "US": "americane"
+      }
+    },
+    "accounts": {
+      "button": "Firmele mele",
+      "title": "Firmele mele",
+      "intro": "Fiecare firmă e un cont separat. Treci de la una la alta de aici.",
+      "needsLogin": "cere parola",
+      "add": "Adaugă o firmă",
+      "addHint": "Intră în alt cont sau creează unul nou"
     }
   },
   "dashboard": {
@@ -1909,7 +1930,22 @@
       "resetTwoFactorFailed": "Resetarea nu a reușit.",
       "colSource": "Sursă",
       "sourceDirect": "Direct",
-      "sourceNone": "Fără sursă salvată"
+      "sourceNone": "Fără sursă salvată",
+      "copyTitle": "Copiază lista",
+      "copied": "Copiat: {{count}} utilizatori",
+      "copyFailed": "Lista nu s-a putut copia.",
+      "copiedShort": "Copiat",
+      "ownAccount": "contul tău",
+      "deleteSelected": "Șterge selectații",
+      "deleteSelectedTitle": "Șterge utilizatorii bifați",
+      "selectAll": "Selectează tot",
+      "selectFirst": "Bifează întâi utilizatorii",
+      "bulkDeleteTitle": "Ștergi {{count}} utilizatori?",
+      "bulkDeleteText": "Conturile lor și toate datele lor se șterg definitiv. Nu se mai pot recupera.",
+      "bulkDeleteYes": "Da, șterge-i",
+      "bulkDeleteDone": "Utilizatori șterși",
+      "bulkDeletePartial": "Unele conturi nu s-au șters",
+      "bulkDeleteResult": "Șterși: {{done}}. Neșterși: {{failed}}."
     },
     "online": {
       "title": "Activi în ultimele 5 minute",
@@ -2931,7 +2967,11 @@
       "agreeB2bRequired": "Trebuie să confirmi că te înregistrezi în calitate profesională pentru a continua.",
       "pageTitle": "ElectricalVPF ERP | Creează Cont",
       "fullNamePlaceholder": "Ion Popescu",
-      "companyNamePlaceholder": "S.C. Electro Instal S.R.L."
+      "companyNamePlaceholder": "S.C. Electro Instal S.R.L.",
+      "countryLabel": "Țara firmei",
+      "countryChoose": "— Alege țara —",
+      "countryRequired": "Alege țara firmei.",
+      "countryHint": "Țara în care e înregistrată firma. Stabilește regulile fiscale; o poți schimba până la prima factură."
     },
     "forgotPassword": {
       "subtitle": "Recuperare parolă cont",
@@ -4270,7 +4310,8 @@
       "error": {
         "denied": "Ai renunțat la autorizare pe pagina ANAF. Poți încerca oricând din nou.",
         "expired": "Au trecut mai mult de 10 minute de la începerea conectării. Apasă din nou „Conectează la ANAF”.",
-        "failed": "ANAF nu a confirmat conectarea. Verifică certificatul (să fie pornit și înrolat în SPV pe firma ta) și încearcă din nou."
+        "failed": "ANAF nu a confirmat conectarea. Verifică certificatul (să fie pornit și înrolat în SPV pe firma ta) și încearcă din nou.",
+        "withDetail": "ANAF a refuzat conectarea. Răspunsul ANAF: „{{detail}}”."
       },
       "status": {
         "sending": "Se trimite la ANAF…",
@@ -4515,8 +4556,16 @@
     "romaniaLink": "Alege România la Date Firmă",
     "GB": {
       "institution": "HM Revenue & Customs (HMRC)",
-      "law_invoicing": ["Din 1 aprilie 2029, firmele înregistrate în scopuri de TVA trebuie să emită facturile cu TVA ca facturi electronice.", "Facturile circulă prin rețeaua Peppol, prin furnizori certificați (Access Points).", "Facturile către persoane fizice nu sunt cuprinse; regulile tehnice detaliate se publică între 2027 și 2028."],
-      "plan_invoicing": ["Facturile tale trimise ca e-facturi prin rețeaua Peppol, direct din aplicație.", "Verificare înainte de trimitere: vezi exact ce lipsește și unde se completează.", "Starea fiecărei facturi și dovada livrării, într-un singur loc."],
+      "law_invoicing": [
+        "Din 1 aprilie 2029, firmele înregistrate în scopuri de TVA trebuie să emită facturile cu TVA ca facturi electronice.",
+        "Facturile circulă prin rețeaua Peppol, prin furnizori certificați (Access Points).",
+        "Facturile către persoane fizice nu sunt cuprinse; regulile tehnice detaliate se publică între 2027 și 2028."
+      ],
+      "plan_invoicing": [
+        "Facturile tale trimise ca e-facturi prin rețeaua Peppol, direct din aplicație.",
+        "Verificare înainte de trimitere: vezi exact ce lipsește și unde se completează.",
+        "Starea fiecărei facturi și dovada livrării, într-un singur loc."
+      ],
       "meanwhile_invoicing": "Până în aprilie 2029 facturile electronice nu sunt obligatorii: ofertele, contractele și facturile tale merg normal din aplicație (PDF și email).",
       "law": [
         "Making Tax Digital pentru TVA: firmele înregistrate în scopuri de TVA țin evidența digital și trimit declarațiile prin software compatibil.",
@@ -4539,6 +4588,71 @@
         "Firmele cu o cifră de afaceri de cel mult 50.000 NOK pe an au o excepție.",
         "Evidența se ține după legea contabilității (bokføringsloven)."
       ]
+    },
+    "US": {
+      "institution": "Internal Revenue Service (IRS)",
+      "law_invoicing": [
+        "Nu există o obligație federală de e-factură pentru facturile între firme.",
+        "Nu există sales tax federal: sales tax-ul îl stabilește fiecare stat, cu cotele și regulile lui.",
+        "E-factura federală se aplică doar când clientul e o agenție a guvernului federal."
+      ],
+      "law_records": [
+        "Păstrezi evidențele care îți dovedesc veniturile și cheltuielile (IRS Publication 583, Starting a Business and Keeping Records).",
+        "Un sole proprietor declară venitul firmei pe Schedule C (Form 1040) și plătește self-employment tax.",
+        "Impozitul estimat se plătește de obicei trimestrial (Form 1040-ES)."
+      ],
+      "meanwhile_invoicing": "Până atunci, ofertele, contractele și facturile în dolari merg ca de obicei din aplicație (PDF și email).",
+      "meanwhile_records": "Până atunci, facturile, plățile și rapoartele din aplicație sunt baza evidențelor tale. Regulile statului le verifică contabilul.",
+      "plan_invoicing": [
+        "Facturi în dolari, cu sales tax-ul statului clientului pe fiecare factură.",
+        "O verificare înainte de trimitere: vezi exact ce lipsește și unde completezi.",
+        "Totalurile de venit și de sales tax pe fiecare stat, gata pentru contabil."
+      ]
+    }
+  },
+  "fiscalNo": {
+    "title": "Verifică facturile",
+    "intro": "Fiecare factură e verificată după regulile norvegiene pentru documentele de vânzare (bokføringsforskriften): org.nr cu MVA, clientul, data și locul livrării, scadența, MVA în coroane. PDF-ul facturii arată și data și locul livrării.",
+    "colNumber": "Factura",
+    "colClient": "Client",
+    "colDate": "Data",
+    "colTotal": "Total",
+    "colStatus": "Stare",
+    "check": "Verifică",
+    "ok": "Corectă",
+    "warnings": "{{count}} avertisment(e)",
+    "missing": "{{count}} de reparat",
+    "draft": "Schiță",
+    "empty": "Încă nu ai facturi.",
+    "loadFailed": "Facturile nu s-au putut încărca.",
+    "source": "Reguli: bokføringsforskriften §§ 5-1-1, 5-1-2, 5-2-2 (lovdata.no, verificat 28 decembrie 2026)",
+    "modalTitle": "Factura {{number}}",
+    "notOk": "Repară acestea înainte să trimiți factura:",
+    "okWithWarnings": "Factura e corectă, cu o observație:",
+    "allOk": "Factura respectă regulile norvegiene.",
+    "deliveryTitle": "Pe PDF-ul facturii",
+    "deliveryDate": "Data livrării",
+    "deliveryPlace": "Locul livrării",
+    "fixCompany": "Date Firmă",
+    "fixClient": "Clienți",
+    "fixWork": "Lucrări",
+    "fixInvoice": "Facturi",
+    "problems": {
+      "COMPANY_NAME_MISSING": "Lipsește numele firmei.",
+      "ORGNR_MISSING": "Lipsește numărul firmei (org.nr). Scrie-l în Date Firmă.",
+      "ORGNR_INVALID": "Org.nr nu e valid (9 cifre, cu cifra de control corectă).",
+      "HEAD_OFFICE_MISSING": "Un AS trebuie să arate adresa sediului. Completează adresa și orașul în Date Firmă.",
+      "CLIENT_NAME_MISSING": "Clientul nu are nume.",
+      "CLIENT_ADDRESS_MISSING": "Clientul are nevoie de adresă sau de org.nr.",
+      "INVOICE_NOT_ISSUED": "Factura e încă Schiță. Trimite-o întâi clientului.",
+      "DUE_DATE_MISSING": "Lipsește scadența.",
+      "NO_LINES": "Factura nu are linii.",
+      "LANGUAGE_NOT_ALLOWED": "Factura e în {{language}}. În Norvegia trebuie să fie în norvegiană, suedeză, daneză sau engleză.",
+      "DELIVERY_DATE_MISSING": "Lipsește data livrării. Pune data finalizării (sau de sfârșit) pe lucrare.",
+      "DELIVERY_PLACE_MISSING": "Lipsește locul livrării. Pune adresa lucrării (sau a clientului).",
+      "ISSUED_LATE": "Factura a fost emisă la mai mult de o lună după livrare (regula: cel târziu la o lună).",
+      "VAT_ON_NON_VAT_INVOICE": "Factura are MVA, dar firma ta nu e înregistrată în MVA.",
+      "VAT_NOT_IN_NOK": "Factura e în {{currency}} cu MVA. MVA trebuie scris și în coroane norvegiene."
     }
   }
 }

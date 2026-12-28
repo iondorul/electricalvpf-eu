@@ -205,13 +205,15 @@
         "RO": "e-Factura",
         "GB": "E-invoicing",
         "NL": "e-invoices · Peppol",
-        "NO": "EHF · Peppol"
+        "NO": "EHF · Peppol",
+        "US": "Invoices · Sales tax"
       },
       "records": {
         "RO": "Registers",
         "GB": "Digital records",
         "NL": "Records and VAT",
-        "NO": "Bookkeeping"
+        "NO": "Bookkeeping",
+        "US": "Business records"
       }
     }
   },
@@ -265,7 +267,26 @@
       "confirmYes": "Save",
       "saved": "Company country: {{country}}",
       "failed": "The company country could not be saved. Please try again.",
-      "confirmNote": "Not changed: existing documents (they keep their currency forever), the document language and your VAT status."
+      "confirmNote": "Not changed: existing documents (they keep their currency forever), the document language and your VAT status.",
+      "lockedTitle": "The company country stays {{country}}",
+      "lockedText": "Your company has already issued invoices in {{country}}, so {{institution}} remains the tax authority for this account.",
+      "lockedNote": "Do you have an entity registered in {{target}}? If so, select or add a new account linked to the {{targetAdj}} company from the **“My companies”** menu (in the top bar).",
+      "lockedShort": "The company country is {{country}} and stays that way: the company has already issued invoices here. For another country, add a company from “My companies”.",
+      "companyAdjective": {
+        "GB": "British",
+        "NL": "Dutch",
+        "NO": "Norwegian",
+        "RO": "Romanian",
+        "US": "American"
+      }
+    },
+    "accounts": {
+      "button": "My companies",
+      "title": "My companies",
+      "intro": "Each company is a separate account. Switch between them here.",
+      "needsLogin": "password required",
+      "add": "Add a company",
+      "addHint": "Sign in or create a new account"
     }
   },
   "dashboard": {
@@ -1904,7 +1925,22 @@
       "resetTwoFactorFailed": "The reset did not work.",
       "colSource": "Source",
       "sourceDirect": "Direct",
-      "sourceNone": "No source saved"
+      "sourceNone": "No source saved",
+      "copyTitle": "Copy the list",
+      "copied": "Copied: {{count}} users",
+      "copyFailed": "The list could not be copied.",
+      "copiedShort": "Copied",
+      "ownAccount": "your account",
+      "deleteSelected": "Delete selected",
+      "deleteSelectedTitle": "Delete the ticked users",
+      "selectAll": "Select all",
+      "selectFirst": "Tick the users first",
+      "bulkDeleteTitle": "Delete {{count}} users?",
+      "bulkDeleteText": "Their accounts and all their data will be deleted permanently. This cannot be undone.",
+      "bulkDeleteYes": "Yes, delete them",
+      "bulkDeleteDone": "Users deleted",
+      "bulkDeletePartial": "Some accounts were not deleted",
+      "bulkDeleteResult": "Deleted: {{done}}. Not deleted: {{failed}}."
     },
     "online": {
       "title": "Active in the last 5 minutes",
@@ -2925,7 +2961,11 @@
       "agreeB2bRequired": "You must confirm you are registering in a professional capacity to continue.",
       "pageTitle": "ElectricalVPF ERP | Create Account",
       "fullNamePlaceholder": "John Smith",
-      "companyNamePlaceholder": "Smith Electrical Ltd"
+      "companyNamePlaceholder": "Smith Electrical Ltd",
+      "countryLabel": "Company country",
+      "countryChoose": "— Choose the country —",
+      "countryRequired": "Choose your company's country.",
+      "countryHint": "The country where your company is registered. It sets the tax rules; you can change it until your first invoice."
     },
     "forgotPassword": {
       "subtitle": "Recover your account password",
@@ -4189,7 +4229,8 @@
       "error": {
         "denied": "You cancelled the authorisation on the ANAF page. You can try again at any time.",
         "expired": "More than 10 minutes have passed since the connection started. Click “Connect to ANAF” again.",
-        "failed": "ANAF did not confirm the connection. Check your certificate (switched on and enrolled in SPV for your company) and try again."
+        "failed": "ANAF did not confirm the connection. Check your certificate (switched on and enrolled in SPV for your company) and try again.",
+        "withDetail": "ANAF refused the connection. ANAF's reply: “{{detail}}”."
       },
       "status": {
         "sending": "Sending to ANAF…",
@@ -4508,8 +4549,16 @@
     "romaniaLink": "Choose Romania in Company Details",
     "GB": {
       "institution": "HM Revenue & Customs (HMRC)",
-      "law_invoicing": ["From 1 April 2029, VAT-registered businesses must issue their VAT invoices as e-invoices.", "E-invoices travel over the Peppol network, through certified Access Points.", "Invoices to consumers are not included; the detailed technical rules will be published between 2027 and 2028."],
-      "plan_invoicing": ["Your invoices sent as e-invoices over the Peppol network, straight from the app.", "A check before sending: you see exactly what is missing and where to fill it in.", "The status of every invoice and proof of delivery, in one place."],
+      "law_invoicing": [
+        "From 1 April 2029, VAT-registered businesses must issue their VAT invoices as e-invoices.",
+        "E-invoices travel over the Peppol network, through certified Access Points.",
+        "Invoices to consumers are not included; the detailed technical rules will be published between 2027 and 2028."
+      ],
+      "plan_invoicing": [
+        "Your invoices sent as e-invoices over the Peppol network, straight from the app.",
+        "A check before sending: you see exactly what is missing and where to fill it in.",
+        "The status of every invoice and proof of delivery, in one place."
+      ],
       "meanwhile_invoicing": "Until April 2029 e-invoices are not mandatory: your quotes, contracts and invoices work as usual from the app (PDF and email).",
       "law": [
         "Making Tax Digital for VAT: VAT-registered businesses keep digital records and submit their VAT returns through compatible software.",
@@ -4532,6 +4581,71 @@
         "Businesses with a turnover of no more than NOK 50,000 a year have an exemption.",
         "Records are kept under the Bookkeeping Act (bokføringsloven)."
       ]
+    },
+    "US": {
+      "institution": "Internal Revenue Service (IRS)",
+      "law_invoicing": [
+        "There is no federal e-invoicing requirement for invoices between businesses.",
+        "There is no federal sales tax: sales tax is set by each state, with its own rates and rules.",
+        "Federal e-invoicing applies only when the client is a federal government agency."
+      ],
+      "law_records": [
+        "Keep records that support your income and expenses (IRS Publication 583, Starting a Business and Keeping Records).",
+        "A sole proprietor reports business income on Schedule C (Form 1040) and pays self-employment tax.",
+        "Estimated tax is usually paid quarterly (Form 1040-ES)."
+      ],
+      "meanwhile_invoicing": "Until then, your quotes, contracts and invoices in dollars work as usual from the app (PDF and email).",
+      "meanwhile_records": "Until then, your invoices, payments and reports in the app are the basis of your records. Your accountant checks the state rules.",
+      "plan_invoicing": [
+        "Invoices in dollars, with the sales tax of the client's state on every invoice.",
+        "A check before sending: you see exactly what is missing and where to fill it in.",
+        "Totals of income and sales tax per state, ready for your accountant."
+      ]
+    }
+  },
+  "fiscalNo": {
+    "title": "Check your invoices",
+    "intro": "Each invoice is checked against the Norwegian rules for sales documents (bokføringsforskriften): your org.nr with MVA, the customer, delivery date and place, due date, VAT in NOK. The invoice PDF also shows the delivery date and place.",
+    "colNumber": "Invoice",
+    "colClient": "Customer",
+    "colDate": "Date",
+    "colTotal": "Total",
+    "colStatus": "Status",
+    "check": "Check",
+    "ok": "Correct",
+    "warnings": "{{count}} warning(s)",
+    "missing": "{{count}} to fix",
+    "draft": "Draft",
+    "empty": "No invoices yet.",
+    "loadFailed": "The invoices could not be loaded.",
+    "source": "Rules: bokføringsforskriften §§ 5-1-1, 5-1-2, 5-2-2 (lovdata.no, checked 28 December 2026)",
+    "modalTitle": "Invoice {{number}}",
+    "notOk": "Fix these before you send the invoice:",
+    "okWithWarnings": "The invoice is correct, with one note:",
+    "allOk": "The invoice meets the Norwegian rules.",
+    "deliveryTitle": "On the invoice PDF",
+    "deliveryDate": "Delivery date",
+    "deliveryPlace": "Place of delivery",
+    "fixCompany": "Company Details",
+    "fixClient": "Customers",
+    "fixWork": "Jobs",
+    "fixInvoice": "Invoices",
+    "problems": {
+      "COMPANY_NAME_MISSING": "Your company name is missing.",
+      "ORGNR_MISSING": "Your organisation number (org.nr) is missing. Write it in Company Details.",
+      "ORGNR_INVALID": "Your org.nr is not valid (9 digits, with a correct check digit).",
+      "HEAD_OFFICE_MISSING": "An AS must show the head office address. Fill in the address and city in Company Details.",
+      "CLIENT_NAME_MISSING": "The customer has no name.",
+      "CLIENT_ADDRESS_MISSING": "The customer needs an address or an org.nr.",
+      "INVOICE_NOT_ISSUED": "The invoice is still a draft. Send it to the customer first.",
+      "DUE_DATE_MISSING": "The due date is missing.",
+      "NO_LINES": "The invoice has no lines.",
+      "LANGUAGE_NOT_ALLOWED": "The invoice is in {{language}}. In Norway it must be in Norwegian, Swedish, Danish or English.",
+      "DELIVERY_DATE_MISSING": "The delivery date is missing. Set the completion date (or end date) on the job.",
+      "DELIVERY_PLACE_MISSING": "The place of delivery is missing. Set the job address (or the customer address).",
+      "ISSUED_LATE": "The invoice was issued more than one month after delivery (the rule: at the latest one month after).",
+      "VAT_ON_NON_VAT_INVOICE": "The invoice has MVA, but your company is not registered for MVA.",
+      "VAT_NOT_IN_NOK": "The invoice is in {{currency}} with MVA. The MVA must also be stated in Norwegian kroner."
     }
   }
 }

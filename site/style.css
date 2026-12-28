@@ -212,6 +212,69 @@ a { text-decoration: none; }
     .btn-login:focus-visible i { transform: none; }
 }
 
+/* Înregistrare: link sub linia subțire a antetului, centrat sub Autentificare (poziționat
+   absolut: nu ocupă loc). Ca un râu: culorile (cian → albastru → violet) curg încet prin
+   text; dedesubt, un disc de lumină înclinat (3D) se rotește încet, ca un pod holografic. Fără ramă, fără fundal.
+   Animațiile se opresc la prefers-reduced-motion.
+   (Clasa dublată bate regula generală „.nav-links a:not(...)”, care face linkurile gri.) */
+@keyframes auth-disc { to { transform: translate(-50%, -50%) perspective(400px) rotateX(76deg) rotateZ(360deg); } }
+@keyframes auth-chameleon { from { filter: hue-rotate(0deg); } to { filter: hue-rotate(360deg); } }
+@keyframes auth-flow { from { background-position: 0% 50%; } to { background-position: 200% 50%; } }
+.auth-combo { position: relative; display: inline-flex; }
+.nav-links .auth-combo a.auth-register.auth-register {
+    position: absolute;
+    top: calc(100% + 30px);
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 0;
+    line-height: 1.2;
+    white-space: nowrap;
+    font-size: 0.88rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    color: #67e8f9;
+    text-decoration: none;
+    z-index: 2;
+    /* Cameleon, ca pe fereastra About: textul și discul își schimbă culoarea împreună
+       (verde, cian, violet, roz, auriu), într-un ciclu lent de 24 s. */
+    animation: auth-chameleon 24s linear infinite;
+}
+.nav-links .auth-combo a.auth-register.auth-register .auth-register-text {
+    background: linear-gradient(90deg, #67e8f9, #60a5fa, #a78bfa, #60a5fa, #67e8f9);
+    background-size: 200% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: auth-flow 6s linear infinite;
+}
+.nav-links .auth-combo a.auth-register.auth-register::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: calc(100% + 2px);
+    width: 128px;
+    height: 128px;
+    border-radius: 50%;
+    background: conic-gradient(from 0deg, rgba(103, 232, 249, 0.95), transparent 22%, rgba(167, 139, 250, 0.9) 50%, transparent 72%, rgba(103, 232, 249, 0.95));
+    -webkit-mask: radial-gradient(circle, transparent 46%, #000 48%, #000 56%, transparent 58%, transparent 66%, #000 68%, #000 70%, transparent 72%);
+    mask: radial-gradient(circle, transparent 46%, #000 48%, #000 56%, transparent 58%, transparent 66%, #000 68%, #000 70%, transparent 72%);
+    filter: drop-shadow(0 0 6px rgba(103, 232, 249, 0.7));
+    opacity: 0.6;
+    transform: translate(-50%, -50%) perspective(400px) rotateX(76deg) rotateZ(0deg);
+    animation: auth-disc 5s linear infinite;
+    cursor: pointer; /* discul face parte din link: un click pe el (sau în el) deschide Înregistrarea */
+    transition: opacity 0.3s ease;
+}
+.nav-links .auth-combo a.auth-register.auth-register:hover::after,
+.nav-links .auth-combo a.auth-register.auth-register:focus-visible::after { opacity: 1; animation-duration: 2s; }
+.nav-links .auth-combo a.auth-register.auth-register:hover .auth-register-text,
+.nav-links .auth-combo a.auth-register.auth-register:focus-visible .auth-register-text { filter: drop-shadow(0 0 8px rgba(103, 232, 249, 0.6)); }
+[data-theme="light"] .nav-links .auth-combo a.auth-register.auth-register .auth-register-text { background-image: linear-gradient(90deg, #0284c7, #4f46e5, #7c3aed, #4f46e5, #0284c7); }
+[data-theme="light"] .nav-links .auth-combo a.auth-register.auth-register::after { background: conic-gradient(from 0deg, #0284c7, transparent 22%, #7c3aed 50%, transparent 72%, #0284c7); filter: none; }
+@media (prefers-reduced-motion: reduce) {
+    .nav-links .auth-combo a.auth-register.auth-register, .nav-links .auth-combo a.auth-register.auth-register .auth-register-text, .nav-links .auth-combo a.auth-register.auth-register::after { animation: none; }
+}
+
 .btn-outline {
     background-color: transparent;
     color: var(--text-main);

@@ -176,6 +176,8 @@ const AuthSession = (() => {
     // Token respins de server (SESSION_EXPIRED/TOKEN_INVALID): același efect,
     // dar celelalte tab-uri se închid doar dacă folosesc exact acest token.
     clearRejected(token) {
+      // Un token refuzat nu mai poate comuta pe acel cont: rămâne în „Firmele mele”, cu login.
+      try { window.AccountList && window.AccountList.forgetToken(token || getToken()); } catch (err) { /* nimic */ }
       removeFrom("local");
       removeFrom("session");
       post({ type: "logout", token: token || null });
@@ -216,6 +218,42 @@ const AuthSession = (() => {
 })();
 
 window.AuthSession = AuthSession;
+
+// Firmele mele — comutatorul din bara de sus (shell.js#initAccountSwitch). Fiecare firmă = un cont separat;
+// aici ținem doar lista conturilor folosite în acest browser. Tokenul se păstrează DOAR pentru conturile
+// logate cu „Ține-mă minte” (ca și până acum, în localStorage); celelalte apar în listă, dar cer login.
+// Validarea rămâne pe server: un token expirat e refuzat, iar contul cere din nou parola.
+const AccountList = (() => {
+  const KEY = "evpf-accounts";
+  const read = () => {
+    try {
+      const list = JSON.parse(localStorage.getItem(KEY) || "[]");
+      return Array.isArray(list) ? list.filter((a) => a && a.id != null && a.email) : [];
+    } catch (err) { return []; }
+  };
+  const write = (list) => { try { localStorage.setItem(KEY, JSON.stringify(list.slice(0, 10))); } catch (err) { /* stocare plină */ } };
+  return {
+    all: read,
+    // Contul curent (după /auth/me): datele la zi + tokenul, dacă e „ținut minte”.
+    remember(user, token, remembered) {
+      if (!user || user.id == null || !user.email) return;
+      const list = read().filter((a) => String(a.id) !== String(user.id));
+      list.unshift({
+        id: user.id, email: user.email, name: user.full_name || "", company: user.company_name || "",
+        country: (user.document_defaults && user.document_defaults.fiscal_country) || "",
+        token: remembered && token ? token : null,
+      });
+      write(list);
+    },
+    // Deconectare: contul rămâne în listă, dar fără token (cere din nou parola).
+    forgetToken(token) {
+      if (!token) return;
+      write(read().map((a) => (a.token === token ? { ...a, token: null } : a)));
+    },
+    remove(id) { write(read().filter((a) => String(a.id) !== String(id))); },
+  };
+})();
+window.AccountList = AccountList;
 
 // Țara firmei (Setări → Date Firmă) decide modulele fiscale — ca la marii jucători („fiscal localization”):
 // România → e-Factura (ANAF), Registre, Județ/CNP. Limba aplicației e doar traducere și NU le schimbă.
