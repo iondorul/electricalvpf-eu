@@ -3526,6 +3526,7 @@
     },
     "NO": {
       "institution": "Skatteetaten",
+      "meanwhile_invoicing": "Tilbud, kontrakter og fakturaer fungerer som vanlig fra appen (PDF og e-post). Fakturaer sendes ikke til Skatteetaten, men til kunden. Automatisk sending av EHF-filen via Peppol er ikke klar ennå: til da laster du den ned og sender den selv til kunden eller regnskapsføreren.",
       "law": [
         "Fra 1. januar 2027 sender bokføringspliktige foretak e-faktura (EHF / Peppol) til andre foretak som er registrert i ELMA-registeret.",
         "Foretak med omsetning på høyst 50 000 kroner i året har unntak.",
@@ -3561,7 +3562,9 @@
     "colDate": "Dato",
     "colTotal": "Sum",
     "colStatus": "Status",
-    "check": "Kontroller",
+    "check": "Kontroller fakturaen",
+    "checkTitle": "Dette krever norsk lov på en faktura (bokføringsforskriften §§ 5-1-1, 5-1-2, 5-2-2):\nEtt unikt, fortløpende nummer og fakturadato\nSelger: navn og org.nr, etterfulgt av «MVA» hvis bedriften er MVA-registrert; for AS / ASA også «Foretaksregisteret» og forretningsadressen\nKjøper: navn og adresse, eller org.nr\nHva som er levert (art og omfang), dato og sted for levering\nPris, forfallsdato og MVA spesifisert, i norske kroner (alminnelig sats 25 %)\nSpråk: norsk, svensk, dansk eller engelsk\nUtstedt snarest mulig og senest én måned etter levering\nFra 1. januar 2027, mellom bedrifter: elektronisk faktura (EHF via Peppol)",
+    "checkTipTitle": "Kontroller fakturaen etter de norske reglene",
     "ok": "Korrekt",
     "warnings": "{{count}} merknad(er)",
     "missing": "{{count}} å rette",
@@ -3599,12 +3602,24 @@
       "EHF_BUYER_ORGNR_MISSING": "EHF sendes bare mellom bedrifter: kunden trenger et org.nr (9 sifre). Legg det inn på kunden.",
       "EHF_BANK_ACCOUNT_MISSING": "Bankkontoen til firmaet mangler (IBAN eller kontonummer). Legg den inn i Firmaopplysninger."
     },
-    "ehf": "EHF",
-    "ehfTitle": "Last ned EHF-filen (Peppol BIS Billing 3.0)",
+    "ehf": "Last ned EHF-filen",
+    "ehfTitle": "Standard elektronisk faktura i Norge:\nPåkrevd for fakturaer til offentlige virksomheter\nFra 1. januar 2027 også mellom bedrifter, via Peppol\nTil kunder registrert i ELMA (Elektronisk mottakeradresseregister)\nUtstedes senest én måned etter levering av arbeidet eller tjenesten (bokføringsforskriften § 5-2-2)",
+    "ehfTipTitle": "Last ned EHF-filen (Elektronisk Handelsformat)",
     "ehfModalTitle": "EHF for faktura {{number}}",
     "ehfNotReady": "For å lage EHF-filen må du først rette:",
-    "ehfDone": "EHF-filen er lastet ned.",
+    "ehfDone": "Lastet ned til mappen Nedlastinger.",
     "ehfNote": "Dette er den elektroniske fakturaen for bedrifter i Norge (Peppol BIS Billing 3.0), kontrollert med den offisielle validatoren på anskaffelser.dev. Automatisk sending gjennom Peppol-nettverket kommer i neste steg; inntil da kan du sende filen til kunden eller regnskapsføreren.",
-    "ehfFailed": "EHF-filen kunne ikke lages. Prøv igjen."
+    "ehfReady": "EHF-filen er klar.",
+    "ehfWhere": "Den lastes ned til mappen Nedlastinger.",
+    "ehfDownloadBtn": "Last ned EHF-filen",
+    "ehfFailed": "EHF-filen kunne ikke lages. Prøv igjen.",
+    "whatIsEhf": "Hva er EHF?",
+    "ehfHelp1": "EHF er norsk elektronisk faktura: fakturaen din som en datafil (XML) som kundens regnskapsprogram leser selv.",
+    "ehfHelp2": "Fra 1. januar 2027 sendes fakturaer mellom norske virksomheter elektronisk i dette formatet. Offentlige virksomheter krever det allerede.",
+    "ehfHelp3": "Knappen «Last ned EHF-filen» laster ned fakturafilen. Automatisk sending gjennom Peppol-nettverket kommer i neste steg.",
+    "checkHelpTitle": "Hva betyr kontrollen av fakturaen?",
+    "checkHelp1": "Appen sammenligner fakturaen med kravene i norsk lov (bokføringsforskriften): opplysninger om bedriften og kunden, levering, pris, forfallsdato, MVA, språk og fristen på én måned.",
+    "checkHelp2": "«Korrekt» = oppfyller reglene; «må rettes» = noe påkrevd mangler; «advarsel» = gyldig, men noe bør sjekkes.",
+    "checkHelp3": "Hvert problem har en lenke til stedet som skal rettes; etter Lagre kjøres kontrollen på nytt av seg selv. Ingenting sendes noe sted."
   }
 }

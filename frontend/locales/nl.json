@@ -3526,6 +3526,7 @@
     },
     "NO": {
       "institution": "Skatteetaten",
+      "meanwhile_invoicing": "Je offertes, contracten en facturen werken gewoon vanuit de app (pdf en e-mail). Facturen gaan niet naar Skatteetaten, maar naar de klant. Automatisch verzenden van het EHF-bestand via Peppol is nog niet klaar: tot die tijd download je het en stuur je het zelf naar je klant of boekhouder.",
       "law": [
         "Vanaf 1 januari 2027 sturen boekhoudplichtige bedrijven e-facturen (EHF / Peppol) naar andere bedrijven die in het ELMA-register staan.",
         "Bedrijven met een omzet van maximaal NOK 50.000 per jaar hebben een uitzondering.",
@@ -3561,7 +3562,9 @@
     "colDate": "Datum",
     "colTotal": "Totaal",
     "colStatus": "Status",
-    "check": "Controleer",
+    "check": "Factuur controleren",
+    "checkTitle": "Wat de Noorse wet op een factuur eist (bokføringsforskriften §§ 5-1-1, 5-1-2, 5-2-2):\nEen uniek, doorlopend nummer en de factuurdatum\nVerkoper: naam en org.nr, gevolgd door „MVA” als het bedrijf MVA-geregistreerd is; bij een AS / ASA ook „Foretaksregisteret” met het adres van de zetel\nKoper: naam en adres, of org.nr\nWat er is geleverd (aard en hoeveelheid), de datum en plaats van levering\nDe prijs, de vervaldatum en de MVA apart vermeld, in Noorse kronen (standaardtarief 25%)\nTaal: Noors, Zweeds, Deens of Engels\nZo snel mogelijk uitgereikt, uiterlijk één maand na levering\nVanaf 1 januari 2027, tussen bedrijven: een elektronische factuur (EHF via Peppol)",
+    "checkTipTitle": "Controleer de factuur volgens de Noorse regels",
     "ok": "Correct",
     "warnings": "{{count}} opmerking(en)",
     "missing": "{{count}} te herstellen",
@@ -3599,12 +3602,24 @@
       "EHF_BUYER_ORGNR_MISSING": "EHF wordt alleen tussen bedrijven verstuurd: de klant heeft een org.nr (9 cijfers) nodig. Vul het in bij de klant.",
       "EHF_BANK_ACCOUNT_MISSING": "De bankrekening van je bedrijf ontbreekt (IBAN of rekeningnummer). Vul die in bij Bedrijfsgegevens."
     },
-    "ehf": "EHF",
-    "ehfTitle": "Download het EHF-bestand (Peppol BIS Billing 3.0)",
+    "ehf": "EHF-bestand downloaden",
+    "ehfTitle": "De standaard elektronische factuur in Noorwegen:\nVerplicht voor facturen aan overheidsinstanties\nVanaf 1 januari 2027 ook tussen bedrijven, via Peppol\nAan klanten die in ELMA staan (Elektronisk mottakeradresseregister, het elektronische register van ontvangersadressen)\nUiterlijk één maand na levering van het werk of de dienst uitgereikt (bokføringsforskriften § 5-2-2)",
+    "ehfTipTitle": "Download het EHF-bestand (Elektronisk Handelsformat)",
     "ehfModalTitle": "EHF voor factuur {{number}}",
     "ehfNotReady": "Om het EHF-bestand te maken, herstel eerst:",
-    "ehfDone": "Het EHF-bestand is gedownload.",
+    "ehfDone": "Gedownload naar de map Downloads.",
     "ehfNote": "Dit is de elektronische factuur voor bedrijven in Noorwegen (Peppol BIS Billing 3.0), gecontroleerd met de officiële validator van anskaffelser.dev. Automatisch verzenden via het Peppol-netwerk komt in de volgende stap; tot die tijd kun je het bestand naar je klant of je boekhouder sturen.",
-    "ehfFailed": "Het EHF-bestand kon niet worden gemaakt. Probeer het opnieuw."
+    "ehfReady": "Het EHF-bestand is klaar.",
+    "ehfWhere": "Het wordt gedownload naar de map Downloads.",
+    "ehfDownloadBtn": "EHF-bestand downloaden",
+    "ehfFailed": "Het EHF-bestand kon niet worden gemaakt. Probeer het opnieuw.",
+    "whatIsEhf": "Wat is EHF?",
+    "ehfHelp1": "EHF is de Noorse e-factuur, zoals e-Factura in Roemenië: je factuur als gegevensbestand (XML) dat de boekhoudsoftware van de klant zelf inleest.",
+    "ehfHelp2": "Vanaf 1 januari 2027 worden facturen tussen Noorse bedrijven elektronisch in dit formaat verstuurd. Overheidsinstanties vragen het al.",
+    "ehfHelp3": "De knop „EHF-bestand downloaden” downloadt het factuurbestand. Automatisch verzenden via het Peppol-netwerk komt in de volgende stap.",
+    "checkHelpTitle": "Wat betekent de controle van de factuur?",
+    "checkHelp1": "De app vergelijkt de factuur met wat de Noorse wet eist (bokføringsforskriften): de gegevens van je bedrijf en de klant, levering, prijs, vervaldatum, MVA, taal en de termijn van één maand.",
+    "checkHelp2": "„Correct” = voldoet aan de regels; „te herstellen” = er ontbreekt iets verplichts; „waarschuwing” = geldig, maar iets verdient aandacht.",
+    "checkHelp3": "Elk probleem heeft een link naar de juiste plek om te herstellen; na Opslaan wordt de controle vanzelf herhaald. Er wordt niets verstuurd."
   }
 }

@@ -4614,6 +4614,7 @@
     },
     "NO": {
       "institution": "Skatteetaten",
+      "meanwhile_invoicing": "Your quotes, contracts and invoices work as usual from the app (PDF and email). Invoices don't go to Skatteetaten, they go to the customer. Automatic sending of the EHF file through Peppol isn't ready yet: until then, download it and send it to your customer or accountant yourself.",
       "law": [
         "From 1 January 2027, businesses with a bookkeeping obligation send e-invoices (EHF / Peppol) to other businesses registered in the ELMA register.",
         "Businesses with a turnover of no more than NOK 50,000 a year have an exemption.",
@@ -4649,7 +4650,9 @@
     "colDate": "Date",
     "colTotal": "Total",
     "colStatus": "Status",
-    "check": "Check",
+    "check": "Check invoice",
+    "checkTitle": "What Norwegian law requires on an invoice (bokføringsforskriften §§ 5-1-1, 5-1-2, 5-2-2):\nA unique, sequential number and the invoice date\nSeller: name and org.nr, followed by “MVA” if the company is MVA-registered; for an AS / ASA also “Foretaksregisteret” and the head-office address\nBuyer: name and address, or org.nr\nWhat was delivered (type and quantity), the date and place of delivery\nThe price, the due date and MVA shown separately, in Norwegian kroner (standard rate 25%)\nLanguage: Norwegian, Swedish, Danish or English\nIssued as soon as possible, no later than one month after delivery\nFrom 1 January 2027, between businesses: an electronic invoice (EHF via Peppol)",
+    "checkTipTitle": "Check the invoice against the Norwegian rules",
     "ok": "Correct",
     "warnings": "{{count}} warning(s)",
     "missing": "{{count}} to fix",
@@ -4687,12 +4690,24 @@
       "EHF_BUYER_ORGNR_MISSING": "EHF is only sent between businesses: the client needs an org.nr (9 digits). Add it to the client record.",
       "EHF_BANK_ACCOUNT_MISSING": "Your company bank account is missing (IBAN or account number). Add it in Company Details."
     },
-    "ehf": "EHF",
-    "ehfTitle": "Download the EHF file (Peppol BIS Billing 3.0)",
+    "ehf": "Download EHF file",
+    "ehfTitle": "The standard electronic invoice in Norway:\nMandatory for invoices to public bodies\nFrom 1 January 2027 also between businesses, via Peppol\nTo customers registered in ELMA (Elektronisk mottakeradresseregister, the electronic register of recipient addresses)\nIssued no later than one month after the work or service is delivered (bokføringsforskriften § 5-2-2)",
+    "ehfTipTitle": "Download the EHF file (Elektronisk Handelsformat)",
     "ehfModalTitle": "EHF for invoice {{number}}",
     "ehfNotReady": "To create the EHF file, first fix:",
-    "ehfDone": "The EHF file has been downloaded.",
+    "ehfDone": "Downloaded to your Downloads folder.",
     "ehfNote": "This is the electronic invoice for businesses in Norway (Peppol BIS Billing 3.0), checked with the official anskaffelser.dev validator. Automatic sending through the Peppol network comes in the next step; until then you can send the file to your client or your accountant.",
-    "ehfFailed": "The EHF file could not be created. Try again."
+    "ehfReady": "The EHF file is ready.",
+    "ehfWhere": "It downloads to your Downloads folder.",
+    "ehfDownloadBtn": "Download EHF file",
+    "ehfFailed": "The EHF file could not be created. Try again.",
+    "whatIsEhf": "What is EHF?",
+    "ehfHelp1": "EHF is Norway's electronic invoice, like e-Factura in Romania: your invoice as a data file (XML) that the client's accounting software reads by itself.",
+    "ehfHelp2": "From 1 January 2027, invoices between Norwegian businesses are sent electronically in this format. Public bodies already require it.",
+    "ehfHelp3": "The “Download EHF file” button downloads the invoice file. Automatic sending through the Peppol network comes in the next step.",
+    "checkHelpTitle": "What does checking the invoice mean?",
+    "checkHelp1": "The app compares the invoice with what Norwegian law requires (bokføringsforskriften): your company and client details, delivery, price, due date, MVA, language and the one-month deadline.",
+    "checkHelp2": "“Correct” = meets the rules; “to fix” = something required is missing; “warning” = valid, but something deserves attention.",
+    "checkHelp3": "Each problem has a link to the exact place to fix; after Save, the check runs again by itself. Nothing is sent anywhere."
   }
 }

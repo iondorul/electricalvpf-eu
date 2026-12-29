@@ -4621,6 +4621,7 @@
     },
     "NO": {
       "institution": "Skatteetaten",
+      "meanwhile_invoicing": "Ofertele, contractele și facturile tale merg normal din aplicație (PDF și email). Facturile nu se trimit la Skatteetaten, ci la client. Trimiterea automată a fișierului EHF prin Peppol nu e încă gata: până atunci îl descarci și îl trimiți tu clientului sau contabilului.",
       "law": [
         "Din 1 ianuarie 2027, firmele cu obligație de evidență contabilă trimit facturi electronice (EHF / Peppol) altor firme înregistrate în registrul ELMA.",
         "Firmele cu o cifră de afaceri de cel mult 50.000 NOK pe an au o excepție.",
@@ -4656,7 +4657,9 @@
     "colDate": "Data",
     "colTotal": "Total",
     "colStatus": "Stare",
-    "check": "Verifică",
+    "check": "Verifică factura",
+    "checkTitle": "Ce cere legea norvegiană pe o factură (bokføringsforskriften §§ 5-1-1, 5-1-2, 5-2-2):\nNumăr unic, în ordine, și data facturii\nVânzătorul: numele și org.nr-ul, cu „MVA” după el dacă firma e înregistrată în MVA; la AS / ASA și „Foretaksregisteret” cu adresa sediului\nCumpărătorul: numele și adresa sau org.nr-ul\nCe s-a livrat (natura și cantitatea), data și locul livrării\nPrețul, scadența și MVA arătat separat, în coroane norvegiene (cota standard 25%)\nLimba: norvegiană, suedeză, daneză sau engleză\nEmisă cât mai repede, cel târziu la o lună după livrare\nDe la 1 ianuarie 2027, între firme: factură electronică (EHF prin Peppol)",
+    "checkTipTitle": "Verifică factura conform regulilor norvegiene",
     "ok": "Corectă",
     "warnings": "{{count}} avertisment(e)",
     "missing": "{{count}} de reparat",
@@ -4694,12 +4697,24 @@
       "EHF_BUYER_ORGNR_MISSING": "EHF se trimite doar între firme: clientul are nevoie de org.nr (9 cifre). Scrie-l în fișa clientului.",
       "EHF_BANK_ACCOUNT_MISSING": "Lipsește contul bancar al firmei (IBAN sau numărul de cont). Scrie-l în Date Firmă."
     },
-    "ehf": "EHF",
-    "ehfTitle": "Descarcă fișierul EHF (Peppol BIS Billing 3.0)",
+    "ehf": "Descarcă fișierul EHF",
+    "ehfTitle": "Factura electronică standard din Norvegia:\nObligatorie către instituțiile publice\nDin 1 ianuarie 2027 și între firme, prin Peppol\nCătre clienții înregistrați în ELMA (Elektronisk mottakeradresseregister, registrul electronic al adreselor destinatarilor)\nSe emite cel târziu la o lună după livrarea lucrării sau a serviciului (bokføringsforskriften § 5-2-2)",
+    "ehfTipTitle": "Descarcă fișierul EHF (Elektronisk Handelsformat)",
     "ehfModalTitle": "EHF pentru factura {{number}}",
     "ehfNotReady": "Ca să faci fișierul EHF, repară întâi:",
-    "ehfDone": "Fișierul EHF a fost descărcat.",
+    "ehfDone": "Descărcat în folderul Descărcări (Downloads).",
     "ehfNote": "E factura electronică pentru firmele din Norvegia (Peppol BIS Billing 3.0), verificată cu validatorul oficial anskaffelser.dev. Trimiterea automată prin rețeaua Peppol vine în pasul următor; până atunci poți trimite fișierul clientului sau contabilului.",
-    "ehfFailed": "Fișierul EHF nu s-a putut face. Încearcă din nou."
+    "ehfReady": "Fișierul EHF e gata.",
+    "ehfWhere": "Se descarcă în folderul Descărcări (Downloads).",
+    "ehfDownloadBtn": "Descarcă fișierul EHF",
+    "ehfFailed": "Fișierul EHF nu s-a putut face. Încearcă din nou.",
+    "whatIsEhf": "Ce este EHF?",
+    "ehfHelp1": "EHF e factura electronică a Norvegiei, ca e-Factura în România: factura ta ca fișier de date (XML), pe care programul de contabilitate al clientului îl citește singur.",
+    "ehfHelp2": "De la 1 ianuarie 2027, facturile între firme din Norvegia se trimit electronic, în acest format. Instituțiile statului îl cer deja.",
+    "ehfHelp3": "Butonul „Descarcă fișierul EHF” descarcă fișierul facturii. Trimiterea automată prin rețeaua Peppol vine în pasul următor.",
+    "checkHelpTitle": "Ce înseamnă verificarea facturii?",
+    "checkHelp1": "Aplicația compară factura cu ce cere legea norvegiană (bokføringsforskriften): datele firmei și ale clientului, livrarea, prețul, scadența, MVA, limba și termenul de o lună.",
+    "checkHelp2": "„Corectă” = respectă regulile; „de reparat” = lipsește ceva obligatoriu; „avertisment” = e valabilă, dar ceva merită atenție.",
+    "checkHelp3": "Fiecare problemă are un link spre locul exact de reparat; după Salvează, verificarea se reface singură. Nu se trimite nimic nicăieri."
   }
 }

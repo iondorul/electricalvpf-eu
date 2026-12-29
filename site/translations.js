@@ -56,6 +56,8 @@ const translations = {
       "It's simply the evolution of technology: AI has changed the standard of speed, testing and quality in software.",
     aiSignal5:
       "ElectricalVPF moves you forward and evolves with AI.",
+    aiSignal6:
+      "Built with professional engineering and project management. Sold with the trust of someone from the trade, who uses it every day.",
     heroTitle:
       "The electrical app that turns your business from a chaotic building site into a company that runs itself.",
     explore: "Explore the Platform",
@@ -184,6 +186,8 @@ const translations = {
       "Este simpla evoluție a tehnologiei: AI a schimbat standardul de viteză, testare și calitate în software.",
     aiSignal5:
       "ElectricalVPF te duce înainte și evoluează odată cu AI.",
+    aiSignal6:
+      "Construit cu inginerie și management de proiect profesionist. Vândut cu încrederea omului din meserie, care îl folosește zilnic.",
     heroTitle:
       "Aplicația electrică care îți transformă firma dintr‑un șantier haotic într‑o afacere care merge singură.",
     explore: "Explorează platforma",
@@ -312,6 +316,8 @@ const translations = {
       "Це просто еволюція технологій: AI змінив стандарт швидкості, тестування та якості в програмному забезпеченні.",
     aiSignal5:
       "ElectricalVPF веде вас уперед і розвивається разом з AI.",
+    aiSignal6:
+      "Створено з професійною інженерією та управлінням проєктами. Продається з довірою людини з професії, яка користується ним щодня.",
     heroTitle:
       "Застосунок для електриків, який перетворює вашу фірму з хаотичного будмайданчика на бізнес, що працює сам.",
     explore: "Дослідити платформу",
@@ -444,6 +450,8 @@ const translations = {
       "Bu, teknolojinin doğal evrimidir: AI, yazılımda hız, test ve kalite standardını değiştirdi.",
     aiSignal5:
       "ElectricalVPF sizi ileri taşır ve AI ile birlikte gelişir.",
+    aiSignal6:
+      "Profesyonel mühendislik ve proje yönetimiyle geliştirildi. Her gün kullanan, mesleğin içinden birinin güveniyle sunuluyor.",
     heroTitle:
       "Firmanızı kaotik bir şantiyeden kendi kendine işleyen bir işletmeye dönüştüren elektrik uygulaması.",
     explore: "Platformu Keşfet",
@@ -569,6 +577,8 @@ const translations = {
       "To po prostu ewolucja technologii: AI zmieniła standard szybkości, testowania i jakości w oprogramowaniu.",
     aiSignal5:
       "ElectricalVPF prowadzi Cię do przodu i rozwija się razem z AI.",
+    aiSignal6:
+      "Zbudowany dzięki profesjonalnej inżynierii i zarządzaniu projektem. Sprzedawany z zaufaniem człowieka z branży, który używa go na co dzień.",
     heroTitle:
       "Aplikacja elektryczna, która zmienia Twoją firmę z chaotycznej budowy w biznes, który działa sam.",
     explore: "Poznaj platformę",
@@ -696,6 +706,8 @@ const translations = {
       "Это просто эволюция технологий: AI изменил стандарт скорости, тестирования и качества в программном обеспечении.",
     aiSignal5:
       "ElectricalVPF ведёт вас вперёд и развивается вместе с AI.",
+    aiSignal6:
+      "Создан с профессиональной инженерией и управлением проектами. Продаётся с доверием человека из профессии, который пользуется им каждый день.",
     heroTitle:
       "Приложение для электриков, которое превращает вашу фирму из хаотичной стройки в бизнес, который работает сам.",
     explore: "Изучить платформу",
@@ -821,6 +833,8 @@ const translations = {
       "È la semplice evoluzione della tecnologia: l'AI ha cambiato lo standard di velocità, test e qualità nel software.",
     aiSignal5:
       "ElectricalVPF ti porta avanti ed evolve insieme all'AI.",
+    aiSignal6:
+      "Costruito con ingegneria e gestione di progetto professionali. Venduto con la fiducia di chi fa questo mestiere e lo usa ogni giorno.",
     heroTitle:
       "L’app elettrica che trasforma la tua impresa da un cantiere caotico in un’attività che va avanti da sola.",
     explore: "Esplora la Piattaforma",
@@ -945,6 +959,8 @@ const translations = {
       "Het is gewoon de evolutie van technologie: AI heeft de standaard voor snelheid, testen en kwaliteit in software veranderd.",
     aiSignal5:
       "ElectricalVPF brengt je vooruit en groeit mee met AI.",
+    aiSignal6:
+      "Gebouwd met professionele engineering en projectmanagement. Verkocht met het vertrouwen van iemand uit het vak, die het elke dag gebruikt.",
     heroTitle:
       "De elektro-app die je bedrijf van een chaotische bouwplaats verandert in een zaak die vanzelf loopt.",
     explore: "Verken het Platform",
@@ -1069,6 +1085,8 @@ const translations = {
       "Det er rett og slett teknologiens utvikling: AI har endret standarden for hastighet, testing og kvalitet i programvare.",
     aiSignal5:
       "ElectricalVPF tar deg videre og utvikler seg sammen med AI.",
+    aiSignal6:
+      "Bygget med profesjonell ingeniørkunst og prosjektledelse. Solgt med tilliten til en fagperson som bruker det hver dag.",
     heroTitle:
       "Elektroappen som gjør firmaet ditt om fra en kaotisk byggeplass til en bedrift som går av seg selv.",
     explore: "Utforsk løsningen",
@@ -1194,6 +1212,8 @@ const translations = {
       "Det är helt enkelt teknikens utveckling: AI har ändrat standarden för hastighet, testning och kvalitet i mjukvara.",
     aiSignal5:
       "ElectricalVPF för dig framåt och utvecklas tillsammans med AI.",
+    aiSignal6:
+      "Byggt med professionell ingenjörskonst och projektledning. Sålt med förtroendet hos någon från branschen, som använder det varje dag.",
     heroTitle:
       "Elappen som förvandlar ditt företag från en kaotisk byggarbetsplats till en verksamhet som går av sig själv.",
     explore: "Utforska plattformen",
