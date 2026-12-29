@@ -1,4 +1,4 @@
-/* Vitrina — „Creat cu AI” (5 decembrie 2026, textul PO): cele 6 fraze apar pe rând, ca o transmisie.
+/* Vitrina — „Creat cu AI” (5 decembrie 2026, textul PO): cele 5 fraze apar pe rând (textul PO din 29 decembrie 2026), ca o transmisie.
    Fiecare frază stă cât e nevoie s-o citești (după numărul de cuvinte) + 2 s; bara ei se umple în acest timp.
    Mouse deasupra / focus = pauză. Fără mișcare (prefers-reduced-motion) nu rulează nimic: CSS-ul arată
    frazele una sub alta. Tot textul e mereu în pagină (doar opacitatea se schimbă). */

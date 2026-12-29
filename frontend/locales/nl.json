@@ -529,7 +529,8 @@
         "ro": "e-Factura (ANAF) en de PFA-registers verschijnen in het menu.",
         "later": "De belastingmodule voor dit land is in voorbereiding. Tot die tijd toont de app er niets fiscaals voor.",
         "other": "De app heeft nog geen belastingmodules voor dit land.",
-        "none": "Kies het land om te zien welke belastingmodules je krijgt."
+        "none": "Kies het land om te zien welke belastingmodules je krijgt.",
+        "no": "Factuurcontrole volgens bokføringsforskriften is actief (fiscaal menu). Verzenden via EHF volgt."
       }
     },
     "privacy": {
@@ -813,6 +814,13 @@
       "workActivity": "Gestart of afgerond werk",
       "shared": "Documenten die ook aan een andere klant gekoppeld zijn",
       "handoverSent": "Processen-verbaal van oplevering verzonden of ondertekend"
+    },
+    "no": {
+      "street": "Adres (straat, nummer)",
+      "postal": "Postcode",
+      "city": "Plaats",
+      "orgNr": "Org.nr (alleen voor bedrijven)",
+      "hint": "Voor een Noorse factuur: het adres van de klant (of het org.nr van het bedrijf) is verplicht op de factuur."
     }
   },
   "work": {
@@ -923,6 +931,10 @@
         "photos": "foto's",
         "estimatedMaterials": "geraamde materialen"
       }
+    },
+    "site": {
+      "address": "Adres van het werk (als het afwijkt van dat van de klant)",
+      "hint": "Staat op de factuur als plaats van levering. Leeg = het adres van de klant."
     }
   },
   "estimating": {
@@ -1256,7 +1268,20 @@
     },
     "invoiceCreatedTitle": "De factuur is aangemaakt",
     "invoiceCreatedText": "Factuur {{number}} is aangemaakt. Je gaat naar de pagina Facturen, waar hij gemarkeerd staat.",
-    "viewInvoiceAction": "Bekijk factuur"
+    "viewInvoiceAction": "Bekijk factuur",
+    "goToInvoice": "Ga naar factuur",
+    "invoiceHelp": {
+      "link": "Zo factureer je de offerte",
+      "eyebrow": "Facturatie",
+      "title": "Zo factureer je de offerte",
+      "lead": "De knop Factureren verschijnt vanzelf, op de rij van de offerte, zodra de offerte Geaccepteerd is.",
+      "step1": "Je stuurt de offerte per e-mail naar je klant (de groene knop met het papieren vliegtuigje).",
+      "step2": "Je klant accepteert hem online, vanuit de e-mail. Of je zet hem zelf op Geaccepteerd, als hij op papier of telefonisch akkoord ging.",
+      "step3": "Op de rij van de offerte, bij Acties, verschijnt de knop Factureren. Eén klik en de factuur staat klaar, als Concept, en de app brengt je meteen naar Facturen, met de factuur gemarkeerd. Daar controleer je hem en stuur je hem naar je klant.",
+      "note": "Daarna wordt de knop op de rij van de offerte het pictogram „Ga naar factuur” en brengt hij je altijd naar de factuur, in Facturen. Een offerte krijgt één factuur.",
+      "demoLabel": "Zo verschijnt hij, op de rij van de offerte:",
+      "gotIt": "Begrepen"
+    }
   },
   "acceptedQuotes": {
     "loadingList": "Geaccepteerde offertes laden...",
@@ -1531,7 +1556,18 @@
       "blockedTitle": "{{name}} kan niet definitief worden verwijderd",
       "blockedHint": "Je kunt het hier houden, in Verwijderde Materialen, of in het archief."
     },
-    "tabLabel": "Materialen"
+    "tabLabel": "Materialen",
+    "workState": {
+      "title": "Je klussen",
+      "completedOne": "1 voltooide klus",
+      "completedMany": "{{count}} voltooide klussen",
+      "cancelledOne": "1 geannuleerde klus",
+      "cancelledMany": "{{count}} geannuleerde klussen",
+      "archivedOne": "1 gearchiveerde klus",
+      "archivedMany": "{{count}} gearchiveerde klussen",
+      "deletedOne": "1 verwijderde klus",
+      "deletedMany": "{{count}} verwijderde klussen"
+    }
   },
   "reports": {
     "period": "Periode",
@@ -3559,7 +3595,16 @@
       "DELIVERY_PLACE_MISSING": "De plaats van levering ontbreekt. Vul het adres van de klus (of van de klant) in.",
       "ISSUED_LATE": "De factuur is meer dan een maand na levering uitgereikt (de regel: uiterlijk een maand erna).",
       "VAT_ON_NON_VAT_INVOICE": "De factuur heeft MVA, maar je bedrijf is niet geregistreerd voor MVA.",
-      "VAT_NOT_IN_NOK": "De factuur is in {{currency}} met MVA. De MVA moet ook in Noorse kronen staan."
-    }
+      "VAT_NOT_IN_NOK": "De factuur is in {{currency}} met MVA. De MVA moet ook in Noorse kronen staan.",
+      "EHF_BUYER_ORGNR_MISSING": "EHF wordt alleen tussen bedrijven verstuurd: de klant heeft een org.nr (9 cijfers) nodig. Vul het in bij de klant.",
+      "EHF_BANK_ACCOUNT_MISSING": "De bankrekening van je bedrijf ontbreekt (IBAN of rekeningnummer). Vul die in bij Bedrijfsgegevens."
+    },
+    "ehf": "EHF",
+    "ehfTitle": "Download het EHF-bestand (Peppol BIS Billing 3.0)",
+    "ehfModalTitle": "EHF voor factuur {{number}}",
+    "ehfNotReady": "Om het EHF-bestand te maken, herstel eerst:",
+    "ehfDone": "Het EHF-bestand is gedownload.",
+    "ehfNote": "Dit is de elektronische factuur voor bedrijven in Noorwegen (Peppol BIS Billing 3.0), gecontroleerd met de officiële validator van anskaffelser.dev. Automatisch verzenden via het Peppol-netwerk komt in de volgende stap; tot die tijd kun je het bestand naar je klant of je boekhouder sturen.",
+    "ehfFailed": "Het EHF-bestand kon niet worden gemaakt. Probeer het opnieuw."
   }
 }

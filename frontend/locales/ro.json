@@ -523,7 +523,8 @@
         "ro": "e-Factura (ANAF) și Registrele PFA apar în meniu.",
         "later": "Modulul fiscal al acestei țări e în pregătire. Până atunci, aplicația nu arată nimic fiscal pentru ea.",
         "other": "Aplicația nu are încă module fiscale pentru această țară.",
-        "none": "Alege țara ca să vezi ce module fiscale primești."
+        "none": "Alege țara ca să vezi ce module fiscale primești.",
+        "no": "Verificarea facturilor după bokføringsforskriften e activă (meniul fiscal). Trimiterea EHF urmează."
       }
     },
     "privacy": {
@@ -819,6 +820,13 @@
       "hint": "Pentru factura trimisă la ANAF. CNP-ul nu e obligatoriu: dacă clientul nu-l dă, factura pleacă fără el.",
       "country": "Țara",
       "euVat": "Cod TVA al firmei (ex. DE123456789)"
+    },
+    "no": {
+      "street": "Adresa (stradă, număr)",
+      "postal": "Cod poștal",
+      "city": "Localitatea",
+      "orgNr": "Org.nr (doar pentru firme)",
+      "hint": "Pentru factura norvegiană: adresa clientului (sau org.nr-ul firmei) e obligatorie pe factură."
     }
   },
   "work": {
@@ -930,6 +938,10 @@
         "photos": "poze",
         "estimatedMaterials": "materiale estimate"
       }
+    },
+    "site": {
+      "address": "Adresa lucrării (dacă e alta decât a clientului)",
+      "hint": "Apare pe factură ca loc al livrării. Dacă rămâne gol, se folosește adresa clientului."
     }
   },
   "estimating": {
@@ -1263,7 +1275,20 @@
     },
     "invoiceCreatedTitle": "Factura a fost creată",
     "invoiceCreatedText": "Factura {{number}} a fost creată cu succes. Vei fi direcționat către pagina Facturi, unde o găsești evidențiată.",
-    "viewInvoiceAction": "Vezi Factura"
+    "viewInvoiceAction": "Vezi Factura",
+    "goToInvoice": "Mergi la factură",
+    "invoiceHelp": {
+      "link": "Cum facturezi oferta",
+      "eyebrow": "Facturare",
+      "title": "Cum facturezi oferta",
+      "lead": "Butonul Facturează apare singur, pe rândul ofertei, în momentul în care oferta devine Acceptată.",
+      "step1": "Trimiți oferta clientului pe email (butonul verde cu avion).",
+      "step2": "Clientul o acceptă online, din email. Sau o marchezi tu ca Acceptată, dacă ți-a spus pe hârtie sau la telefon.",
+      "step3": "Pe rândul ofertei, la Acțiuni, apare butonul Facturează. Un clic și factura e gata, ca Schiță, iar aplicația te duce direct în Facturi, cu factura evidențiată. Acolo o verifici și o trimiți clientului.",
+      "note": "După aceea, pe rândul ofertei, butonul devine iconița „Mergi la factură” și te duce oricând la factură, în Facturi. O ofertă primește o singură factură.",
+      "demoLabel": "Așa apare, pe rândul ofertei:",
+      "gotIt": "Am înțeles"
+    }
   },
   "acceptedQuotes": {
     "loadingList": "Se încarcă ofertele acceptate...",
@@ -1538,7 +1563,18 @@
       "blockedTitle": "{{name}} nu poate fi șters definitiv",
       "blockedHint": "Îl poți păstra aici, în Materiale Șterse, sau în arhivă."
     },
-    "tabLabel": "Materiale"
+    "tabLabel": "Materiale",
+    "workState": {
+      "title": "Situația lucrărilor",
+      "completedOne": "1 lucrare finalizată",
+      "completedMany": "{{count}} lucrări finalizate",
+      "cancelledOne": "1 lucrare anulată",
+      "cancelledMany": "{{count}} lucrări anulate",
+      "archivedOne": "1 lucrare arhivată",
+      "archivedMany": "{{count}} lucrări arhivate",
+      "deletedOne": "1 lucrare ștearsă",
+      "deletedMany": "{{count}} lucrări șterse"
+    }
   },
   "electricalWorkTypes": {
     "newInstallation": "Instalație electrică nouă",
@@ -4654,7 +4690,16 @@
       "DELIVERY_PLACE_MISSING": "Lipsește locul livrării. Pune adresa lucrării (sau a clientului).",
       "ISSUED_LATE": "Factura a fost emisă la mai mult de o lună după livrare (regula: cel târziu la o lună).",
       "VAT_ON_NON_VAT_INVOICE": "Factura are MVA, dar firma ta nu e înregistrată în MVA.",
-      "VAT_NOT_IN_NOK": "Factura e în {{currency}} cu MVA. MVA trebuie scris și în coroane norvegiene."
-    }
+      "VAT_NOT_IN_NOK": "Factura e în {{currency}} cu MVA. MVA trebuie scris și în coroane norvegiene.",
+      "EHF_BUYER_ORGNR_MISSING": "EHF se trimite doar între firme: clientul are nevoie de org.nr (9 cifre). Scrie-l în fișa clientului.",
+      "EHF_BANK_ACCOUNT_MISSING": "Lipsește contul bancar al firmei (IBAN sau numărul de cont). Scrie-l în Date Firmă."
+    },
+    "ehf": "EHF",
+    "ehfTitle": "Descarcă fișierul EHF (Peppol BIS Billing 3.0)",
+    "ehfModalTitle": "EHF pentru factura {{number}}",
+    "ehfNotReady": "Ca să faci fișierul EHF, repară întâi:",
+    "ehfDone": "Fișierul EHF a fost descărcat.",
+    "ehfNote": "E factura electronică pentru firmele din Norvegia (Peppol BIS Billing 3.0), verificată cu validatorul oficial anskaffelser.dev. Trimiterea automată prin rețeaua Peppol vine în pasul următor; până atunci poți trimite fișierul clientului sau contabilului.",
+    "ehfFailed": "Fișierul EHF nu s-a putut face. Încearcă din nou."
   }
 }

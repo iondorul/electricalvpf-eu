@@ -529,7 +529,8 @@
         "ro": "e-Factura (ANAF) og PFA-registrene vises i menyen.",
         "later": "Skattemodulen for dette landet er under arbeid. Inntil da viser appen ingenting skatterelatert for det.",
         "other": "Appen har ennå ingen skattemoduler for dette landet.",
-        "none": "Velg landet for å se hvilke skattemoduler du får."
+        "none": "Velg landet for å se hvilke skattemoduler du får.",
+        "no": "Fakturakontroll etter bokføringsforskriften er aktiv (skattemenyen). Sending via EHF kommer."
       }
     },
     "privacy": {
@@ -813,6 +814,13 @@
       "workActivity": "Oppdrag startet eller fullført",
       "shared": "Dokumenter som også er knyttet til en annen kunde",
       "handoverSent": "Overleveringsprotokoller sendt eller signert"
+    },
+    "no": {
+      "street": "Adresse (gate, nummer)",
+      "postal": "Postnummer",
+      "city": "Poststed",
+      "orgNr": "Org.nr (kun for foretak)",
+      "hint": "For norsk faktura: kundens adresse (eller foretakets org.nr) må stå på fakturaen."
     }
   },
   "work": {
@@ -923,6 +931,10 @@
         "photos": "bilder",
         "estimatedMaterials": "estimerte materialer"
       }
+    },
+    "site": {
+      "address": "Adresse for oppdraget (hvis annen enn kundens)",
+      "hint": "Vises på fakturaen som leveringssted. Står feltet tomt, brukes kundens adresse."
     }
   },
   "estimating": {
@@ -1256,7 +1268,20 @@
     },
     "invoiceCreatedTitle": "Fakturaen er opprettet",
     "invoiceCreatedText": "Faktura {{number}} ble opprettet. Du blir sendt til Fakturaer-siden, der den er uthevet.",
-    "viewInvoiceAction": "Se faktura"
+    "viewInvoiceAction": "Se faktura",
+    "goToInvoice": "Gå til fakturaen",
+    "invoiceHelp": {
+      "link": "Slik fakturerer du tilbudet",
+      "eyebrow": "Fakturering",
+      "title": "Slik fakturerer du tilbudet",
+      "lead": "Knappen Fakturer vises av seg selv, på raden til tilbudet, i det øyeblikket tilbudet blir Akseptert.",
+      "step1": "Du sender tilbudet til kunden på e-post (den grønne knappen med papirflyet).",
+      "step2": "Kunden godtar det på nett, fra e-posten. Eller du setter det selv til Akseptert, hvis kunden sa ja på papir eller på telefon.",
+      "step3": "På raden til tilbudet, under Handlinger, vises knappen Fakturer. Ett klikk, og fakturaen er klar, som Utkast, og appen tar deg rett til Fakturaer, med fakturaen uthevet. Der sjekker du den og sender den til kunden.",
+      "note": "Etterpå blir knappen på raden til tilbudet ikonet «Gå til fakturaen», og det tar deg alltid til fakturaen, i Fakturaer. Et tilbud får én faktura.",
+      "demoLabel": "Slik vises den, på raden til tilbudet:",
+      "gotIt": "Skjønner"
+    }
   },
   "acceptedQuotes": {
     "loadingList": "Laster aksepterte tilbud...",
@@ -1531,7 +1556,18 @@
       "blockedTitle": "{{name}} kan ikke slettes permanent",
       "blockedHint": "Du kan beholde det her, i Slettede Materialer, eller i arkivet."
     },
-    "tabLabel": "Materialer"
+    "tabLabel": "Materialer",
+    "workState": {
+      "title": "Dine oppdrag",
+      "completedOne": "1 fullført oppdrag",
+      "completedMany": "{{count}} fullførte oppdrag",
+      "cancelledOne": "1 kansellert oppdrag",
+      "cancelledMany": "{{count}} kansellerte oppdrag",
+      "archivedOne": "1 arkivert oppdrag",
+      "archivedMany": "{{count}} arkiverte oppdrag",
+      "deletedOne": "1 slettet oppdrag",
+      "deletedMany": "{{count}} slettede oppdrag"
+    }
   },
   "reports": {
     "period": "Periode",
@@ -3559,7 +3595,16 @@
       "DELIVERY_PLACE_MISSING": "Leveringssted mangler. Sett adressen til arbeidet (eller kundens adresse).",
       "ISSUED_LATE": "Fakturaen ble utstedt mer enn én måned etter levering (regelen: senest én måned etter).",
       "VAT_ON_NON_VAT_INVOICE": "Fakturaen har MVA, men firmaet ditt er ikke registrert i Merverdiavgiftsregisteret.",
-      "VAT_NOT_IN_NOK": "Fakturaen er i {{currency}} med MVA. MVA må også angis i norske kroner."
-    }
+      "VAT_NOT_IN_NOK": "Fakturaen er i {{currency}} med MVA. MVA må også angis i norske kroner.",
+      "EHF_BUYER_ORGNR_MISSING": "EHF sendes bare mellom bedrifter: kunden trenger et org.nr (9 sifre). Legg det inn på kunden.",
+      "EHF_BANK_ACCOUNT_MISSING": "Bankkontoen til firmaet mangler (IBAN eller kontonummer). Legg den inn i Firmaopplysninger."
+    },
+    "ehf": "EHF",
+    "ehfTitle": "Last ned EHF-filen (Peppol BIS Billing 3.0)",
+    "ehfModalTitle": "EHF for faktura {{number}}",
+    "ehfNotReady": "For å lage EHF-filen må du først rette:",
+    "ehfDone": "EHF-filen er lastet ned.",
+    "ehfNote": "Dette er den elektroniske fakturaen for bedrifter i Norge (Peppol BIS Billing 3.0), kontrollert med den offisielle validatoren på anskaffelser.dev. Automatisk sending gjennom Peppol-nettverket kommer i neste steg; inntil da kan du sende filen til kunden eller regnskapsføreren.",
+    "ehfFailed": "EHF-filen kunne ikke lages. Prøv igjen."
   }
 }

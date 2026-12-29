@@ -45,19 +45,17 @@ const translations = {
     heroProof4Text:
       "Your data is kept in Europe, protected by GDPR. Traffic is encrypted and your account can use two-step sign-in, so nobody gets into your work.",
     aiSignalTitle:
-      "Built with AI. Evolving with AI.",
+      "Evolving with AI.",
     aiSignal1:
-      "ElectricalVPF is built from scratch with the help of artificial intelligence, and it keeps evolving along with it.",
+      "ElectricalVPF is developed by software specialists with vast experience in applications and businesses built from A to Z. System architecture, databases, security, payments and project management.",
     aiSignal2:
-      "As AI technologies advance, so do the possibilities to develop, optimise and innovate ElectricalVPF.",
+      "With AI, development becomes exponentially faster: programming, testing and piloting accelerated together, with every feature checked automatically before release, for one clear goal: zero bugs in production.",
     aiSignal3:
-      "More intelligence. More speed. More value for your business.",
+      "Old software holds you back, written by hand, line by line, by tired, rushed and limited people, with human errors, corrupted code and hidden problems, sometimes serious ones: bugs, security breaches, lost data and features that fail exactly when you need them most.",
     aiSignal4:
-      "We don't just build software for today. We're developing a platform ready to evolve with the technology of the future.",
+      "It's simply the evolution of technology: AI has changed the standard of speed, testing and quality in software.",
     aiSignal5:
-      "Built from scratch in 2026, ElectricalVPF benefits from continuous development that quickly turns ideas and innovations into useful features for your business.",
-    aiSignal6:
-      "Modern software that keeps evolving with AI. What an electrician is missing today can become a feature in ElectricalVPF tomorrow.",
+      "ElectricalVPF moves you forward and evolves with AI.",
     heroTitle:
       "The electrical app that turns your business from a chaotic building site into a company that runs itself.",
     explore: "Explore the Platform",
@@ -175,19 +173,17 @@ const translations = {
     heroProof4Text:
       "Datele sunt păstrate în Europa, sub protecția GDPR. Traficul e criptat, iar contul poate avea autentificare în doi pași — nu intră nimeni peste munca ta.",
     aiSignalTitle:
-      "Creat cu AI. Evoluează odată cu AI.",
+      "Evoluează odată cu AI.",
     aiSignal1:
-      "ElectricalVPF e construit de la zero, cu ajutorul inteligenței artificiale, și continuă să evolueze odată cu aceasta.",
+      "ElectricalVPF este dezvoltat de specialiști software cu experiență vastă în aplicații și afaceri construite de la A la Z. Arhitectură de sistem, baze de date, securitate, plăți și management de proiect.",
     aiSignal2:
-      "Pe măsură ce tehnologiile AI avansează, cresc și posibilitățile de dezvoltare, optimizare și inovare ale ElectricalVPF.",
+      "Cu AI, dezvoltarea devine exponențial mai rapidă: programare, testare și pilotare accelerate împreună, cu fiecare funcție verificată automat înainte de lansare, pentru un obiectiv clar: zero buguri în producție.",
     aiSignal3:
-      "Mai multă inteligență. Mai multă viteză. Mai multă valoare pentru afacerea ta.",
+      "Software-ul vechi te ține pe loc, fiind programat manual, linie cu linie, de oameni obosiți, grăbiți și limitați, cu erori umane, cod corupt și probleme ascunse, uneori grave: buguri, breșe de securitate, date pierdute și funcții care cedează exact când ai mai multă nevoie de ele.",
     aiSignal4:
-      "Nu construim doar un software pentru prezent. Dezvoltăm o platformă pregătită să evolueze odată cu tehnologia viitorului.",
+      "Este simpla evoluție a tehnologiei: AI a schimbat standardul de viteză, testare și calitate în software.",
     aiSignal5:
-      "Construit de la zero în 2026, ElectricalVPF beneficiază de un proces de dezvoltare continuă, care transformă rapid ideile și inovațiile în funcționalități utile pentru afacerea ta.",
-    aiSignal6:
-      "Software modern care evoluează continuu odată cu AI. Ce îi lipsește azi unui electrician poate deveni funcționalitate în ElectricalVPF, mâine.",
+      "ElectricalVPF te duce înainte și evoluează odată cu AI.",
     heroTitle:
       "Aplicația electrică care îți transformă firma dintr‑un șantier haotic într‑o afacere care merge singură.",
     explore: "Explorează platforma",
@@ -305,19 +301,17 @@ const translations = {
     heroProof4Text:
       "Дані зберігаються в Європі під захистом GDPR. Трафік зашифровано, а для облікового запису можна ввімкнути двоетапний вхід — ніхто не потрапить до вашої роботи.",
     aiSignalTitle:
-      "Створено з AI. Розвивається разом з AI.",
+      "Розвивається разом з AI.",
     aiSignal1:
-      "ElectricalVPF створено з нуля за допомогою штучного інтелекту, і він продовжує розвиватися разом із ним.",
+      "ElectricalVPF розробляють фахівці з програмного забезпечення з величезним досвідом у застосунках і бізнесах, створених від А до Я. Архітектура систем, бази даних, безпека, платежі та управління проєктами.",
     aiSignal2:
-      "З розвитком технологій AI зростають і можливості для розвитку, оптимізації та інновацій ElectricalVPF.",
+      "З AI розробка стає експоненційно швидшою: програмування, тестування й пілотування прискорюються разом, а кожна функція автоматично перевіряється перед випуском — з однією чіткою метою: нуль помилок у роботі.",
     aiSignal3:
-      "Більше інтелекту. Більше швидкості. Більше цінності для вашого бізнесу.",
+      "Старе програмне забезпечення тримає вас на місці: його писали вручну, рядок за рядком, втомлені, поспішні й обмежені люди — з людськими помилками, зіпсованим кодом і прихованими проблемами, іноді серйозними: збоями, дірами в безпеці, втраченими даними та функціями, які відмовляють саме тоді, коли вони найпотрібніші.",
     aiSignal4:
-      "Ми створюємо не просто програму для сьогодення. Ми розвиваємо платформу, готову рости разом із технологіями майбутнього.",
+      "Це просто еволюція технологій: AI змінив стандарт швидкості, тестування та якості в програмному забезпеченні.",
     aiSignal5:
-      "Створений з нуля у 2026 році, ElectricalVPF постійно розвивається, швидко перетворюючи ідеї та інновації на корисні функції для вашого бізнесу.",
-    aiSignal6:
-      "Сучасна програма, що постійно розвивається разом з AI. Те, чого електрику бракує сьогодні, завтра може стати функцією в ElectricalVPF.",
+      "ElectricalVPF веде вас уперед і розвивається разом з AI.",
     heroTitle:
       "Застосунок для електриків, який перетворює вашу фірму з хаотичного будмайданчика на бізнес, що працює сам.",
     explore: "Дослідити платформу",
@@ -439,19 +433,17 @@ const translations = {
     heroProof4Text:
       "Veriler Avrupa’da, GDPR koruması altında saklanır. Trafik şifrelidir ve hesabınızda iki adımlı giriş kullanılabilir — kimse işinize giremez.",
     aiSignalTitle:
-      "AI ile oluşturuldu. AI ile birlikte gelişiyor.",
+      "AI ile birlikte gelişiyor.",
     aiSignal1:
-      "ElectricalVPF, yapay zekâ yardımıyla sıfırdan oluşturuldu ve onunla birlikte gelişmeye devam ediyor.",
+      "ElectricalVPF, A'dan Z'ye kurulmuş uygulamalar ve işletmeler konusunda geniş deneyime sahip yazılım uzmanları tarafından geliştiriliyor. Sistem mimarisi, veritabanları, güvenlik, ödemeler ve proje yönetimi.",
     aiSignal2:
-      "Yapay zekâ teknolojileri ilerledikçe ElectricalVPF'yi geliştirme, iyileştirme ve yenileme olanakları da artıyor.",
+      "AI ile geliştirme katlanarak hızlanıyor: programlama, test ve pilot uygulama birlikte hızlanıyor, her işlev yayından önce otomatik olarak kontrol ediliyor; tek ve net bir hedefle: canlı sistemde sıfır hata.",
     aiSignal3:
-      "Daha fazla zekâ. Daha fazla hız. İşletmeniz için daha fazla değer.",
+      "Eski yazılımlar sizi yerinizde tutar: yorgun, aceleci ve sınırlı insanlar tarafından elle, satır satır yazılmıştır; insan hataları, bozuk kod ve gizli sorunlarla, bazen ciddi olanlarla: hatalar, güvenlik açıkları, kaybolan veriler ve tam en çok ihtiyaç duyduğunuzda çöken işlevler.",
     aiSignal4:
-      "Yalnızca bugün için yazılım üretmiyoruz. Geleceğin teknolojisiyle birlikte gelişmeye hazır bir platform geliştiriyoruz.",
+      "Bu, teknolojinin doğal evrimidir: AI, yazılımda hız, test ve kalite standardını değiştirdi.",
     aiSignal5:
-      "2026'da sıfırdan oluşturulan ElectricalVPF, fikirleri ve yenilikleri hızla işletmeniz için faydalı özelliklere dönüştüren sürekli bir geliştirme sürecinden yararlanıyor.",
-    aiSignal6:
-      "AI ile sürekli gelişen modern yazılım. Bir elektrikçinin bugün eksik olan şey, yarın ElectricalVPF'de bir özellik olabilir.",
+      "ElectricalVPF sizi ileri taşır ve AI ile birlikte gelişir.",
     heroTitle:
       "Firmanızı kaotik bir şantiyeden kendi kendine işleyen bir işletmeye dönüştüren elektrik uygulaması.",
     explore: "Platformu Keşfet",
@@ -566,19 +558,17 @@ const translations = {
     heroProof4Text:
       "Dane są przechowywane w Europie, pod ochroną RODO. Ruch jest szyfrowany, a konto może mieć logowanie dwuetapowe — nikt nie wejdzie w Twoją pracę.",
     aiSignalTitle:
-      "Stworzony z AI. Rozwija się razem z AI.",
+      "Rozwija się razem z AI.",
     aiSignal1:
-      "ElectricalVPF został zbudowany od zera z pomocą sztucznej inteligencji i nadal rozwija się razem z nią.",
+      "ElectricalVPF tworzą specjaliści od oprogramowania z ogromnym doświadczeniem w aplikacjach i firmach budowanych od A do Z. Architektura systemów, bazy danych, bezpieczeństwo, płatności i zarządzanie projektami.",
     aiSignal2:
-      "Wraz z postępem technologii AI rosną możliwości rozwoju, optymalizacji i innowacji ElectricalVPF.",
+      "Dzięki AI rozwój staje się wykładniczo szybszy: programowanie, testowanie i pilotaż przyspieszają razem, a każda funkcja jest automatycznie sprawdzana przed wdrożeniem — z jednym jasnym celem: zero błędów na produkcji.",
     aiSignal3:
-      "Więcej inteligencji. Więcej szybkości. Więcej wartości dla Twojej firmy.",
+      "Stare oprogramowanie trzyma Cię w miejscu: pisane ręcznie, linijka po linijce, przez zmęczonych, zabieganych i ograniczonych ludzi, z ludzkimi błędami, uszkodzonym kodem i ukrytymi problemami, czasem poważnymi: błędami, lukami w bezpieczeństwie, utraconymi danymi i funkcjami, które zawodzą dokładnie wtedy, gdy najbardziej ich potrzebujesz.",
     aiSignal4:
-      "Nie tworzymy oprogramowania tylko na dziś. Rozwijamy platformę gotową, by rosnąć razem z technologią przyszłości.",
+      "To po prostu ewolucja technologii: AI zmieniła standard szybkości, testowania i jakości w oprogramowaniu.",
     aiSignal5:
-      "Zbudowany od zera w 2026 roku ElectricalVPF jest stale rozwijany, co pozwala szybko zamieniać pomysły i innowacje w przydatne funkcje dla Twojej firmy.",
-    aiSignal6:
-      "Nowoczesne oprogramowanie, które stale rozwija się razem z AI. To, czego elektrykowi brakuje dziś, jutro może stać się funkcją w ElectricalVPF.",
+      "ElectricalVPF prowadzi Cię do przodu i rozwija się razem z AI.",
     heroTitle:
       "Aplikacja elektryczna, która zmienia Twoją firmę z chaotycznej budowy w biznes, który działa sam.",
     explore: "Poznaj platformę",
@@ -695,19 +685,17 @@ const translations = {
     heroProof4Text:
       "Данные хранятся в Европе под защитой GDPR. Трафик зашифрован, а для аккаунта можно включить двухэтапный вход — никто не получит доступ к вашей работе.",
     aiSignalTitle:
-      "Создано с AI. Развивается вместе с AI.",
+      "Развивается вместе с AI.",
     aiSignal1:
-      "ElectricalVPF создан с нуля с помощью искусственного интеллекта и продолжает развиваться вместе с ним.",
+      "ElectricalVPF разрабатывают специалисты по программному обеспечению с огромным опытом в приложениях и бизнесах, построенных от А до Я. Архитектура систем, базы данных, безопасность, платежи и управление проектами.",
     aiSignal2:
-      "По мере развития технологий AI растут и возможности для развития, оптимизации и инноваций ElectricalVPF.",
+      "С AI разработка становится экспоненциально быстрее: программирование, тестирование и пилотирование ускоряются вместе, а каждая функция автоматически проверяется перед выпуском — с одной ясной целью: ноль ошибок в работе.",
     aiSignal3:
-      "Больше интеллекта. Больше скорости. Больше пользы для вашего бизнеса.",
+      "Старое программное обеспечение держит вас на месте: его писали вручную, строка за строкой, уставшие, торопливые и ограниченные люди — с человеческими ошибками, испорченным кодом и скрытыми проблемами, иногда серьёзными: сбоями, дырами в безопасности, потерянными данными и функциями, которые отказывают именно тогда, когда они нужнее всего.",
     aiSignal4:
-      "Мы создаём не просто программу для настоящего. Мы развиваем платформу, готовую развиваться вместе с технологиями будущего.",
+      "Это просто эволюция технологий: AI изменил стандарт скорости, тестирования и качества в программном обеспечении.",
     aiSignal5:
-      "Созданный с нуля в 2026 году, ElectricalVPF постоянно развивается, быстро превращая идеи и инновации в полезные функции для вашего бизнеса.",
-    aiSignal6:
-      "Современная программа, которая постоянно развивается вместе с AI. То, чего электрику не хватает сегодня, завтра может стать функцией в ElectricalVPF.",
+      "ElectricalVPF ведёт вас вперёд и развивается вместе с AI.",
     heroTitle:
       "Приложение для электриков, которое превращает вашу фирму из хаотичной стройки в бизнес, который работает сам.",
     explore: "Изучить платформу",
@@ -822,19 +810,17 @@ const translations = {
     heroProof4Text:
       "I dati sono conservati in Europa, protetti dal GDPR. Il traffico è cifrato e l’account può avere l’accesso in due passaggi: nessuno entra nel tuo lavoro.",
     aiSignalTitle:
-      "Creato con l'AI. Evolve insieme all'AI.",
+      "Evolve insieme all'AI.",
     aiSignal1:
-      "ElectricalVPF è costruito da zero con l'aiuto dell'intelligenza artificiale e continua a evolvere insieme a essa.",
+      "ElectricalVPF è sviluppato da specialisti del software con una vasta esperienza in applicazioni e aziende costruite dalla A alla Z. Architettura di sistema, database, sicurezza, pagamenti e gestione dei progetti.",
     aiSignal2:
-      "Man mano che le tecnologie AI avanzano, crescono anche le possibilità di sviluppo, ottimizzazione e innovazione di ElectricalVPF.",
+      "Con l'AI lo sviluppo diventa esponenzialmente più veloce: programmazione, test e pilotaggio accelerati insieme, con ogni funzione verificata automaticamente prima del rilascio, per un obiettivo chiaro: zero bug in produzione.",
     aiSignal3:
-      "Più intelligenza. Più velocità. Più valore per la tua attività.",
+      "Il software vecchio ti tiene fermo: scritto a mano, riga per riga, da persone stanche, di fretta e limitate, con errori umani, codice corrotto e problemi nascosti, a volte gravi: bug, falle di sicurezza, dati persi e funzioni che cedono proprio quando ne hai più bisogno.",
     aiSignal4:
-      "Non costruiamo solo un software per il presente. Sviluppiamo una piattaforma pronta a evolvere con la tecnologia del futuro.",
+      "È la semplice evoluzione della tecnologia: l'AI ha cambiato lo standard di velocità, test e qualità nel software.",
     aiSignal5:
-      "Costruito da zero nel 2026, ElectricalVPF si basa su uno sviluppo continuo che trasforma rapidamente idee e innovazioni in funzioni utili per la tua attività.",
-    aiSignal6:
-      "Software moderno che evolve continuamente con l'AI. Quello che oggi manca a un elettricista domani può diventare una funzione di ElectricalVPF.",
+      "ElectricalVPF ti porta avanti ed evolve insieme all'AI.",
     heroTitle:
       "L’app elettrica che trasforma la tua impresa da un cantiere caotico in un’attività che va avanti da sola.",
     explore: "Esplora la Piattaforma",
@@ -948,19 +934,17 @@ const translations = {
     heroProof4Text:
       "De gegevens worden in Europa bewaard, beschermd door de AVG. Het verkeer is versleuteld en je account kan inloggen in twee stappen gebruiken — niemand komt zomaar bij je werk.",
     aiSignalTitle:
-      "Gemaakt met AI. Groeit mee met AI.",
+      "Groeit mee met AI.",
     aiSignal1:
-      "ElectricalVPF is vanaf nul gebouwd met hulp van kunstmatige intelligentie en blijft daarmee meegroeien.",
+      "ElectricalVPF wordt ontwikkeld door softwarespecialisten met ruime ervaring in applicaties en bedrijven die van A tot Z zijn opgebouwd. Systeemarchitectuur, databases, beveiliging, betalingen en projectmanagement.",
     aiSignal2:
-      "Naarmate AI-technologie vooruitgaat, groeien ook de mogelijkheden om ElectricalVPF te ontwikkelen, te optimaliseren en te vernieuwen.",
+      "Met AI wordt ontwikkelen exponentieel sneller: programmeren, testen en piloteren samen versneld, met elke functie automatisch gecontroleerd vóór de release, voor één duidelijk doel: nul bugs in productie.",
     aiSignal3:
-      "Meer intelligentie. Meer snelheid. Meer waarde voor je bedrijf.",
+      "Oude software houdt je tegen: met de hand geschreven, regel voor regel, door vermoeide, gehaaste en beperkte mensen, met menselijke fouten, beschadigde code en verborgen problemen, soms ernstige: bugs, beveiligingslekken, verloren gegevens en functies die het begeven precies wanneer je ze het hardst nodig hebt.",
     aiSignal4:
-      "We bouwen niet alleen software voor nu. We ontwikkelen een platform dat klaar is om mee te groeien met de technologie van de toekomst.",
+      "Het is gewoon de evolutie van technologie: AI heeft de standaard voor snelheid, testen en kwaliteit in software veranderd.",
     aiSignal5:
-      "ElectricalVPF is in 2026 vanaf nul gebouwd en wordt continu doorontwikkeld, zodat ideeën en innovaties snel nuttige functies voor je bedrijf worden.",
-    aiSignal6:
-      "Moderne software die continu meegroeit met AI. Wat een elektricien vandaag mist, kan morgen een functie in ElectricalVPF zijn.",
+      "ElectricalVPF brengt je vooruit en groeit mee met AI.",
     heroTitle:
       "De elektro-app die je bedrijf van een chaotische bouwplaats verandert in een zaak die vanzelf loopt.",
     explore: "Verken het Platform",
@@ -1074,19 +1058,17 @@ const translations = {
     heroProof4Text:
       "Dataene lagres i Europa, beskyttet av GDPR. Trafikken er kryptert, og kontoen kan ha innlogging i to trinn — ingen kommer inn i arbeidet ditt.",
     aiSignalTitle:
-      "Laget med AI. Utvikles sammen med AI.",
+      "Utvikles sammen med AI.",
     aiSignal1:
-      "ElectricalVPF er bygget fra bunnen av med hjelp fra kunstig intelligens, og fortsetter å utvikle seg sammen med den.",
+      "ElectricalVPF utvikles av programvarespesialister med bred erfaring fra applikasjoner og virksomheter bygget fra A til Å. Systemarkitektur, databaser, sikkerhet, betalinger og prosjektledelse.",
     aiSignal2:
-      "Etter hvert som AI-teknologien blir bedre, øker også mulighetene for å utvikle, optimalisere og fornye ElectricalVPF.",
+      "Med AI blir utviklingen eksponentielt raskere: programmering, testing og pilotering akselerert sammen, med hver funksjon automatisk kontrollert før lansering, for ett klart mål: null feil i produksjon.",
     aiSignal3:
-      "Mer intelligens. Mer fart. Mer verdi for bedriften din.",
+      "Gammel programvare holder deg tilbake: skrevet for hånd, linje for linje, av slitne, stressede og begrensede mennesker, med menneskelige feil, ødelagt kode og skjulte problemer, noen ganger alvorlige: feil, sikkerhetshull, tapte data og funksjoner som svikter akkurat når du trenger dem mest.",
     aiSignal4:
-      "Vi lager ikke bare programvare for i dag. Vi utvikler en plattform klar til å utvikle seg med fremtidens teknologi.",
+      "Det er rett og slett teknologiens utvikling: AI har endret standarden for hastighet, testing og kvalitet i programvare.",
     aiSignal5:
-      "ElectricalVPF er bygget fra bunnen av i 2026 og utvikles kontinuerlig, slik at ideer og nyvinninger raskt blir nyttige funksjoner for bedriften din.",
-    aiSignal6:
-      "Moderne programvare som stadig utvikles sammen med AI. Det en elektriker mangler i dag, kan bli en funksjon i ElectricalVPF i morgen.",
+      "ElectricalVPF tar deg videre og utvikler seg sammen med AI.",
     heroTitle:
       "Elektroappen som gjør firmaet ditt om fra en kaotisk byggeplass til en bedrift som går av seg selv.",
     explore: "Utforsk løsningen",
@@ -1201,19 +1183,17 @@ const translations = {
     heroProof4Text:
       "Uppgifterna lagras i Europa, skyddade av GDPR. Trafiken är krypterad och kontot kan ha inloggning i två steg — ingen kommer åt ditt arbete.",
     aiSignalTitle:
-      "Byggt med AI. Utvecklas tillsammans med AI.",
+      "Utvecklas tillsammans med AI.",
     aiSignal1:
-      "ElectricalVPF är byggt från grunden med hjälp av artificiell intelligens och fortsätter att utvecklas tillsammans med den.",
+      "ElectricalVPF utvecklas av mjukvaruspecialister med bred erfarenhet av applikationer och företag byggda från A till Ö. Systemarkitektur, databaser, säkerhet, betalningar och projektledning.",
     aiSignal2:
-      "I takt med att AI-tekniken går framåt växer också möjligheterna att utveckla, optimera och förnya ElectricalVPF.",
+      "Med AI blir utvecklingen exponentiellt snabbare: programmering, testning och pilotering accelererar tillsammans, med varje funktion automatiskt kontrollerad före lansering, för ett tydligt mål: noll buggar i produktion.",
     aiSignal3:
-      "Mer intelligens. Mer fart. Mer värde för ditt företag.",
+      "Gammal mjukvara håller dig tillbaka: skriven för hand, rad för rad, av trötta, stressade och begränsade människor, med mänskliga fel, trasig kod och dolda problem, ibland allvarliga: buggar, säkerhetshål, förlorad data och funktioner som fallerar precis när du behöver dem som mest.",
     aiSignal4:
-      "Vi bygger inte bara programvara för i dag. Vi utvecklar en plattform redo att utvecklas med framtidens teknik.",
+      "Det är helt enkelt teknikens utveckling: AI har ändrat standarden för hastighet, testning och kvalitet i mjukvara.",
     aiSignal5:
-      "ElectricalVPF är byggt från grunden 2026 och utvecklas ständigt, så att idéer och innovationer snabbt blir användbara funktioner för ditt företag.",
-    aiSignal6:
-      "Modern programvara som ständigt utvecklas med AI. Det en elektriker saknar i dag kan bli en funktion i ElectricalVPF i morgon.",
+      "ElectricalVPF för dig framåt och utvecklas tillsammans med AI.",
     heroTitle:
       "Elappen som förvandlar ditt företag från en kaotisk byggarbetsplats till en verksamhet som går av sig själv.",
     explore: "Utforska plattformen",

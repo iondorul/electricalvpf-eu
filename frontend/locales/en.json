@@ -523,7 +523,8 @@
         "ro": "e-Factura (ANAF) and the PFA registers appear in the menu.",
         "later": "The tax module for this country is being prepared. Until then, the app shows nothing tax-related for it.",
         "other": "The app has no tax modules for this country yet.",
-        "none": "Choose the country to see which tax modules you get."
+        "none": "Choose the country to see which tax modules you get.",
+        "no": "Invoice checks under bokføringsforskriften are active (fiscal menu). EHF sending comes next."
       }
     },
     "privacy": {
@@ -818,6 +819,13 @@
       "hint": "For the invoice sent to ANAF. The CNP is not required: if the client doesn't give it, the invoice goes without it.",
       "country": "Country",
       "euVat": "Company VAT code (e.g. DE123456789)"
+    },
+    "no": {
+      "street": "Address (street, number)",
+      "postal": "Postcode",
+      "city": "Town",
+      "orgNr": "Org.nr (companies only)",
+      "hint": "For a Norwegian invoice: the customer address (or the company org.nr) is required on the invoice."
     }
   },
   "work": {
@@ -928,6 +936,10 @@
         "photos": "photos",
         "estimatedMaterials": "estimated materials"
       }
+    },
+    "site": {
+      "address": "Job address (if different from the customer’s)",
+      "hint": "Shown on the invoice as the place of delivery. If left empty, the customer address is used."
     }
   },
   "estimating": {
@@ -1261,7 +1273,20 @@
     },
     "invoiceCreatedTitle": "The invoice has been created",
     "invoiceCreatedText": "Invoice {{number}} was created successfully. You will be taken to the Invoices page, where it is highlighted.",
-    "viewInvoiceAction": "View Invoice"
+    "viewInvoiceAction": "View Invoice",
+    "goToInvoice": "Go to invoice",
+    "invoiceHelp": {
+      "link": "How to invoice the offer",
+      "eyebrow": "Invoicing",
+      "title": "How to invoice the offer",
+      "lead": "The Invoice button appears by itself, on the offer's row, the moment the offer becomes Accepted.",
+      "step1": "Send the offer to your client by email (the green paper-plane button).",
+      "step2": "Your client accepts it online, from the email. Or you mark it Accepted yourself, if they agreed on paper or by phone.",
+      "step3": "On the offer's row, under Actions, the Invoice button appears. One click and the invoice is ready, as a Draft, and the app takes you straight to Invoices, with the invoice highlighted. There you check it and send it to your client.",
+      "note": "After that, on the offer's row, the button becomes the “Go to invoice” icon and takes you to the invoice, in Invoices, at any time. An offer gets one invoice.",
+      "demoLabel": "This is how it appears, on the offer's row:",
+      "gotIt": "Got it"
+    }
   },
   "acceptedQuotes": {
     "loadingList": "Loading accepted quotes...",
@@ -1536,7 +1561,18 @@
       "blockedTitle": "{{name}} cannot be permanently deleted",
       "blockedHint": "You can keep it here, in Deleted Materials, or in the archive."
     },
-    "tabLabel": "Materials"
+    "tabLabel": "Materials",
+    "workState": {
+      "title": "Your jobs",
+      "completedOne": "1 completed job",
+      "completedMany": "{{count}} completed jobs",
+      "cancelledOne": "1 cancelled job",
+      "cancelledMany": "{{count}} cancelled jobs",
+      "archivedOne": "1 archived job",
+      "archivedMany": "{{count}} archived jobs",
+      "deletedOne": "1 deleted job",
+      "deletedMany": "{{count}} deleted jobs"
+    }
   },
   "electricalWorkTypes": {
     "newInstallation": "New electrical installation",
@@ -4647,7 +4683,16 @@
       "DELIVERY_PLACE_MISSING": "The place of delivery is missing. Set the job address (or the customer address).",
       "ISSUED_LATE": "The invoice was issued more than one month after delivery (the rule: at the latest one month after).",
       "VAT_ON_NON_VAT_INVOICE": "The invoice has MVA, but your company is not registered for MVA.",
-      "VAT_NOT_IN_NOK": "The invoice is in {{currency}} with MVA. The MVA must also be stated in Norwegian kroner."
-    }
+      "VAT_NOT_IN_NOK": "The invoice is in {{currency}} with MVA. The MVA must also be stated in Norwegian kroner.",
+      "EHF_BUYER_ORGNR_MISSING": "EHF is only sent between businesses: the client needs an org.nr (9 digits). Add it to the client record.",
+      "EHF_BANK_ACCOUNT_MISSING": "Your company bank account is missing (IBAN or account number). Add it in Company Details."
+    },
+    "ehf": "EHF",
+    "ehfTitle": "Download the EHF file (Peppol BIS Billing 3.0)",
+    "ehfModalTitle": "EHF for invoice {{number}}",
+    "ehfNotReady": "To create the EHF file, first fix:",
+    "ehfDone": "The EHF file has been downloaded.",
+    "ehfNote": "This is the electronic invoice for businesses in Norway (Peppol BIS Billing 3.0), checked with the official anskaffelser.dev validator. Automatic sending through the Peppol network comes in the next step; until then you can send the file to your client or your accountant.",
+    "ehfFailed": "The EHF file could not be created. Try again."
   }
 }
