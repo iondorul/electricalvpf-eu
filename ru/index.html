@@ -45,7 +45,7 @@
     <!-- Aceeași versiune Font Awesome ca aplicația (frontend/*.html) — iconițele modulelor din secțiunea Planuri. -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/site/style.css?v=20261229-ai-next7">
+    <link rel="stylesheet" href="/site/style.css?v=20261230-title3c">
     <link rel="stylesheet" href="/site/newsletter-popup.css?v=20261021-i18n10">
     <link rel="stylesheet" href="/site/about.css?v=20261205-slow-colors">
     <link rel="stylesheet" href="/site/cosmos.css?v=20261205-mobile-title">
@@ -187,6 +187,8 @@
             <div class="header-mobile-actions">
                 <div id="help-slot-mobile" class="help-slot"></div>
                 <button id="mobile-menu-toggle" class="mobile-menu-toggle" type="button" aria-label="Открыть меню" data-i18n-aria-label="mobileMenuOpenLabel" aria-expanded="false" aria-controls="mobile-nav-drawer">☰</button>
+                <!-- „Înregistrare” cu discul (farfuria) și pe ecran îngust (30 dec 2026, PO), sub „?” și ☰. -->
+                <a href="https://electricalvpf.app/frontend/register.html?returnSite=eu" class="auth-register-mobile"><span class="auth-register-text" data-i18n="register">Регистрация</span></a>
             </div>
             <nav class="nav-links">
                 <a href="#product" data-i18n="product">Продукт</a>
@@ -423,9 +425,18 @@
                         <ellipse class="cosmos-orbit cosmos-orbit--faint" cx="260" cy="150" rx="258" ry="112"></ellipse>
                     </svg>
                     <a class="cosmos-core" href="https://electricalvpf.app/frontend/login.html?returnSite=eu" aria-label="Войти" data-i18n-aria-label="login"><svg viewBox="0 0 30 38" aria-hidden="true"><path d="M18 3 5 22h10l-3 13 13-20H15Z"></path></svg></a>
-                    <span class="cosmos-caption"><span data-about-text="era">Experiență umană · Era AI</span>
+                    <span class="cosmos-caption">
+                        <!-- „Anterioara” (30 dec 2026, PO): oglinda butonului » — simetric, ca răsăritul și apusul; punctul orbitează invers. -->
+                        <button type="button" class="ai-signal-nav ai-signal-prev" aria-label="Назад" data-i18n-aria-label="aiSignalPrev" title="Назад" data-i18n-title="aiSignalPrev">
+                            <svg viewBox="0 0 36 36" aria-hidden="true">
+                                <circle class="ai-next-ring" cx="18" cy="18" r="17.5"></circle>
+                                <g class="ai-next-orbit"><circle cx="18" cy=".5" r="1"></circle></g>
+                                <path class="ai-next-chev" d="M12 12.5 17.5 18 12 23.5M18.5 12.5 24 18l-5.5 5.5"></path>
+                            </svg>
+                        </button>
+                        <span data-about-text="era">Experiență umană · Era AI</span>
                         <!-- „Următoarea” (29 dec 2026, PO): buton cosmic » — inelul SVG își schimbă doar culoarea la hover, un punct orbitează pe el. -->
-                        <button type="button" class="ai-signal-next" aria-label="Далее" data-i18n-aria-label="aiSignalNext" title="Далее" data-i18n-title="aiSignalNext">
+                        <button type="button" class="ai-signal-nav ai-signal-next" aria-label="Далее" data-i18n-aria-label="aiSignalNext" title="Далее" data-i18n-title="aiSignalNext">
                             <svg viewBox="0 0 36 36" aria-hidden="true">
                                 <defs><linearGradient id="aiNextGrad" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffc107"></stop><stop offset=".5" stop-color="#a78bfa"></stop><stop offset="1" stop-color="#22d3ee"></stop></linearGradient></defs>
                                 <circle class="ai-next-ring" cx="18" cy="18" r="17.5"></circle>
@@ -439,11 +450,11 @@
                      (Google, cititoare de ecran); fără mișcare (prefers-reduced-motion) frazele stau una sub alta.
                      Despre CUM e făcut softul — NU o funcție AI pentru utilizator. -->
                 <section class="ai-signal" aria-labelledby="aiSignalTitle">
-                    <h2 class="ai-signal-title" id="aiSignalTitle"><span data-line="0" data-i18n="aiSignalTitle1">Специалисты по ПО в электротехнической отрасли.</span><span data-line="1" data-i18n="aiSignalTitle2">Скорость AI, каждая функция протестирована, ноль ошибок.</span><span data-line="2" data-i18n="aiSignalTitle3">AI. За пределами ручного программирования.</span><span data-line="3" data-i18n="aiSignalTitle4">AI. Новый стандарт в ПО.</span><span data-line="4" data-main="" data-i18n="aiSignalTitle">Развивается вместе с AI.</span><span data-line="5" data-i18n="aiSignalTitle6">Инженерия и доверие.</span></h2>
+                    <h2 class="ai-signal-title" id="aiSignalTitle"><span data-line="0" data-i18n="aiSignalTitle1">ПО в электротехнической отрасли</span><span data-line="1" data-i18n="aiSignalTitle2">Скорость AI, каждая функция протестирована, ноль ошибок</span><span data-line="2" data-i18n="aiSignalTitle3">Искусственный интеллект, за пределами человеческих возможностей</span><span data-line="3" data-i18n="aiSignalTitle4">AI. Новый стандарт в ПО</span><span data-line="4" data-main="" data-i18n="aiSignalTitle">Развивается вместе с AI</span><span data-line="5" data-i18n="aiSignalTitle6">Инженерия и доверие</span></h2>
                     <div class="ai-signal-stage">
-                        <p class="ai-signal-line is-active" data-i18n="aiSignal1">ElectricalVPF разрабатывают специалисты по программному обеспечению, которые работают в электротехнической отрасли и ежедневно используют его в своей работе, с огромным опытом полного цикла разработки бизнес-приложений, от архитектуры до запуска: базы данных, безопасность, платежи и управление проектами.</p>
+                        <p class="ai-signal-line is-active" data-i18n="aiSignal1">ElectricalVPF разрабатывают специалисты по программному обеспечению, работающие в электротехнической отрасли, с огромным опытом разработки бизнес- и промышленных приложений, от архитектуры и баз данных до разработки, тестирования и запуска в эксплуатацию.</p>
                         <p class="ai-signal-line" data-i18n="aiSignal2">С AI разработка становится экспоненциально быстрее: программирование, тестирование и пилотирование ускоряются вместе, а каждая функция автоматически проверяется перед выпуском — с одной ясной целью: ноль ошибок в работе.</p>
-                        <p class="ai-signal-line" data-i18n="aiSignal3">Старое программное обеспечение держит вас на месте: его писали вручную, строка за строкой, уставшие, торопливые и ограниченные люди — с человеческими ошибками, испорченным кодом и скрытыми проблемами, иногда серьёзными: сбоями, дырами в безопасности, потерянными данными и функциями, которые отказывают именно тогда, когда они нужнее всего.</p>
+                        <p class="ai-signal-line" data-i18n="aiSignal3">Старое программное обеспечение держит вас на месте: его писали вручную, строка за строкой, люди, склонные к ошибкам, — с испорченным кодом и скрытыми проблемами, иногда серьёзными: сбоями, дырами в безопасности, потерянными данными и функциями, которые отказывают именно тогда, когда они нужнее всего.</p>
                         <p class="ai-signal-line" data-i18n="aiSignal4">Это просто эволюция технологий: AI изменил стандарт скорости, тестирования и качества в программном обеспечении.</p>
                         <p class="ai-signal-line ai-signal-line--strong" data-i18n="aiSignal5">ElectricalVPF ведёт вас вперёд и развивается вместе с AI.</p>
                         <p class="ai-signal-line" data-i18n="aiSignal6">Создан с профессиональной инженерией и управлением проектами. Продаётся с доверием человека из профессии, который пользуется им каждый день.</p>
@@ -863,14 +874,14 @@
     <!-- Scripturi -->
     <!-- config.js e fișierul aplicației (nemodificat): de aici vine API_BASE_URL folosit la verificarea sesiunii. -->
     <script src="/frontend/js/config.js?v=20261225-company-country"></script>
-    <script src="/site/translations.js?v=20261229-ai-next7"></script>
+    <script src="/site/translations.js?v=20261230-title3c"></script>
     <script src="/site/plans-i18n.js?v=20261202-ro-modules"></script>
     <script src="/site/proofs-i18n.js?v=no-copy-review-1"></script>
     <script src="/site/language-dropdown.js?v=20261225-no-us"></script>
     <script src="/site/help-menu.js?v=20260929-mail-choices"></script>
     <script src="/site/about.js?v=20261227-flow"></script>
     <script src="/site/cosmos.js?v=20260929-cosmos" defer=""></script>
-    <script src="/site/ai-signal.js?v=20261229-ai-next7" defer=""></script>
+    <script src="/site/ai-signal.js?v=20261230-title3c" defer=""></script>
     <script src="/site/hero-align.js?v=20261205-ai-signal2" defer=""></script>
     <script src="/site/plans.js?v=20261202-ro-modules"></script>
     <script src="https://electricalvpf.app/frontend/js/plan-allowances.js?v=20261015-shared-outlines"></script>

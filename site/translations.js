@@ -45,24 +45,25 @@ const translations = {
     heroProof4Text:
       "Your data is kept in Europe, protected by GDPR. Traffic is encrypted and your account can use two-step sign-in, so nobody gets into your work.",
     aiSignalTitle1:
-      "Software specialists in the electrical field.",
+      "Software in the electrical field",
     aiSignalTitle2:
-      "AI speed, every feature tested, zero errors.",
+      "AI speed, every feature tested, zero errors",
     aiSignalTitle3:
-      "AI. Beyond the limits of manual programming.",
+      "Artificial intelligence, beyond human limits",
     aiSignalTitle4:
-      "AI. The new standard in software.",
+      "AI. The new standard in software",
     aiSignalTitle6:
-      "Engineering and trust.",
+      "Engineering and trust",
+    aiSignalPrev: "Previous",
     aiSignalNext: "Next",
     aiSignalTitle:
-      "Evolving with AI.",
+      "Evolving with AI",
     aiSignal1:
-      "ElectricalVPF is developed by software specialists who work in the electrical trade and use it in their own daily work, with vast experience in the end-to-end development of business applications, from architecture to launch: databases, security, payments and project management.",
+      "ElectricalVPF is developed by software specialists active in the electrical field, with vast experience in developing business and industrial applications, from architecture and databases to development, testing and going live.",
     aiSignal2:
       "With AI, development becomes exponentially faster: programming, testing and piloting accelerated together, with every feature checked automatically before release, for one clear goal: zero bugs in production.",
     aiSignal3:
-      "Old software holds you back, written by hand, line by line, by tired, rushed and limited people, with human errors, corrupted code and hidden problems, sometimes serious ones: bugs, security breaches, lost data and features that fail exactly when you need them most.",
+      "Old software holds you back, written by hand, line by line, by people prone to mistakes, corrupted code and hidden problems, sometimes serious ones, bugs, security breaches, lost data and features that fail exactly when you need them most.",
     aiSignal4:
       "It's simply the evolution of technology: AI has changed the standard of speed, testing and quality in software.",
     aiSignal5:
@@ -186,24 +187,25 @@ const translations = {
     heroProof4Text:
       "Datele sunt păstrate în Europa, sub protecția GDPR. Traficul e criptat, iar contul poate avea autentificare în doi pași — nu intră nimeni peste munca ta.",
     aiSignalTitle1:
-      "Specialiști software în domeniul electric.",
+      "Software în domeniul electric",
     aiSignalTitle2:
-      "Viteză AI, fiecare funcție testată, zero erori.",
+      "Viteză AI, fiecare funcție testată, zero erori",
     aiSignalTitle3:
-      "AI. Dincolo de limitările programării manuale.",
+      "Inteligența artificială, dincolo de limitările umane",
     aiSignalTitle4:
-      "AI. Noul standard în software.",
+      "AI. Noul standard în software",
     aiSignalTitle6:
-      "Inginerie și încredere.",
+      "Inginerie și încredere",
+    aiSignalPrev: "Anterioara",
     aiSignalNext: "Următoarea",
     aiSignalTitle:
-      "Evoluează odată cu AI.",
+      "Evoluează odată cu AI",
     aiSignal1:
-      "ElectricalVPF este dezvoltat de specialiști software care lucrează în domeniul electric și îl folosesc în activitatea lor zilnică, cu experiență vastă în dezvoltarea integrală a aplicațiilor pentru afaceri, de la arhitectură la lansare: baze de date, securitate, plăți și management de proiect.",
+      "ElectricalVPF este dezvoltat de specialiști software care activează în domeniul electric, cu experiență vastă în dezvoltarea aplicațiilor de afaceri și industriale, de la arhitectură și baze de date la dezvoltare, testare și punere în producție.",
     aiSignal2:
       "Cu AI, dezvoltarea devine exponențial mai rapidă: programare, testare și pilotare accelerate împreună, cu fiecare funcție verificată automat înainte de lansare, pentru un obiectiv clar: zero buguri în producție.",
     aiSignal3:
-      "Software-ul vechi te ține pe loc, fiind programat manual, linie cu linie, de oameni obosiți, grăbiți și limitați, cu erori umane, cod corupt și probleme ascunse, uneori grave: buguri, breșe de securitate, date pierdute și funcții care cedează exact când ai mai multă nevoie de ele.",
+      "Software-ul vechi te ține pe loc, fiind programat manual, linie cu linie, de oameni supuși greșelilor, cod corupt și probleme ascunse, uneori grave, buguri, breșe de securitate, date pierdute și funcții care cedează exact când ai mai multă nevoie de ele.",
     aiSignal4:
       "Este simpla evoluție a tehnologiei: AI a schimbat standardul de viteză, testare și calitate în software.",
     aiSignal5:
@@ -327,24 +329,25 @@ const translations = {
     heroProof4Text:
       "Дані зберігаються в Європі під захистом GDPR. Трафік зашифровано, а для облікового запису можна ввімкнути двоетапний вхід — ніхто не потрапить до вашої роботи.",
     aiSignalTitle1:
-      "Фахівці з програмного забезпечення в електротехнічній галузі.",
+      "Програмне забезпечення в електротехнічній галузі",
     aiSignalTitle2:
-      "Швидкість AI, кожна функція протестована, нуль помилок.",
+      "Швидкість AI, кожна функція протестована, нуль помилок",
     aiSignalTitle3:
-      "AI. Поза межами ручного програмування.",
+      "Штучний інтелект, поза людськими межами",
     aiSignalTitle4:
-      "AI. Новий стандарт у програмному забезпеченні.",
+      "AI. Новий стандарт у програмному забезпеченні",
     aiSignalTitle6:
-      "Інженерія і довіра.",
+      "Інженерія і довіра",
+    aiSignalPrev: "Назад",
     aiSignalNext: "Далі",
     aiSignalTitle:
-      "Розвивається разом з AI.",
+      "Розвивається разом з AI",
     aiSignal1:
-      "ElectricalVPF розробляють фахівці з програмного забезпечення, які працюють в електротехнічній галузі й щодня користуються ним у власній роботі, з величезним досвідом повного циклу розробки бізнес-застосунків, від архітектури до запуску: бази даних, безпека, платежі та управління проєктами.",
+      "ElectricalVPF розробляють фахівці з програмного забезпечення, які працюють в електротехнічній галузі, з величезним досвідом розробки бізнес- та промислових застосунків, від архітектури й баз даних до розробки, тестування та запуску в роботу.",
     aiSignal2:
       "З AI розробка стає експоненційно швидшою: програмування, тестування й пілотування прискорюються разом, а кожна функція автоматично перевіряється перед випуском — з однією чіткою метою: нуль помилок у роботі.",
     aiSignal3:
-      "Старе програмне забезпечення тримає вас на місці: його писали вручну, рядок за рядком, втомлені, поспішні й обмежені люди — з людськими помилками, зіпсованим кодом і прихованими проблемами, іноді серйозними: збоями, дірами в безпеці, втраченими даними та функціями, які відмовляють саме тоді, коли вони найпотрібніші.",
+      "Старе програмне забезпечення тримає вас на місці: його писали вручну, рядок за рядком, люди, схильні до помилок, — зі зіпсованим кодом і прихованими проблемами, іноді серйозними: збоями, дірами в безпеці, втраченими даними та функціями, які відмовляють саме тоді, коли вони найпотрібніші.",
     aiSignal4:
       "Це просто еволюція технологій: AI змінив стандарт швидкості, тестування та якості в програмному забезпеченні.",
     aiSignal5:
@@ -472,24 +475,25 @@ const translations = {
     heroProof4Text:
       "Veriler Avrupa’da, GDPR koruması altında saklanır. Trafik şifrelidir ve hesabınızda iki adımlı giriş kullanılabilir — kimse işinize giremez.",
     aiSignalTitle1:
-      "Elektrik alanında yazılım uzmanları.",
+      "Elektrik alanında yazılım",
     aiSignalTitle2:
-      "AI hızı, her özellik test edildi, sıfır hata.",
+      "AI hızı, her özellik test edildi, sıfır hata",
     aiSignalTitle3:
-      "AI. Manuel programlamanın sınırlarının ötesinde.",
+      "Yapay zekâ, insan sınırlarının ötesinde",
     aiSignalTitle4:
-      "AI. Yazılımda yeni standart.",
+      "AI. Yazılımda yeni standart",
     aiSignalTitle6:
-      "Mühendislik ve güven.",
+      "Mühendislik ve güven",
+    aiSignalPrev: "Önceki",
     aiSignalNext: "Sonraki",
     aiSignalTitle:
-      "AI ile birlikte gelişiyor.",
+      "AI ile birlikte gelişiyor",
     aiSignal1:
-      "ElectricalVPF, elektrik sektöründe çalışan ve onu günlük işlerinde kullanan, mimariden lansmana kadar iş uygulamalarının uçtan uca geliştirilmesinde geniş deneyime sahip yazılım uzmanları tarafından geliştiriliyor: veritabanları, güvenlik, ödemeler ve proje yönetimi.",
+      "ElectricalVPF, elektrik sektöründe faaliyet gösteren, mimari ve veritabanlarından geliştirme, test ve canlıya almaya kadar iş ve endüstriyel uygulamaların geliştirilmesinde geniş deneyime sahip yazılım uzmanları tarafından geliştiriliyor.",
     aiSignal2:
       "AI ile geliştirme katlanarak hızlanıyor: programlama, test ve pilot uygulama birlikte hızlanıyor, her işlev yayından önce otomatik olarak kontrol ediliyor; tek ve net bir hedefle: canlı sistemde sıfır hata.",
     aiSignal3:
-      "Eski yazılımlar sizi yerinizde tutar: yorgun, aceleci ve sınırlı insanlar tarafından elle, satır satır yazılmıştır; insan hataları, bozuk kod ve gizli sorunlarla, bazen ciddi olanlarla: hatalar, güvenlik açıkları, kaybolan veriler ve tam en çok ihtiyaç duyduğunuzda çöken işlevler.",
+      "Eski yazılımlar sizi yerinizde tutar: hata yapmaya yatkın insanlar tarafından elle, satır satır yazılmıştır; bozuk kod ve gizli sorunlarla, bazen ciddi olanlarla: hatalar, güvenlik açıkları, kaybolan veriler ve tam en çok ihtiyaç duyduğunuzda çöken işlevler.",
     aiSignal4:
       "Bu, teknolojinin doğal evrimidir: AI, yazılımda hız, test ve kalite standardını değiştirdi.",
     aiSignal5:
@@ -610,24 +614,25 @@ const translations = {
     heroProof4Text:
       "Dane są przechowywane w Europie, pod ochroną RODO. Ruch jest szyfrowany, a konto może mieć logowanie dwuetapowe — nikt nie wejdzie w Twoją pracę.",
     aiSignalTitle1:
-      "Specjaliści od oprogramowania w branży elektrycznej.",
+      "Oprogramowanie w branży elektrycznej",
     aiSignalTitle2:
-      "Szybkość AI, każda funkcja przetestowana, zero błędów.",
+      "Szybkość AI, każda funkcja przetestowana, zero błędów",
     aiSignalTitle3:
-      "AI. Poza granicami ręcznego programowania.",
+      "Sztuczna inteligencja, poza ludzkimi ograniczeniami",
     aiSignalTitle4:
-      "AI. Nowy standard w oprogramowaniu.",
+      "AI. Nowy standard w oprogramowaniu",
     aiSignalTitle6:
-      "Inżynieria i zaufanie.",
+      "Inżynieria i zaufanie",
+    aiSignalPrev: "Wstecz",
     aiSignalNext: "Dalej",
     aiSignalTitle:
-      "Rozwija się razem z AI.",
+      "Rozwija się razem z AI",
     aiSignal1:
-      "ElectricalVPF tworzą specjaliści od oprogramowania, którzy pracują w branży elektrycznej i używają go na co dzień we własnej pracy, z ogromnym doświadczeniem w kompleksowym tworzeniu aplikacji biznesowych, od architektury po wdrożenie: bazy danych, bezpieczeństwo, płatności i zarządzanie projektami.",
+      "ElectricalVPF tworzą specjaliści od oprogramowania, działający w branży elektrycznej, z ogromnym doświadczeniem w tworzeniu aplikacji biznesowych i przemysłowych, od architektury i baz danych po programowanie, testy i wdrożenie produkcyjne.",
     aiSignal2:
       "Dzięki AI rozwój staje się wykładniczo szybszy: programowanie, testowanie i pilotaż przyspieszają razem, a każda funkcja jest automatycznie sprawdzana przed wdrożeniem — z jednym jasnym celem: zero błędów na produkcji.",
     aiSignal3:
-      "Stare oprogramowanie trzyma Cię w miejscu: pisane ręcznie, linijka po linijce, przez zmęczonych, zabieganych i ograniczonych ludzi, z ludzkimi błędami, uszkodzonym kodem i ukrytymi problemami, czasem poważnymi: błędami, lukami w bezpieczeństwie, utraconymi danymi i funkcjami, które zawodzą dokładnie wtedy, gdy najbardziej ich potrzebujesz.",
+      "Stare oprogramowanie trzyma Cię w miejscu: pisane ręcznie, linijka po linijce, przez ludzi podatnych na błędy, z uszkodzonym kodem i ukrytymi problemami, czasem poważnymi: błędami, lukami w bezpieczeństwie, utraconymi danymi i funkcjami, które zawodzą dokładnie wtedy, gdy najbardziej ich potrzebujesz.",
     aiSignal4:
       "To po prostu ewolucja technologii: AI zmieniła standard szybkości, testowania i jakości w oprogramowaniu.",
     aiSignal5:
@@ -750,24 +755,25 @@ const translations = {
     heroProof4Text:
       "Данные хранятся в Европе под защитой GDPR. Трафик зашифрован, а для аккаунта можно включить двухэтапный вход — никто не получит доступ к вашей работе.",
     aiSignalTitle1:
-      "Специалисты по ПО в электротехнической отрасли.",
+      "ПО в электротехнической отрасли",
     aiSignalTitle2:
-      "Скорость AI, каждая функция протестирована, ноль ошибок.",
+      "Скорость AI, каждая функция протестирована, ноль ошибок",
     aiSignalTitle3:
-      "AI. За пределами ручного программирования.",
+      "Искусственный интеллект, за пределами человеческих возможностей",
     aiSignalTitle4:
-      "AI. Новый стандарт в ПО.",
+      "AI. Новый стандарт в ПО",
     aiSignalTitle6:
-      "Инженерия и доверие.",
+      "Инженерия и доверие",
+    aiSignalPrev: "Назад",
     aiSignalNext: "Далее",
     aiSignalTitle:
-      "Развивается вместе с AI.",
+      "Развивается вместе с AI",
     aiSignal1:
-      "ElectricalVPF разрабатывают специалисты по программному обеспечению, которые работают в электротехнической отрасли и ежедневно используют его в своей работе, с огромным опытом полного цикла разработки бизнес-приложений, от архитектуры до запуска: базы данных, безопасность, платежи и управление проектами.",
+      "ElectricalVPF разрабатывают специалисты по программному обеспечению, работающие в электротехнической отрасли, с огромным опытом разработки бизнес- и промышленных приложений, от архитектуры и баз данных до разработки, тестирования и запуска в эксплуатацию.",
     aiSignal2:
       "С AI разработка становится экспоненциально быстрее: программирование, тестирование и пилотирование ускоряются вместе, а каждая функция автоматически проверяется перед выпуском — с одной ясной целью: ноль ошибок в работе.",
     aiSignal3:
-      "Старое программное обеспечение держит вас на месте: его писали вручную, строка за строкой, уставшие, торопливые и ограниченные люди — с человеческими ошибками, испорченным кодом и скрытыми проблемами, иногда серьёзными: сбоями, дырами в безопасности, потерянными данными и функциями, которые отказывают именно тогда, когда они нужнее всего.",
+      "Старое программное обеспечение держит вас на месте: его писали вручную, строка за строкой, люди, склонные к ошибкам, — с испорченным кодом и скрытыми проблемами, иногда серьёзными: сбоями, дырами в безопасности, потерянными данными и функциями, которые отказывают именно тогда, когда они нужнее всего.",
     aiSignal4:
       "Это просто эволюция технологий: AI изменил стандарт скорости, тестирования и качества в программном обеспечении.",
     aiSignal5:
@@ -888,24 +894,25 @@ const translations = {
     heroProof4Text:
       "I dati sono conservati in Europa, protetti dal GDPR. Il traffico è cifrato e l’account può avere l’accesso in due passaggi: nessuno entra nel tuo lavoro.",
     aiSignalTitle1:
-      "Specialisti del software nel settore elettrico.",
+      "Software nel settore elettrico",
     aiSignalTitle2:
-      "Velocità AI, ogni funzione testata, zero errori.",
+      "Velocità AI, ogni funzione testata, zero errori",
     aiSignalTitle3:
-      "AI. Oltre i limiti della programmazione manuale.",
+      "Intelligenza artificiale, oltre i limiti umani",
     aiSignalTitle4:
-      "AI. Il nuovo standard nel software.",
+      "AI. Il nuovo standard nel software",
     aiSignalTitle6:
-      "Ingegneria e fiducia.",
+      "Ingegneria e fiducia",
+    aiSignalPrev: "Precedente",
     aiSignalNext: "Successiva",
     aiSignalTitle:
-      "Evolve insieme all'AI.",
+      "Evolve insieme all'AI",
     aiSignal1:
-      "ElectricalVPF è sviluppato da specialisti del software che lavorano nel settore elettrico e lo usano ogni giorno nella propria attività, con una vasta esperienza nello sviluppo completo di applicazioni aziendali, dall'architettura al lancio: database, sicurezza, pagamenti e gestione dei progetti.",
+      "ElectricalVPF è sviluppato da specialisti del software attivi nel settore elettrico, con una vasta esperienza nello sviluppo di applicazioni aziendali e industriali, dall'architettura e dai database fino allo sviluppo, ai test e alla messa in produzione.",
     aiSignal2:
       "Con l'AI lo sviluppo diventa esponenzialmente più veloce: programmazione, test e pilotaggio accelerati insieme, con ogni funzione verificata automaticamente prima del rilascio, per un obiettivo chiaro: zero bug in produzione.",
     aiSignal3:
-      "Il software vecchio ti tiene fermo: scritto a mano, riga per riga, da persone stanche, di fretta e limitate, con errori umani, codice corrotto e problemi nascosti, a volte gravi: bug, falle di sicurezza, dati persi e funzioni che cedono proprio quando ne hai più bisogno.",
+      "Il software vecchio ti tiene fermo: scritto a mano, riga per riga, da persone soggette a errori, con codice corrotto e problemi nascosti, a volte gravi: bug, falle di sicurezza, dati persi e funzioni che cedono proprio quando ne hai più bisogno.",
     aiSignal4:
       "È la semplice evoluzione della tecnologia: l'AI ha cambiato lo standard di velocità, test e qualità nel software.",
     aiSignal5:
@@ -1025,24 +1032,25 @@ const translations = {
     heroProof4Text:
       "De gegevens worden in Europa bewaard, beschermd door de AVG. Het verkeer is versleuteld en je account kan inloggen in twee stappen gebruiken — niemand komt zomaar bij je werk.",
     aiSignalTitle1:
-      "Softwarespecialisten in de elektrotechniek.",
+      "Software in de elektrotechniek",
     aiSignalTitle2:
-      "AI-snelheid, elke functie getest, nul fouten.",
+      "AI-snelheid, elke functie getest, nul fouten",
     aiSignalTitle3:
-      "AI. Voorbij de grenzen van handmatig programmeren.",
+      "Kunstmatige intelligentie, voorbij menselijke grenzen",
     aiSignalTitle4:
-      "AI. De nieuwe standaard in software.",
+      "AI. De nieuwe standaard in software",
     aiSignalTitle6:
-      "Engineering en vertrouwen.",
+      "Engineering en vertrouwen",
+    aiSignalPrev: "Vorige",
     aiSignalNext: "Volgende",
     aiSignalTitle:
-      "Groeit mee met AI.",
+      "Groeit mee met AI",
     aiSignal1:
-      "ElectricalVPF wordt ontwikkeld door softwarespecialisten die in de elektrotechniek werken en het dagelijks in hun eigen werk gebruiken, met ruime ervaring in de volledige ontwikkeling van zakelijke applicaties, van architectuur tot lancering: databases, beveiliging, betalingen en projectmanagement.",
+      "ElectricalVPF wordt ontwikkeld door softwarespecialisten die actief zijn in de elektrotechniek, met ruime ervaring in de ontwikkeling van zakelijke en industriële applicaties, van architectuur en databases tot ontwikkeling, testen en livegang.",
     aiSignal2:
       "Met AI wordt ontwikkelen exponentieel sneller: programmeren, testen en piloteren samen versneld, met elke functie automatisch gecontroleerd vóór de release, voor één duidelijk doel: nul bugs in productie.",
     aiSignal3:
-      "Oude software houdt je tegen: met de hand geschreven, regel voor regel, door vermoeide, gehaaste en beperkte mensen, met menselijke fouten, beschadigde code en verborgen problemen, soms ernstige: bugs, beveiligingslekken, verloren gegevens en functies die het begeven precies wanneer je ze het hardst nodig hebt.",
+      "Oude software houdt je tegen: met de hand geschreven, regel voor regel, door mensen die fouten maken, met beschadigde code en verborgen problemen, soms ernstige: bugs, beveiligingslekken, verloren gegevens en functies die het begeven precies wanneer je ze het hardst nodig hebt.",
     aiSignal4:
       "Het is gewoon de evolutie van technologie: AI heeft de standaard voor snelheid, testen en kwaliteit in software veranderd.",
     aiSignal5:
@@ -1162,24 +1170,25 @@ const translations = {
     heroProof4Text:
       "Dataene lagres i Europa, beskyttet av GDPR. Trafikken er kryptert, og kontoen kan ha innlogging i to trinn — ingen kommer inn i arbeidet ditt.",
     aiSignalTitle1:
-      "Programvarespesialister innen elektrofaget.",
+      "Programvare innen elektrofaget",
     aiSignalTitle2:
-      "AI-fart, hver funksjon testet, null feil.",
+      "AI-fart, hver funksjon testet, null feil",
     aiSignalTitle3:
-      "AI. Forbi grensene for manuell programmering.",
+      "Kunstig intelligens, forbi menneskelige begrensninger",
     aiSignalTitle4:
-      "AI. Den nye standarden i programvare.",
+      "AI. Den nye standarden i programvare",
     aiSignalTitle6:
-      "Ingeniørkunst og tillit.",
+      "Ingeniørkunst og tillit",
+    aiSignalPrev: "Forrige",
     aiSignalNext: "Neste",
     aiSignalTitle:
-      "Utvikles sammen med AI.",
+      "Utvikles sammen med AI",
     aiSignal1:
-      "ElectricalVPF utvikles av programvarespesialister som jobber i elektrobransjen og bruker det i sitt daglige arbeid, med bred erfaring i helhetlig utvikling av forretningsapplikasjoner, fra arkitektur til lansering: databaser, sikkerhet, betalinger og prosjektledelse.",
+      "ElectricalVPF utvikles av programvarespesialister som er aktive i elektrobransjen, med bred erfaring i utvikling av forretnings- og industriapplikasjoner, fra arkitektur og databaser til utvikling, testing og produksjonssetting.",
     aiSignal2:
       "Med AI blir utviklingen eksponentielt raskere: programmering, testing og pilotering akselerert sammen, med hver funksjon automatisk kontrollert før lansering, for ett klart mål: null feil i produksjon.",
     aiSignal3:
-      "Gammel programvare holder deg tilbake: skrevet for hånd, linje for linje, av slitne, stressede og begrensede mennesker, med menneskelige feil, ødelagt kode og skjulte problemer, noen ganger alvorlige: feil, sikkerhetshull, tapte data og funksjoner som svikter akkurat når du trenger dem mest.",
+      "Gammel programvare holder deg tilbake: skrevet for hånd, linje for linje, av mennesker som gjør feil, med ødelagt kode og skjulte problemer, noen ganger alvorlige: feil, sikkerhetshull, tapte data og funksjoner som svikter akkurat når du trenger dem mest.",
     aiSignal4:
       "Det er rett og slett teknologiens utvikling: AI har endret standarden for hastighet, testing og kvalitet i programvare.",
     aiSignal5:
@@ -1300,24 +1309,25 @@ const translations = {
     heroProof4Text:
       "Uppgifterna lagras i Europa, skyddade av GDPR. Trafiken är krypterad och kontot kan ha inloggning i två steg — ingen kommer åt ditt arbete.",
     aiSignalTitle1:
-      "Mjukvaruspecialister inom elbranschen.",
+      "Mjukvara inom elbranschen",
     aiSignalTitle2:
-      "AI-fart, varje funktion testad, noll fel.",
+      "AI-fart, varje funktion testad, noll fel",
     aiSignalTitle3:
-      "AI. Bortom gränserna för manuell programmering.",
+      "Artificiell intelligens, bortom mänskliga begränsningar",
     aiSignalTitle4:
-      "AI. Den nya standarden inom programvara.",
+      "AI. Den nya standarden inom programvara",
     aiSignalTitle6:
-      "Ingenjörskonst och förtroende.",
+      "Ingenjörskonst och förtroende",
+    aiSignalPrev: "Föregående",
     aiSignalNext: "Nästa",
     aiSignalTitle:
-      "Utvecklas tillsammans med AI.",
+      "Utvecklas tillsammans med AI",
     aiSignal1:
-      "ElectricalVPF utvecklas av mjukvaruspecialister som arbetar inom elbranschen och använder det i sitt dagliga arbete, med bred erfarenhet av helhetsutveckling av affärsapplikationer, från arkitektur till lansering: databaser, säkerhet, betalningar och projektledning.",
+      "ElectricalVPF utvecklas av mjukvaruspecialister som är verksamma inom elbranschen, med bred erfarenhet av utveckling av affärs- och industriapplikationer, från arkitektur och databaser till utveckling, testning och produktionssättning.",
     aiSignal2:
       "Med AI blir utvecklingen exponentiellt snabbare: programmering, testning och pilotering accelererar tillsammans, med varje funktion automatiskt kontrollerad före lansering, för ett tydligt mål: noll buggar i produktion.",
     aiSignal3:
-      "Gammal mjukvara håller dig tillbaka: skriven för hand, rad för rad, av trötta, stressade och begränsade människor, med mänskliga fel, trasig kod och dolda problem, ibland allvarliga: buggar, säkerhetshål, förlorad data och funktioner som fallerar precis när du behöver dem som mest.",
+      "Gammal mjukvara håller dig tillbaka: skriven för hand, rad för rad, av människor som gör misstag, med trasig kod och dolda problem, ibland allvarliga: buggar, säkerhetshål, förlorad data och funktioner som fallerar precis när du behöver dem som mest.",
     aiSignal4:
       "Det är helt enkelt teknikens utveckling: AI har ändrat standarden för hastighet, testning och kvalitet i mjukvara.",
     aiSignal5:

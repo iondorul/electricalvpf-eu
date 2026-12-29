@@ -19,7 +19,7 @@
   // Se numără cuvintele textului afișat, deci fiecare limbă primește timpul ei.
   function dwell(n) {
     var words = (lines[n].textContent || "").trim().split(/\s+/).length;
-    return Math.max(4500, 2000 + words * 340);
+    return Math.max(6500, 4000 + words * 340); // +2 s pe fiecare frază (30 dec 2026, PO)
   }
 
   // Scena ia înălțimea celei mai lungi fraze (traducerile au lungimi diferite) — nimic nu „sare”.
@@ -80,6 +80,13 @@
   if (next) next.classList.add("is-live");
   if (next) next.addEventListener("click", function () {
     i = (i + 1) % lines.length; paused = false; box.classList.remove("is-paused"); show(i);
+    if (box.matches(":hover")) pause();
+  });
+  // Butonul „Anterioara”: fraza dinainte (oglinda lui »).
+  var prev = document.querySelector(".ai-signal-prev");
+  if (prev) prev.classList.add("is-live");
+  if (prev) prev.addEventListener("click", function () {
+    i = (i - 1 + lines.length) % lines.length; paused = false; box.classList.remove("is-paused"); show(i);
     if (box.matches(":hover")) pause();
   });
   document.addEventListener("visibilitychange", function () { if (document.hidden) pause(); else resume(); });
