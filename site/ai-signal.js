@@ -12,6 +12,7 @@
   var lines = box.querySelectorAll(".ai-signal-line");
   var bars = box.querySelectorAll(".ai-signal-bars span");
   var stage = box.querySelector(".ai-signal-stage");
+  var titles = box.querySelectorAll(".ai-signal-title span[data-line]");
   var i = 0, timer = null, paused = false, started = 0, remaining = 0;
 
   // Timpul pe ecran = cât îi ia unui om obișnuit să citească fraza (≈3 cuvinte pe secundă), plus 2 secunde.
@@ -35,6 +36,7 @@
       bars[k].classList.toggle("is-done", k < n);
       bars[k].classList.remove("is-running");
     }
+    for (var t = 0; t < titles.length; t++) titles[t].classList.toggle("is-active", +titles[t].getAttribute("data-line") === n);
     void bars[n].offsetWidth; // repornește animația barei
     bars[n].style.animationDuration = dwell(n) + "ms";
     bars[n].classList.add("is-running");
@@ -73,6 +75,13 @@
       bars[n].addEventListener("click", function () { i = n; paused = false; box.classList.remove("is-paused"); show(n); });
     })(b);
   }
+  // Butonul „Următoarea”: fraza următoare; dacă mouse-ul e încă pe zonă, rămâne pe pauză.
+  var next = document.querySelector(".ai-signal-next");
+  if (next) next.classList.add("is-live");
+  if (next) next.addEventListener("click", function () {
+    i = (i + 1) % lines.length; paused = false; box.classList.remove("is-paused"); show(i);
+    if (box.matches(":hover")) pause();
+  });
   document.addEventListener("visibilitychange", function () { if (document.hidden) pause(); else resume(); });
 
   box.classList.add("is-live");

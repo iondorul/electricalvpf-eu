@@ -44,6 +44,17 @@ const translations = {
       "Your data is safe, in the EU",
     heroProof4Text:
       "Your data is kept in Europe, protected by GDPR. Traffic is encrypted and your account can use two-step sign-in, so nobody gets into your work.",
+    aiSignalTitle1:
+      "Software specialists in the electrical field.",
+    aiSignalTitle2:
+      "AI speed, every feature tested, zero errors.",
+    aiSignalTitle3:
+      "AI. Beyond the limits of manual programming.",
+    aiSignalTitle4:
+      "AI. The new standard in software.",
+    aiSignalTitle6:
+      "Engineering and trust.",
+    aiSignalNext: "Next",
     aiSignalTitle:
       "Evolving with AI.",
     aiSignal1:
@@ -174,6 +185,17 @@ const translations = {
       "Datele tale sunt în siguranță, în UE",
     heroProof4Text:
       "Datele sunt păstrate în Europa, sub protecția GDPR. Traficul e criptat, iar contul poate avea autentificare în doi pași — nu intră nimeni peste munca ta.",
+    aiSignalTitle1:
+      "Specialiști software în domeniul electric.",
+    aiSignalTitle2:
+      "Viteză AI, fiecare funcție testată, zero erori.",
+    aiSignalTitle3:
+      "AI. Dincolo de limitările programării manuale.",
+    aiSignalTitle4:
+      "AI. Noul standard în software.",
+    aiSignalTitle6:
+      "Inginerie și încredere.",
+    aiSignalNext: "Următoarea",
     aiSignalTitle:
       "Evoluează odată cu AI.",
     aiSignal1:
@@ -304,6 +326,17 @@ const translations = {
       "Ваші дані в безпеці, в ЄС",
     heroProof4Text:
       "Дані зберігаються в Європі під захистом GDPR. Трафік зашифровано, а для облікового запису можна ввімкнути двоетапний вхід — ніхто не потрапить до вашої роботи.",
+    aiSignalTitle1:
+      "Фахівці з програмного забезпечення в електротехнічній галузі.",
+    aiSignalTitle2:
+      "Швидкість AI, кожна функція протестована, нуль помилок.",
+    aiSignalTitle3:
+      "AI. Поза межами ручного програмування.",
+    aiSignalTitle4:
+      "AI. Новий стандарт у програмному забезпеченні.",
+    aiSignalTitle6:
+      "Інженерія і довіра.",
+    aiSignalNext: "Далі",
     aiSignalTitle:
       "Розвивається разом з AI.",
     aiSignal1:
@@ -438,6 +471,17 @@ const translations = {
       "Verileriniz güvende, AB’de",
     heroProof4Text:
       "Veriler Avrupa’da, GDPR koruması altında saklanır. Trafik şifrelidir ve hesabınızda iki adımlı giriş kullanılabilir — kimse işinize giremez.",
+    aiSignalTitle1:
+      "Elektrik alanında yazılım uzmanları.",
+    aiSignalTitle2:
+      "AI hızı, her özellik test edildi, sıfır hata.",
+    aiSignalTitle3:
+      "AI. Manuel programlamanın sınırlarının ötesinde.",
+    aiSignalTitle4:
+      "AI. Yazılımda yeni standart.",
+    aiSignalTitle6:
+      "Mühendislik ve güven.",
+    aiSignalNext: "Sonraki",
     aiSignalTitle:
       "AI ile birlikte gelişiyor.",
     aiSignal1:
@@ -565,6 +609,17 @@ const translations = {
       "Twoje dane są bezpieczne, w UE",
     heroProof4Text:
       "Dane są przechowywane w Europie, pod ochroną RODO. Ruch jest szyfrowany, a konto może mieć logowanie dwuetapowe — nikt nie wejdzie w Twoją pracę.",
+    aiSignalTitle1:
+      "Specjaliści od oprogramowania w branży elektrycznej.",
+    aiSignalTitle2:
+      "Szybkość AI, każda funkcja przetestowana, zero błędów.",
+    aiSignalTitle3:
+      "AI. Poza granicami ręcznego programowania.",
+    aiSignalTitle4:
+      "AI. Nowy standard w oprogramowaniu.",
+    aiSignalTitle6:
+      "Inżynieria i zaufanie.",
+    aiSignalNext: "Dalej",
     aiSignalTitle:
       "Rozwija się razem z AI.",
     aiSignal1:
@@ -694,6 +749,17 @@ const translations = {
       "Ваши данные в безопасности, в ЕС",
     heroProof4Text:
       "Данные хранятся в Европе под защитой GDPR. Трафик зашифрован, а для аккаунта можно включить двухэтапный вход — никто не получит доступ к вашей работе.",
+    aiSignalTitle1:
+      "Специалисты по ПО в электротехнической отрасли.",
+    aiSignalTitle2:
+      "Скорость AI, каждая функция протестирована, ноль ошибок.",
+    aiSignalTitle3:
+      "AI. За пределами ручного программирования.",
+    aiSignalTitle4:
+      "AI. Новый стандарт в ПО.",
+    aiSignalTitle6:
+      "Инженерия и доверие.",
+    aiSignalNext: "Далее",
     aiSignalTitle:
       "Развивается вместе с AI.",
     aiSignal1:
@@ -821,6 +887,17 @@ const translations = {
       "I tuoi dati sono al sicuro, nell’UE",
     heroProof4Text:
       "I dati sono conservati in Europa, protetti dal GDPR. Il traffico è cifrato e l’account può avere l’accesso in due passaggi: nessuno entra nel tuo lavoro.",
+    aiSignalTitle1:
+      "Specialisti del software nel settore elettrico.",
+    aiSignalTitle2:
+      "Velocità AI, ogni funzione testata, zero errori.",
+    aiSignalTitle3:
+      "AI. Oltre i limiti della programmazione manuale.",
+    aiSignalTitle4:
+      "AI. Il nuovo standard nel software.",
+    aiSignalTitle6:
+      "Ingegneria e fiducia.",
+    aiSignalNext: "Successiva",
     aiSignalTitle:
       "Evolve insieme all'AI.",
     aiSignal1:
@@ -947,6 +1024,17 @@ const translations = {
       "Je gegevens zijn veilig, in de EU",
     heroProof4Text:
       "De gegevens worden in Europa bewaard, beschermd door de AVG. Het verkeer is versleuteld en je account kan inloggen in twee stappen gebruiken — niemand komt zomaar bij je werk.",
+    aiSignalTitle1:
+      "Softwarespecialisten in de elektrotechniek.",
+    aiSignalTitle2:
+      "AI-snelheid, elke functie getest, nul fouten.",
+    aiSignalTitle3:
+      "AI. Voorbij de grenzen van handmatig programmeren.",
+    aiSignalTitle4:
+      "AI. De nieuwe standaard in software.",
+    aiSignalTitle6:
+      "Engineering en vertrouwen.",
+    aiSignalNext: "Volgende",
     aiSignalTitle:
       "Groeit mee met AI.",
     aiSignal1:
@@ -1073,6 +1161,17 @@ const translations = {
       "Dataene dine er trygge, i EU",
     heroProof4Text:
       "Dataene lagres i Europa, beskyttet av GDPR. Trafikken er kryptert, og kontoen kan ha innlogging i to trinn — ingen kommer inn i arbeidet ditt.",
+    aiSignalTitle1:
+      "Programvarespesialister innen elektrofaget.",
+    aiSignalTitle2:
+      "AI-fart, hver funksjon testet, null feil.",
+    aiSignalTitle3:
+      "AI. Forbi grensene for manuell programmering.",
+    aiSignalTitle4:
+      "AI. Den nye standarden i programvare.",
+    aiSignalTitle6:
+      "Ingeniørkunst og tillit.",
+    aiSignalNext: "Neste",
     aiSignalTitle:
       "Utvikles sammen med AI.",
     aiSignal1:
@@ -1200,6 +1299,17 @@ const translations = {
       "Dina uppgifter är säkra, i EU",
     heroProof4Text:
       "Uppgifterna lagras i Europa, skyddade av GDPR. Trafiken är krypterad och kontot kan ha inloggning i två steg — ingen kommer åt ditt arbete.",
+    aiSignalTitle1:
+      "Mjukvaruspecialister inom elbranschen.",
+    aiSignalTitle2:
+      "AI-fart, varje funktion testad, noll fel.",
+    aiSignalTitle3:
+      "AI. Bortom gränserna för manuell programmering.",
+    aiSignalTitle4:
+      "AI. Den nya standarden inom programvara.",
+    aiSignalTitle6:
+      "Ingenjörskonst och förtroende.",
+    aiSignalNext: "Nästa",
     aiSignalTitle:
       "Utvecklas tillsammans med AI.",
     aiSignal1:

@@ -45,7 +45,7 @@
     <!-- Aceeași versiune Font Awesome ca aplicația (frontend/*.html) — iconițele modulelor din secțiunea Planuri. -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/site/style.css?v=20261229-register-2mm">
+    <link rel="stylesheet" href="/site/style.css?v=20261229-ai-next7">
     <link rel="stylesheet" href="/site/newsletter-popup.css?v=20261021-i18n10">
     <link rel="stylesheet" href="/site/about.css?v=20261205-slow-colors">
     <link rel="stylesheet" href="/site/cosmos.css?v=20261205-mobile-title">
@@ -423,14 +423,23 @@
                         <ellipse class="cosmos-orbit cosmos-orbit--faint" cx="260" cy="150" rx="258" ry="112"></ellipse>
                     </svg>
                     <a class="cosmos-core" href="https://electricalvpf.app/frontend/login.html?returnSite=eu" aria-label="Inloggen" data-i18n-aria-label="login"><svg viewBox="0 0 30 38" aria-hidden="true"><path d="M18 3 5 22h10l-3 13 13-20H15Z"></path></svg></a>
-                    <span class="cosmos-caption" data-about-text="era">Experiență umană · Era AI</span>
+                    <span class="cosmos-caption"><span data-about-text="era">Experiență umană · Era AI</span>
+                        <!-- „Următoarea” (29 dec 2026, PO): buton cosmic » — inelul SVG își schimbă doar culoarea la hover, un punct orbitează pe el. -->
+                        <button type="button" class="ai-signal-next" aria-label="Volgende" data-i18n-aria-label="aiSignalNext" title="Volgende" data-i18n-title="aiSignalNext">
+                            <svg viewBox="0 0 36 36" aria-hidden="true">
+                                <defs><linearGradient id="aiNextGrad" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffc107"></stop><stop offset=".5" stop-color="#a78bfa"></stop><stop offset="1" stop-color="#22d3ee"></stop></linearGradient></defs>
+                                <circle class="ai-next-ring" cx="18" cy="18" r="17.5"></circle>
+                                <g class="ai-next-orbit"><circle cx="18" cy=".5" r="1"></circle></g>
+                                <path class="ai-next-chev" d="M12 12.5 17.5 18 12 23.5M18.5 12.5 24 18l-5.5 5.5"></path>
+                            </svg>
+                        </button></span>
                 </div>
                 <!-- „Evoluează odată cu AI” (5 decembrie 2026, textul PO; 29 dec: fără „Creat cu AI”, omul + programare asistată de AI): o „transmisie” între scena cosmică și linia subțire —
                      titlul cu gradient care curge, apoi cele 6 fraze, pe rând (site/ai-signal.js). Tot textul e în pagină
                      (Google, cititoare de ecran); fără mișcare (prefers-reduced-motion) frazele stau una sub alta.
                      Despre CUM e făcut softul — NU o funcție AI pentru utilizator. -->
                 <section class="ai-signal" aria-labelledby="aiSignalTitle">
-                    <h2 class="ai-signal-title" id="aiSignalTitle"><span data-i18n="aiSignalTitle">Groeit mee met AI.</span></h2>
+                    <h2 class="ai-signal-title" id="aiSignalTitle"><span data-line="0" data-i18n="aiSignalTitle1">Softwarespecialisten in de elektrotechniek.</span><span data-line="1" data-i18n="aiSignalTitle2">AI-snelheid, elke functie getest, nul fouten.</span><span data-line="2" data-i18n="aiSignalTitle3">AI. Voorbij de grenzen van handmatig programmeren.</span><span data-line="3" data-i18n="aiSignalTitle4">AI. De nieuwe standaard in software.</span><span data-line="4" data-main="" data-i18n="aiSignalTitle">Groeit mee met AI.</span><span data-line="5" data-i18n="aiSignalTitle6">Engineering en vertrouwen.</span></h2>
                     <div class="ai-signal-stage">
                         <p class="ai-signal-line is-active" data-i18n="aiSignal1">ElectricalVPF wordt ontwikkeld door softwarespecialisten die in de elektrotechniek werken en het dagelijks in hun eigen werk gebruiken, met ruime ervaring in de volledige ontwikkeling van zakelijke applicaties, van architectuur tot lancering: databases, beveiliging, betalingen en projectmanagement.</p>
                         <p class="ai-signal-line" data-i18n="aiSignal2">Met AI wordt ontwikkelen exponentieel sneller: programmeren, testen en piloteren samen versneld, met elke functie automatisch gecontroleerd vóór de release, voor één duidelijk doel: nul bugs in productie.</p>
@@ -854,14 +863,14 @@
     <!-- Scripturi -->
     <!-- config.js e fișierul aplicației (nemodificat): de aici vine API_BASE_URL folosit la verificarea sesiunii. -->
     <script src="/frontend/js/config.js?v=20261225-company-country"></script>
-    <script src="/site/translations.js?v=20261229-ai-copy6"></script>
+    <script src="/site/translations.js?v=20261229-ai-next7"></script>
     <script src="/site/plans-i18n.js?v=20261202-ro-modules"></script>
     <script src="/site/proofs-i18n.js?v=no-copy-review-1"></script>
     <script src="/site/language-dropdown.js?v=20261225-no-us"></script>
     <script src="/site/help-menu.js?v=20260929-mail-choices"></script>
     <script src="/site/about.js?v=20261227-flow"></script>
     <script src="/site/cosmos.js?v=20260929-cosmos" defer=""></script>
-    <script src="/site/ai-signal.js?v=20261205-ai-read" defer=""></script>
+    <script src="/site/ai-signal.js?v=20261229-ai-next7" defer=""></script>
     <script src="/site/hero-align.js?v=20261205-ai-signal2" defer=""></script>
     <script src="/site/plans.js?v=20261202-ro-modules"></script>
     <script src="https://electricalvpf.app/frontend/js/plan-allowances.js?v=20261015-shared-outlines"></script>

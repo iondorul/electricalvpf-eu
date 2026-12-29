@@ -2257,6 +2257,10 @@ html.watch-modal-open { overflow: hidden; }
     filter: drop-shadow(0 0 14px rgba(167, 139, 250, .25));
 }
 @keyframes ai-signal-flow { to { background-position: 300% 0; } }
+/* Fiecare frază are titlul ei (29 dec 2026, PO); fără animație rămâne doar titlul principal. */
+.ai-signal-title span[data-line]:not([data-main]) { display: none; }
+.ai-signal.is-live .ai-signal-title span[data-line] { display: none; }
+.ai-signal.is-live .ai-signal-title span[data-line].is-active { display: inline; }
 .ai-signal-stage { position: relative; min-height: 1.5em; }
 .ai-signal-line {
     margin: 0;
@@ -2279,6 +2283,21 @@ html.watch-modal-open { overflow: hidden; }
 .ai-signal.is-live .ai-signal-line--strong.is-active { opacity: 1; color: var(--accent-color); text-shadow: 0 0 18px rgba(255, 193, 7, .28); }
 .ai-signal-bars { display: none; justify-content: center; gap: 6px; margin-top: 12px; }
 .ai-signal.is-live .ai-signal-bars { display: flex; }
+/* Butonul „Următoarea” (29 dec 2026): cerc SVG de 1px (doar culoarea se schimbă la hover), punct pe orbită, săgeți în gradientul titlului. */
+.ai-signal-next { display: none; width: 36px; height: 36px; padding: 0; border: 0; background: radial-gradient(circle at 50% 40%, rgba(167, 139, 250, .16), rgba(15, 23, 42, 0) 70%); border-radius: 50%; cursor: pointer; }
+.ai-signal-next.is-live { display: inline-block; pointer-events: auto; }
+/* Butonul stă pe rândul „Experiență umană · Era AI”, imediat în dreapta textului. */
+.cosmos-caption:has(.ai-signal-next.is-live) { display: flex; align-items: center; justify-content: center; gap: 28px; bottom: -6px; }
+.ai-signal-next svg { width: 36px; height: 36px; display: block; overflow: visible; shape-rendering: geometricPrecision; }
+.ai-next-ring { fill: none; stroke: rgba(148, 163, 184, .45); stroke-width: 1; transition: stroke .2s; }
+.ai-signal-next:hover .ai-next-ring, .ai-signal-next:focus-visible .ai-next-ring { stroke: var(--accent-color); }
+.ai-signal-next:focus-visible { outline: none; }
+.ai-next-orbit { transform-origin: 18px 18px; animation: ai-next-orbit 6s linear infinite; transition: opacity .2s; }
+.ai-next-orbit circle { fill: #f4f8ff; filter: drop-shadow(0 0 3px rgba(138, 221, 255, .9)); }
+.ai-next-chev { fill: none; stroke: url(#aiNextGrad); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; animation: ai-next-chev 2.4s ease-in-out infinite; }
+@keyframes ai-next-orbit { to { transform: rotate(360deg); } }
+@keyframes ai-next-chev { 0%, 100% { transform: translateX(0); opacity: .85; } 50% { transform: translateX(2px); opacity: 1; } }
+.ai-signal-next:hover .ai-next-orbit { animation-play-state: paused; opacity: 0; }
 .ai-signal-bars span {
     position: relative;
     width: 34px; height: 2px;
