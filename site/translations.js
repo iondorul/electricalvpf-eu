@@ -47,7 +47,7 @@ const translations = {
     aiSignalTitle:
       "Evolving with AI.",
     aiSignal1:
-      "ElectricalVPF is developed by software specialists with vast experience in applications and businesses built end to end, from architecture to launch: databases, security, payments and project management.",
+      "ElectricalVPF is developed by software specialists with vast experience in the end-to-end development of business applications, from architecture to launch: databases, security, payments and project management.",
     aiSignal2:
       "With AI, development becomes exponentially faster: programming, testing and piloting accelerated together, with every feature checked automatically before release, for one clear goal: zero bugs in production.",
     aiSignal3:
@@ -175,7 +175,7 @@ const translations = {
     aiSignalTitle:
       "Evoluează odată cu AI.",
     aiSignal1:
-      "ElectricalVPF este dezvoltat de specialiști software cu experiență vastă în aplicații și afaceri construite integral, de la arhitectură la lansare: baze de date, securitate, plăți și management de proiect.",
+      "ElectricalVPF este dezvoltat de specialiști software cu experiență vastă în dezvoltarea integrală a aplicațiilor pentru afaceri, de la arhitectură la lansare: baze de date, securitate, plăți și management de proiect.",
     aiSignal2:
       "Cu AI, dezvoltarea devine exponențial mai rapidă: programare, testare și pilotare accelerate împreună, cu fiecare funcție verificată automat înainte de lansare, pentru un obiectiv clar: zero buguri în producție.",
     aiSignal3:
@@ -303,7 +303,7 @@ const translations = {
     aiSignalTitle:
       "Розвивається разом з AI.",
     aiSignal1:
-      "ElectricalVPF розробляють фахівці з програмного забезпечення з величезним досвідом у застосунках і бізнесах, створених повністю — від архітектури до запуску: бази даних, безпека, платежі та управління проєктами.",
+      "ElectricalVPF розробляють фахівці з програмного забезпечення з величезним досвідом повного циклу розробки бізнес-застосунків, від архітектури до запуску: бази даних, безпека, платежі та управління проєктами.",
     aiSignal2:
       "З AI розробка стає експоненційно швидшою: програмування, тестування й пілотування прискорюються разом, а кожна функція автоматично перевіряється перед випуском — з однією чіткою метою: нуль помилок у роботі.",
     aiSignal3:
@@ -435,7 +435,7 @@ const translations = {
     aiSignalTitle:
       "AI ile birlikte gelişiyor.",
     aiSignal1:
-      "ElectricalVPF, mimariden lansmana kadar baştan sona kurulmuş uygulamalar ve işletmeler konusunda geniş deneyime sahip yazılım uzmanları tarafından geliştiriliyor: veritabanları, güvenlik, ödemeler ve proje yönetimi.",
+      "ElectricalVPF, mimariden lansmana kadar iş uygulamalarının uçtan uca geliştirilmesinde geniş deneyime sahip yazılım uzmanları tarafından geliştiriliyor: veritabanları, güvenlik, ödemeler ve proje yönetimi.",
     aiSignal2:
       "AI ile geliştirme katlanarak hızlanıyor: programlama, test ve pilot uygulama birlikte hızlanıyor, her işlev yayından önce otomatik olarak kontrol ediliyor; tek ve net bir hedefle: canlı sistemde sıfır hata.",
     aiSignal3:
@@ -560,7 +560,7 @@ const translations = {
     aiSignalTitle:
       "Rozwija się razem z AI.",
     aiSignal1:
-      "ElectricalVPF tworzą specjaliści od oprogramowania z ogromnym doświadczeniem w aplikacjach i firmach budowanych w całości, od architektury po wdrożenie: bazy danych, bezpieczeństwo, płatności i zarządzanie projektami.",
+      "ElectricalVPF tworzą specjaliści od oprogramowania z ogromnym doświadczeniem w kompleksowym tworzeniu aplikacji biznesowych, od architektury po wdrożenie: bazy danych, bezpieczeństwo, płatności i zarządzanie projektami.",
     aiSignal2:
       "Dzięki AI rozwój staje się wykładniczo szybszy: programowanie, testowanie i pilotaż przyspieszają razem, a każda funkcja jest automatycznie sprawdzana przed wdrożeniem — z jednym jasnym celem: zero błędów na produkcji.",
     aiSignal3:
@@ -687,7 +687,7 @@ const translations = {
     aiSignalTitle:
       "Развивается вместе с AI.",
     aiSignal1:
-      "ElectricalVPF разрабатывают специалисты по программному обеспечению с огромным опытом в приложениях и бизнесах, построенных полностью — от архитектуры до запуска: базы данных, безопасность, платежи и управление проектами.",
+      "ElectricalVPF разрабатывают специалисты по программному обеспечению с огромным опытом полного цикла разработки бизнес-приложений, от архитектуры до запуска: базы данных, безопасность, платежи и управление проектами.",
     aiSignal2:
       "С AI разработка становится экспоненциально быстрее: программирование, тестирование и пилотирование ускоряются вместе, а каждая функция автоматически проверяется перед выпуском — с одной ясной целью: ноль ошибок в работе.",
     aiSignal3:
@@ -812,7 +812,7 @@ const translations = {
     aiSignalTitle:
       "Evolve insieme all'AI.",
     aiSignal1:
-      "ElectricalVPF è sviluppato da specialisti del software con una vasta esperienza in applicazioni e aziende costruite interamente, dall'architettura al lancio: database, sicurezza, pagamenti e gestione dei progetti.",
+      "ElectricalVPF è sviluppato da specialisti del software con una vasta esperienza nello sviluppo completo di applicazioni aziendali, dall'architettura al lancio: database, sicurezza, pagamenti e gestione dei progetti.",
     aiSignal2:
       "Con l'AI lo sviluppo diventa esponenzialmente più veloce: programmazione, test e pilotaggio accelerati insieme, con ogni funzione verificata automaticamente prima del rilascio, per un obiettivo chiaro: zero bug in produzione.",
     aiSignal3:
@@ -936,7 +936,7 @@ const translations = {
     aiSignalTitle:
       "Groeit mee met AI.",
     aiSignal1:
-      "ElectricalVPF wordt ontwikkeld door softwarespecialisten met ruime ervaring in applicaties en bedrijven die volledig zijn opgebouwd, van architectuur tot lancering: databases, beveiliging, betalingen en projectmanagement.",
+      "ElectricalVPF wordt ontwikkeld door softwarespecialisten met ruime ervaring in de volledige ontwikkeling van zakelijke applicaties, van architectuur tot lancering: databases, beveiliging, betalingen en projectmanagement.",
     aiSignal2:
       "Met AI wordt ontwikkelen exponentieel sneller: programmeren, testen en piloteren samen versneld, met elke functie automatisch gecontroleerd vóór de release, voor één duidelijk doel: nul bugs in productie.",
     aiSignal3:
@@ -1060,7 +1060,7 @@ const translations = {
     aiSignalTitle:
       "Utvikles sammen med AI.",
     aiSignal1:
-      "ElectricalVPF utvikles av programvarespesialister med bred erfaring fra applikasjoner og virksomheter bygget helt, fra arkitektur til lansering: databaser, sikkerhet, betalinger og prosjektledelse.",
+      "ElectricalVPF utvikles av programvarespesialister med bred erfaring i helhetlig utvikling av forretningsapplikasjoner, fra arkitektur til lansering: databaser, sikkerhet, betalinger og prosjektledelse.",
     aiSignal2:
       "Med AI blir utviklingen eksponentielt raskere: programmering, testing og pilotering akselerert sammen, med hver funksjon automatisk kontrollert før lansering, for ett klart mål: null feil i produksjon.",
     aiSignal3:
@@ -1185,7 +1185,7 @@ const translations = {
     aiSignalTitle:
       "Utvecklas tillsammans med AI.",
     aiSignal1:
-      "ElectricalVPF utvecklas av mjukvaruspecialister med bred erfarenhet av applikationer och företag byggda helt, från arkitektur till lansering: databaser, säkerhet, betalningar och projektledning.",
+      "ElectricalVPF utvecklas av mjukvaruspecialister med bred erfarenhet av helhetsutveckling av affärsapplikationer, från arkitektur till lansering: databaser, säkerhet, betalningar och projektledning.",
     aiSignal2:
       "Med AI blir utvecklingen exponentiellt snabbare: programmering, testning och pilotering accelererar tillsammans, med varje funktion automatiskt kontrollerad före lansering, för ett tydligt mål: noll buggar i produktion.",
     aiSignal3:
