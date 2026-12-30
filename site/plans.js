@@ -21,6 +21,7 @@
     { id: "registers", icon: "fa-book", roOnly: true },
     { id: "reports", icon: "fa-chart-line" },
     { id: "jobStatus", icon: "fa-route" },
+    { id: "taxes", icon: "fa-calculator", roOnly: true },
   ];
 
   // Modulele românești (e-Factura, Registre, Predare Lucrări) apar doar pe pagina în română.

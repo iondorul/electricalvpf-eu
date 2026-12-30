@@ -201,7 +201,9 @@
     "planMod_efactura": "e-Factura",
     "planTip_efactura": "Facturile tale, pregătite pentru ANAF: vezi ce lipsește, descarci fișierul XML verificat și termenul de 5 zile lucrătoare.",
     "planMod_registers": "Registre",
-    "planTip_registers": "Inventarul firmei și registrele PFA (încasări și plăți, registrul-inventar, evidența fiscală), completate din facturile și plățile tale."
+    "planTip_registers": "Inventarul firmei și registrele PFA (încasări și plăți, registrul-inventar, evidența fiscală), completate din facturile și plățile tale.",
+    "planMod_taxes": "Taxe și Impozite",
+    "planTip_taxes": "Știi din timp cât ai de dat la stat: CAS, CASS și impozitul, calculate din Registre, cu suma de pus deoparte în fiecare lună și termenul de plată. Te ferește de surprize: vezi pragurile care costă bani înainte să emiți prima factură."
   },
   "uk": {
     "planFreePeriod": "/місяць",

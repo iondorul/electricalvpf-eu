@@ -216,6 +216,7 @@
     if (lc === "ro") {
       sidebar.splice(sidebar.findIndex(function (x) { return x[0] === "invoices"; }), 0, ["handovers", "fa-clipboard-check", t("nav.handovers")]);
       sidebar.splice(sidebar.findIndex(function (x) { return x[0] === "reports"; }), 0, ["efactura", "fa-landmark", t("nav.efactura")], ["registers", "fa-book", t("nav.registers")]);
+      sidebar.push(["taxes", "fa-calculator", t("nav.taxes")]);
     }
     var active = { t: "pill", v: t("clients.active") };
     var ws = function (k) { return t("work.status." + k); };
@@ -388,6 +389,18 @@
             [{ t: "strong", v: "FACT-2026-0026" }, "Harbourside Hotels", date("2026-09-16"), { t: "stack", a: date("2026-09-23"), b: t("efactura.daysLeft", "", { n: 1 }) }, { t: "badge", v: t("efactura.status.missing", "", { n: 1 }), c: "warning" }, ["view", "check", "xml"]],
             [{ t: "strong", v: "FACT-2026-0025" }, "Greenfield Construction", date("2026-09-11"), { t: "stack", a: date("2026-09-18"), b: t("efactura.daysToday", "azi") }, { t: "badge", v: t("efactura.status.ready"), c: "success" }, ["view", "check", "xml"]],
             [{ t: "strong", v: "FACT-2026-0024" }, "Apex Facilities", date("2026-09-08"), { t: "stack", a: date("2026-09-15"), b: t("efactura.daysLeft", "", { n: 5 }) }, { t: "badge", v: t("efactura.status.ready"), c: "success" }, ["view", "check", "xml"]],
+          ],
+        },
+        taxes: {
+          url: "taxes", title: t("nav.taxes"), noFilters: true,
+          intro: "Cât ai de dat la stat pentru veniturile din 2026, ca PFA în sistem real, calculat din Registre. Exemplu: încasări de 100.000 lei, cheltuieli deductibile de 20.000 lei. Vezi din timp suma, termenul și pragurile care te pot costa, ca să nu ai surprize.",
+          cols: ["Ce plătești", "Pe ce se calculează", "Suma"],
+          rows: [
+            [{ t: "strong", v: "CAS (pensie)" }, "25% din 12 salarii minime (48.600 lei)", { t: "strong", v: lei(12150) }],
+            [{ t: "strong", v: "CASS (sănătate)" }, "10% din venitul net (80.000 lei)", { t: "strong", v: lei(8000) }],
+            [{ t: "strong", v: "Impozit pe venit" }, "10% din venitul net minus CAS și CASS", { t: "strong", v: lei(5985) }],
+            [{ t: "strong", v: "Total de plată" }, { t: "badge", v: "Până pe 25 mai 2027", c: "warning" }, { t: "strong", v: lei(26135) }],
+            [{ t: "strong", v: "Pune deoparte lunar" }, "Ca la termen să ai banii strânși", { t: "strong", v: lei(2177.92) }],
           ],
         },
         registers: {

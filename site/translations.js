@@ -27,7 +27,7 @@ const translations = {
     planProCtaMonthly: "Go Pro - €49/mo",
     planProCtaYearly: "Go Pro - €470.40/yr",
     heroSubtitle:
-      "No more chasing paperwork, phone calls and unpaid invoices. ElectricalVPF keeps it all under control while you get on with the job. Everything in one place: Clients, Work, Electric Calculator, Materials, Quotes, Contracts, Invoices, Reports.",
+      "No more chasing paperwork, phone calls and unpaid invoices. ElectricalVPF keeps it all under control while you get on with the job. Everything in one place: Clients, Work, Electric Calculator, Job Materials, Quotes, Contracts, Invoices, Reports.",
     heroProofText:
       "Export it any time, and cancel the Pro plan any time with no penalty. You pay through Stripe; your card details never reach us.",
     heroProofTitle:
@@ -169,7 +169,7 @@ const translations = {
     planProCtaMonthly: "Treci la Pro - €49/lună",
     planProCtaYearly: "Treci la Pro - €470.40/an",
     heroSubtitle:
-      "Nu mai alergi după hârtii, telefoane și facturi neîncasate, iar evidența fiscală se completează automat din facturile și plățile tale. ElectricalVPF le ține pe toate sub control, cât tu îți vezi de meserie. Totul într-un singur loc: Clienți, Lucrări, Calculator Electric, Materiale Lucrări, Oferte, Contracte, Facturi, e-Factura, Registre, Rapoarte.",
+      "Nu mai alergi după hârtii, telefoane și facturi neîncasate, iar evidența fiscală se completează automat din facturile și plățile tale. ElectricalVPF le ține pe toate sub control, cât tu îți vezi de meserie. Totul într-un singur loc: Clienți, Lucrări, Calculator Electric, Materiale Lucrări, Oferte, Contracte, Facturi, e-Factura, Registre, Rapoarte, Taxe și Impozite.",
     heroProofText:
       "Le exporți oricând, iar planul Pro îl poți anula oricând, fără penalizare. Plătești prin Stripe; datele cardului nu ajung la noi.",
     heroProofTitle:
@@ -311,7 +311,7 @@ const translations = {
     planProCtaMonthly: "Перейти на Pro - €49/міс",
     planProCtaYearly: "Перейти на Pro - €470.40/рік",
     heroSubtitle:
-      "Більше не потрібно бігати за паперами, дзвінками та неоплаченими рахунками. ElectricalVPF тримає все під контролем, поки ви займаєтеся своєю справою. Усе в одному місці: Клієнти, Роботи, Електричний калькулятор, Матеріали, Пропозиції, Контракти, Рахунки, Звіти.",
+      "Більше не потрібно бігати за паперами, дзвінками та неоплаченими рахунками. ElectricalVPF тримає все під контролем, поки ви займаєтеся своєю справою. Усе в одному місці: Клієнти, Роботи, Електричний калькулятор, Матеріали робіт, Пропозиції, Договори, Рахунки, Звіти.",
     heroProofText:
       "Експорт у будь-який момент, а план Pro можна скасувати будь-коли без штрафу. Платите через Stripe; дані картки до нас не потрапляють.",
     heroProofTitle:
@@ -457,7 +457,7 @@ const translations = {
     planProCtaMonthly: "Pro'ya Geç - €49/ay",
     planProCtaYearly: "Pro'ya Geç - €470.40/yıl",
     heroSubtitle:
-      "Artık evrak, telefon ve tahsil edilmemiş faturaların peşinde koşmazsınız. Siz işinizi yaparken ElectricalVPF hepsini kontrol altında tutar. Hepsi tek bir yerde: Müşteriler, İşler, Elektrik Hesap Makinesi, Malzemeler, Teklifler, Sözleşmeler, Faturalar, Raporlar.",
+      "Artık evrak, telefon ve tahsil edilmemiş faturaların peşinde koşmazsınız. Siz işinizi yaparken ElectricalVPF hepsini kontrol altında tutar. Hepsi tek bir yerde: Müşteriler, İşler, Elektrik Hesap Makinesi, İş Malzemeleri, Teklifler, Sözleşmeler, Faturalar, Raporlar.",
     heroProofText:
       "İstediğiniz zaman dışa aktarın, Pro planını istediğiniz zaman cezasız iptal edin. Ödeme Stripe üzerinden yapılır; kart bilgileriniz bize ulaşmaz.",
     heroProofTitle:
@@ -596,7 +596,7 @@ const translations = {
     planProCtaMonthly: "Przejdź na Pro - €49/mies.",
     planProCtaYearly: "Przejdź na Pro - €470.40/rok",
     heroSubtitle:
-      "Koniec z bieganiem za papierami, telefonami i niezapłaconymi fakturami. ElectricalVPF trzyma wszystko pod kontrolą, a Ty robisz swoje. Wszystko w jednym miejscu: Klienci, Zlecenia, Kalkulator Elektryczny, Materiały, Oferty, Umowy, Faktury, Raporty.",
+      "Koniec z bieganiem za papierami, telefonami i niezapłaconymi fakturami. ElectricalVPF trzyma wszystko pod kontrolą, a Ty robisz swoje. Wszystko w jednym miejscu: Klienci, Zlecenia, Kalkulator Elektryczny, Materiały do zleceń, Oferty, Umowy, Faktury, Raporty.",
     heroProofText:
       "Wyeksportujesz je w dowolnym momencie, a plan Pro możesz anulować w dowolnym momencie, bez kary. Płacisz przez Stripe; dane karty do nas nie trafiają.",
     heroProofTitle:
@@ -737,7 +737,7 @@ const translations = {
     planProCtaMonthly: "Перейти на Pro - €49/мес",
     planProCtaYearly: "Перейти на Pro - €470.40/год",
     heroSubtitle:
-      "Больше не нужно гоняться за бумагами, звонками и неоплаченными счетами. ElectricalVPF держит всё под контролем, пока вы занимаетесь своим делом. Всё в одном месте: Клиенты, Работы, Электрический калькулятор, Материалы, Предложения, Контракты, Счета, Отчёты.",
+      "Больше не нужно гоняться за бумагами, звонками и неоплаченными счетами. ElectricalVPF держит всё под контролем, пока вы занимаетесь своим делом. Всё в одном месте: Клиенты, Работы, Электрический калькулятор, Материалы работ, Предложения, Контракты, Счета, Отчёты.",
     heroProofText:
       "Экспорт в любой момент, а план Pro можно отменить в любой момент без штрафа. Платите через Stripe; данные карты к нам не попадают.",
     heroProofTitle:
@@ -876,7 +876,7 @@ const translations = {
     planProCtaMonthly: "Passa a Pro - €49/mese",
     planProCtaYearly: "Passa a Pro - €470.40/anno",
     heroSubtitle:
-      "Basta rincorrere carte, telefonate e fatture non pagate. ElectricalVPF tiene tutto sotto controllo, mentre tu fai il tuo mestiere. Tutto in un unico posto: Clienti, Lavori, Calcolatore Elettrico, Materiali, Preventivi, Contratti, Fatture, Report.",
+      "Basta rincorrere carte, telefonate e fatture non pagate. ElectricalVPF tiene tutto sotto controllo, mentre tu fai il tuo mestiere. Tutto in un unico posto: Clienti, Lavori, Calcolatore Elettrico, Materiali Lavori, Preventivi, Contratti, Fatture, Report.",
     heroProofText:
       "Li esporti quando vuoi e puoi annullare il piano Pro quando vuoi, senza penali. Paghi tramite Stripe: i dati della carta non arrivano a noi.",
     heroProofTitle:
@@ -1014,7 +1014,7 @@ const translations = {
     planProCtaMonthly: "Upgrade naar Pro - €49/mnd",
     planProCtaYearly: "Upgrade naar Pro - €470.40/jr",
     heroSubtitle:
-      "Geen gedoe meer met papierwerk, telefoontjes en onbetaalde facturen. ElectricalVPF houdt alles onder controle, terwijl jij je vak uitoefent. Alles op één plek: Klanten, Werk, Elektrische Calculator, Materialen, Offertes, Contracten, Facturen, Rapporten.",
+      "Geen gedoe meer met papierwerk, telefoontjes en onbetaalde facturen. ElectricalVPF houdt alles onder controle, terwijl jij je vak uitoefent. Alles op één plek: Klanten, Werk, Elektrische Calculator, Werkmaterialen, Offertes, Contracten, Facturen, Rapporten.",
     heroProofText:
       "Exporteer ze wanneer je wilt en zeg het Pro-abonnement op wanneer je wilt, zonder boete. Je betaalt via Stripe; je kaartgegevens komen niet bij ons terecht.",
     heroProofTitle:
@@ -1152,7 +1152,7 @@ const translations = {
     planProCtaMonthly: "Oppgrader til Pro - 49 €/md.",
     planProCtaYearly: "Oppgrader til Pro - 470,40 €/år",
     heroSubtitle:
-      "Ikke mer jaging etter papirer, telefoner og ubetalte fakturaer. ElectricalVPF holder alt under kontroll mens du gjør jobben din. Alt på ett sted: kunder, oppdrag, elektrokalkulator, materialer, tilbud, kontrakter, fakturaer, rapporter.",
+      "Ikke mer jaging etter papirer, telefoner og ubetalte fakturaer. ElectricalVPF holder alt under kontroll mens du gjør jobben din. Alt på ett sted: kunder, oppdrag, elektrokalkulator, oppdragsmaterialer, tilbud, kontrakter, fakturaer, rapporter.",
     heroProofText:
       "Eksporter dem når som helst, og si opp Pro-abonnementet når som helst uten gebyr. Du betaler via Stripe; kortopplysningene kommer aldri til oss.",
     heroProofTitle:
@@ -1291,7 +1291,7 @@ const translations = {
     planProCtaMonthly: "Uppgradera till Pro - €49/mån",
     planProCtaYearly: "Uppgradera till Pro - €470.40/år",
     heroSubtitle:
-      "Inget mer jagande efter papper, samtal och obetalda fakturor. ElectricalVPF håller allt under kontroll medan du sköter ditt jobb. Allt på ett ställe: Kunder, Arbeten, Elektrisk kalkylator, Material, Offerter, Kontrakt, Fakturor, Rapporter.",
+      "Inget mer jagande efter papper, samtal och obetalda fakturor. ElectricalVPF håller allt under kontroll medan du sköter ditt jobb. Allt på ett ställe: Kunder, Arbeten, Elektrisk kalkylator, Arbetsmaterial, Offerter, Kontrakt, Fakturor, Rapporter.",
     heroProofText:
       "Exportera den när som helst och säg upp Pro-abonnemanget när som helst utan avgift. Du betalar via Stripe; kortuppgifterna når aldrig oss.",
     heroProofTitle:
