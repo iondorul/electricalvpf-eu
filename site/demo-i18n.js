@@ -3,7 +3,7 @@
 // Limba: alegerea salvată pe site/aplicație (localStorage "locale"), altfel limba browserului, altfel engleză.
 // Textele comune cu vitrina (Autentificare, Începe gratuit, subsolul legal) vin din translations.js + plans-i18n.js.
 (function () {
-  var LANGS = ["en", "ro", "uk", "tr", "pl", "ru", "it", "nl", "no", "sv"];
+  var LANGS = ["en", "ro", "uk", "tr", "pl", "ru", "it", "nl", "no", "sv", "de"];
 
   var T = {
     en: {
@@ -223,6 +223,37 @@
       bridgeSmall: "Nessuna carta richiesta.",
       note: "Registrato nell'app reale su un account dimostrativo: azienda, clienti e pagamento sono dati di esempio e gli indirizzi email sono nascosti. Voce: generata con l'IA.",
     },
+    de: {
+      title: "ElectricalVPF in Aktion – vom ersten Anruf bis zur Bezahlung | ElectricalVPF",
+      back: "Zurück zur Website", kicker: "Für Elektriker", h1: "ElectricalVPF in Aktion",
+      lead: "Ein Auftrag von Anfang bis Ende: Ein Kunde ruft an, du machst ein Angebot, er nimmt es online an, unterschreibt den Vertrag auf seinem Handy, du stellst die Rechnung und wirst bezahlt. Kurze Videos aus der echten App – sieh dir an, was du brauchst.",
+      videoLang: "Die Videos sind auf Englisch; die App selbst gibt es vollständig auf Deutsch.",
+      featH2: "ElectricalVPF in 90 Sekunden",
+      featP: "Ein Auftrag, vom ersten Anruf bis zur Bezahlung: das Angebot, die Annahme durch den Kunden, der online unterschriebene Vertrag, die Rechnung und die Zahlung. Wähle danach unten einen Schritt, um ihn im Detail zu sehen.",
+      flow1: "Anfrage", flow2: "Angebot", flow3: "Online angenommen", flow4: "Vertrag unterschrieben", flow5: "Rechnung", flow6: "Bezahlt",
+      tryFree: "Kostenlos testen",
+      stepsH2: "Schritt für Schritt",
+      stepsP: "In der Reihenfolge, in der du arbeitest: Jedes Video ist ein Schritt, unter zwei Minuten.",
+      c01t: "Einen Kunden anlegen", c01d: "Die Daten einmal eingeben – sie stehen auf jedem Angebot, jedem Vertrag und jeder Rechnung.",
+      c02t: "Eine Auftragsanfrage erfassen", c02d: "Ein Kunde ruft an – halte in Sekunden fest, was nötig ist, wo und wie dringend.",
+      c03t: "Daraus einen Auftrag machen", c03d: "Die Anfrage in einen Auftrag kopieren – Name, Beschreibung, Priorität und Währung sind schon ausgefüllt.",
+      c04t: "Das Material kalkulieren", c04d: "Stell die Einkaufsliste zusammen, bevor der Kunde Ja sagt.",
+      c05t: "Material auf dem Auftrag", c05d: "Übernimm die Kalkulation in den Auftrag, damit du weißt, was jeder Auftrag kostet.",
+      c06t: "Den Auftrag kalkulieren", c06d: "Material zum Einkaufspreis plus dein Aufschlag, Arbeitszeit und eine Summe, die beim Tippen mitläuft.",
+      c07t: "Das Angebot erstellen", c07d: "Nur Verkaufspreise – deine Kosten bleiben privat. MwSt. und Summe werden automatisch berechnet.",
+      c07bt: "Vorschau des Angebots-PDF", c07bd: "Prüfe genau, was der Kunde bekommt, bevor du es abschickst.",
+      c08t: "Das Angebot senden", c08d: "PDF im Anhang, plus ein Link, mit dem der Kunde online annimmt.",
+      c09t: "Der Kunde nimmt online an", c09d: "Kein Konto, keine App: Häkchen setzen, auf dem Bildschirm unterschreiben, fertig.",
+      c10t: "Vertrag, von beiden unterschrieben", c10d: "Du unterschreibst zuerst; der Kunde unterschreibt online und bestätigt mit einem Code, der per E-Mail kommt.",
+      c11t: "Rechnung aus dem Angebot", c11d: "Dieselben Positionen, dieselben Preise – nichts neu tippen. Versendet mit dem PDF im Anhang.",
+      c12t: "Bezahlt, Auftrag abgeschlossen", c12d: "Erfasse die Zahlung und sieh alle Schritte des Auftrags an einem Ort.",
+      c13t: "Von der Anfrage zum Kunden", c13d: "Nicht jeder Anruf ist schon ein Kunde: Speichere ihn als Interessenten, bleib dran und mach ihn mit einem Klick zum Kunden.",
+      c14t: "Archivieren, ohne etwas zu verlieren", c14d: "Saubere Listen, nichts verloren: archivieren, wiederherstellen und endgültig löschen nur, was der Kunde nie gesehen hat.",
+      bridgeH2: "Probier es bei deinem nächsten Auftrag aus",
+      bridgeP: "Starte mit dem Free-Tarif, mit deinen eigenen Kunden und Angeboten. Die Online-Annahme funktioniert im Free-Tarif, und Free enthält zwei online unterschriebene Verträge; unbegrenzte Verträge und alle anderen Funktionen bekommst du mit PRO.",
+      bridgeSmall: "Keine Kreditkarte nötig.",
+      note: "Aufgenommen in der echten App mit einem Demo-Konto: Betrieb, Kunden und Zahlung sind Beispieldaten, die E-Mail-Adressen sind ausgeblendet. Stimme: KI.",
+    },
     nl: {
       title: "ElectricalVPF in actie – van eerste telefoontje tot betaling | ElectricalVPF",
       back: "Terug naar de website", kicker: "Voor elektriciens", h1: "Zie ElectricalVPF in actie",
@@ -356,7 +387,7 @@
     document.querySelectorAll("[data-dm-home]").forEach(function (a) { a.href = lang === "ro" ? "/ro/" : "/"; });
     document.querySelectorAll("[data-legal]").forEach(function (a) {
       var slug = a.getAttribute("data-legal");
-      a.href = "https://electricalvpf.app/frontend/legal/" + slug + (lang === "ro" ? "" : "-" + lang) + ".html?returnSite=eu";
+      a.href = "https://electricalvpf.app/frontend/legal/" + slug + (lang === "ro" ? "" : "-" + lang) + ".html";
     });
     // Videoul în limba paginii (voce + aplicația în acea limbă) și durata lui pe card.
     if (window.DemoVideos) {

@@ -270,7 +270,9 @@
     "helpWorkflow": "Workflow",
     "helpContact": "Contatto",
     "display": "Display",
-    "helpAbout": "Informazioni"
+    "helpAbout": "Informazioni",
+    "appLanguageTip": "Lingua dell'app: {{name}}",
+    "appLanguageNote": "Cambia solo la lingua delle schermate. Il paese dell'impresa, le tasse e i documenti già emessi restano invariati."
   },
   "dashboard": {
     "modal": {

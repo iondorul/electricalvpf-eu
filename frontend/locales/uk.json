@@ -270,7 +270,9 @@
     "helpWorkflow": "Процес",
     "helpContact": "Контакти",
     "display": "Display",
-    "helpAbout": "Про застосунок"
+    "helpAbout": "Про застосунок",
+    "appLanguageTip": "Мова застосунку: {{name}}",
+    "appLanguageNote": "Змінює лише мову екранів. Країна компанії, податки та вже видані документи залишаються без змін."
   },
   "dashboard": {
     "modal": {

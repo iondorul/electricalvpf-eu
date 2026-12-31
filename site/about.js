@@ -27,6 +27,18 @@
       evolve: "Software moderno che evolve continuamente con l'AI.", evolveText: "Quello che oggi manca a un elettricista domani può diventare una funzione di ElectricalVPF.",
       footer: "Esperienza pratica. Nuovi strumenti. Responsabilità umana."
     },
+    de: {
+      field: "Entstanden aus echter Praxiserfahrung im Elektrohandwerk.",
+      fieldText: "Praxiserfahrung mit Elektroarbeiten und elektrischen Anlagen hat ElectricalVPF geprägt: einfachere Abläufe für Kunden, Aufträge, Material, Angebote, Verträge, Rechnungen und Berichte.",
+      fieldCta: "Elektrodienstleistungen und Praxiserfahrung",
+      section: "Über uns", menu: "Der Mensch, die Erfahrung und die KI hinter der Anwendung", close: "Schließen",
+      era: "Menschliche Erfahrung · Das KI-Zeitalter", tagline: "Aus der Praxis der Elektroinstallation. Mit den Werkzeugen einer neuen Zeit.",
+      human: "Zwei Fachgebiete. Praxiserfahrung.", humanText: "ElectricalVPF verbindet Softwareentwicklung mit echter Erfahrung in elektrischen Anlagen. Es ist aus dem entstanden, was auf der Baustelle und in der täglichen Organisation der Aufträge fehlt.",
+      ai: "Entwicklung mit Unterstützung von KI", aiText: "ChatGPT, Meta AI, Claude, Codex, Gemini und Copilot wurden in der Entwicklung für Ideen, Code und Prüfung genutzt. Die Richtung und die Entscheidungen bleiben beim Menschen.",
+      care: "Vertrauen durch überprüfbare Arbeit", careText: "Die Daten eines Betriebs verdienen Sorgfalt. Tests und Code-Prüfung gehören zur Entwicklung. Der Beitrag der KI ersetzt keine Prüfung und ist keine Sicherheitszertifizierung.",
+      evolve: "Moderne Software, die ständig mit KI weiterwächst.", evolveText: "Was einem Elektriker heute fehlt, kann morgen eine Funktion in ElectricalVPF sein.",
+      footer: "Praxiserfahrung. Neue Werkzeuge. Menschliche Verantwortung."
+    },
     nl: {
       field: "Gebouwd vanuit echte elektrotechnische praktijkervaring.",
       fieldText: "Praktijkervaring met elektrotechnisch werk en elektrische installaties heeft ElectricalVPF gevormd: eenvoudigere werkprocessen voor klanten, opdrachten, materialen, offertes, contracten, facturen en rapporten.",
@@ -140,6 +152,7 @@
     en: ["Enable cosmic sound", "Mute cosmic sound"],
     it: ["Attiva il suono cosmico", "Disattiva il suono cosmico"],
     nl: ["Kosmisch geluid aanzetten", "Kosmisch geluid uitzetten"],
+    de: ["Kosmischen Klang einschalten", "Kosmischen Klang ausschalten"],
     no: ["Slå på kosmisk lyd", "Slå av kosmisk lyd"],
     pl: ["Włącz kosmiczny dźwięk", "Wyłącz kosmiczny dźwięk"],
     ru: ["Включить космический звук", "Выключить космический звук"],

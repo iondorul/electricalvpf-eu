@@ -270,7 +270,9 @@
     "helpContact": "İletişim",
     "moreActions": "Diğer işlemler",
     "display": "Display",
-    "helpAbout": "Hakkında"
+    "helpAbout": "Hakkında",
+    "appLanguageTip": "Uygulama dili: {{name}}",
+    "appLanguageNote": "Yalnızca ekranların dilini değiştirir. Firmanın ülkesi, vergiler ve daha önce düzenlenmiş belgeler aynı kalır."
   },
   "dashboard": {
     "modal": {

@@ -4,7 +4,7 @@
 // Omul alege doar solul și dacă priza e comună cu paratrăsnetul.
 import { SOILS, ELECTRODES, DESIGN_SEASON, profileOf, targetFor, solve } from "../frontend/js/earthing-core.js";
 
-const LANG_COUNTRY = { ro: "ro", en: "gb", no: "no", sv: "se", nl: "nl", it: "it", pl: "pl", uk: "ua", ru: "md", tr: "tr" };
+const LANG_COUNTRY = { ro: "ro", en: "gb", no: "no", sv: "se", nl: "nl", de: "de", it: "it", pl: "pl", uk: "ua", ru: "md", tr: "tr" };
 
 const root = document.getElementById("earth-tool");
 const form = root?.querySelector("form");

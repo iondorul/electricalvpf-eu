@@ -471,7 +471,9 @@
     "avatarSaveFailed": "Det gick inte att spara profilbilden.",
     "invalidAvatar": "Ogiltig profilbild.",
     "display": "Display",
-    "helpAbout": "Om"
+    "helpAbout": "Om",
+    "appLanguageTip": "Appens språk: {{name}}",
+    "appLanguageNote": "Ändrar bara språket på skärmarna. Företagets land, skatterna och redan utfärdade dokument förblir som de är."
   },
   "dashboard": {
     "pageTitle": "Översikt",

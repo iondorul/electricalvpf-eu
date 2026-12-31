@@ -10,6 +10,7 @@ class LanguageDropdownControl {
     // Listă completă cu codurile pentru steaguri oficiale (folosind coduri ISO pentru imagini SVG sau clase dedicate)
     this.languages = [
       { code: "en", name: "English", flagCode: "gb" },
+      { code: "de", name: "Deutsch", flagCode: "de" },
       { code: "it", name: "Italiano", flagCode: "it" },
       { code: "nl", name: "Nederlands", flagCode: "nl" },
       { code: "no", name: "Norsk", flagCode: "no" },
@@ -25,6 +26,7 @@ class LanguageDropdownControl {
     // paginile (/it/, /pl/…) și traducerile rămân și funcționează. Pentru a le readuce, scoate comentariul.
     this.selectorCodes = [
       "en",
+      "de",
       "nl",
       "no",
       "ro",

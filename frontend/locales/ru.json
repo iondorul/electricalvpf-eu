@@ -241,7 +241,9 @@
     "helpWorkflow": "Процесс",
     "helpContact": "Контакты",
     "display": "Display",
-    "helpAbout": "О приложении"
+    "helpAbout": "О приложении",
+    "appLanguageTip": "Язык приложения: {{name}}",
+    "appLanguageNote": "Меняет только язык экранов. Страна компании, налоги и уже выданные документы остаются без изменений."
   },
   "dashboard": {
     "modal": {

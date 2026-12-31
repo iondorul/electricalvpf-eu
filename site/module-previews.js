@@ -25,12 +25,12 @@
   var grid = document.querySelector("#features .features-grid");
   if (!grid) return;
 
-  var LOCALES = ["en", "ro", "uk", "tr", "pl", "ru", "it", "nl", "no", "sv"];
+  var LOCALES = ["en", "ro", "uk", "tr", "pl", "ru", "it", "nl", "no", "sv", "de"];
   // Aceleași nume și steaguri ca selectorul de limbă din aplicație (frontend/js/i18n.js).
   var LOCALE_META = {
     en: ["English", "gb"], ro: ["Română", "ro"], uk: ["Українська", "ua"], tr: ["Türkçe", "tr"],
     pl: ["Polski", "pl"], ru: ["Русский", "ru"], it: ["Italiano", "it"], nl: ["Nederlands", "nl"],
-    no: ["Norsk", "no"], sv: ["Svenska", "se"],
+    no: ["Norsk", "no"], sv: ["Svenska", "se"], de: ["Deutsch", "de"],
   };
 
   // Datele demo care depind de limbă (nume de lucrări, materiale, titluri) + textele ferestrei
@@ -127,6 +127,14 @@
       materials: { cable: "Kabel 3G2,5 mm² (NYM-J)", mcb: "Automatsikring B16, 1P", rcd: "Jordfeilbryter 40 A, 30 mA, type A", led: "LED-panel 60×60, 40 W", board: "Sikringsskap, 12 moduler" },
       units: { m: "m", pcs: "stk" },
       contracts: { lighting: "Oppgradering av belysning — 3 etasjer", db: "Utskifting av sikringsskap og kontrollmålinger", warehouse: "Elektroarbeid i lagerbygg", ev: "Elbillader hjemme", emergency: "Service på nødlys" },
+    },
+    de: {
+      demoData: "Demodaten",
+      saveToQuote: "Im Angebot speichern",
+      jobs: { officeLighting: "Erneuerung der Bürobeleuchtung", evCharger: "Installation einer Wallbox", dbReplacement: "Austausch der Unterverteilung", warehousePower: "Erweiterung der Stromversorgung im Lager", emergencyLighting: "Prüfung der Notbeleuchtung", rewire: "Erneuerung der Elektroinstallation im Wohnhaus", fireAlarm: "Installation einer Brandmeldeanlage" },
+      materials: { cable: "Kabel NYM-J 3x2,5 mm²", mcb: "Leitungsschutzschalter B16, 1-polig", rcd: "FI-Schutzschalter 40 A, 30 mA, Typ A", led: "LED-Panel 60×60, 40 W", board: "Kleinverteiler, 12 Module" },
+      units: { m: "m", pcs: "Stk." },
+      contracts: { lighting: "Erneuerung der Beleuchtung — 3 Etagen", db: "Austausch der Unterverteilung und Messungen", warehouse: "Elektroarbeiten im Lager", ev: "Wallbox zu Hause", emergency: "Wartung der Notbeleuchtung" },
     },
     sv: {
       demoData: "Demodata",
@@ -601,14 +609,16 @@
     it: ["IL PROSSIMO PASSO È TUO", "Ti piace? Provala dal vivo!", "I tuoi clienti. I tuoi lavori. Il tuo spazio di lavoro.", "Crea un account", "Hai già un account?", "Accedi"],
     nl: ["JOUW VOLGENDE STAP", "Bevalt het? Probeer het live!", "Jouw klanten. Jouw projecten. Jouw werkplek.", "Maak een account", "Heb je al een account?", "Inloggen"],
     no: ["DITT NESTE STEG", "Liker du det du ser? Prøv det live!", "Dine kunder. Dine jobber. Din arbeidsplass.", "Opprett en konto", "Har du allerede en konto?", "Logg inn"],
-    sv: ["DITT NÄSTA STEG", "Gillar du det du ser? Prova live!", "Dina kunder. Dina jobb. Din arbetsyta.", "Skapa ett konto", "Har du redan ett konto?", "Logga in"]
+    sv: ["DITT NÄSTA STEG", "Gillar du det du ser? Prova live!", "Dina kunder. Dina jobb. Din arbetsyta.", "Skapa ett konto", "Har du redan ett konto?", "Logga in"],
+    de: ["DEIN NÄCHSTER SCHRITT", "Gefällt dir, was du siehst? Probier es live aus!", "Deine Kunden. Deine Aufträge. Dein Arbeitsplatz.", "Konto erstellen", "Du hast schon ein Konto?", "Anmelden"]
   };
   var LIVE_CHOICES = {
     en: ["I'm new here", "I already have an account"], ro: ["Sunt nou aici", "Am deja un cont"],
     uk: ["Я тут уперше", "У мене вже є обліковий запис"], tr: ["Burada yeniyim", "Zaten hesabım var"],
     pl: ["Jestem tu po raz pierwszy", "Mam już konto"], ru: ["Я здесь впервые", "У меня уже есть аккаунт"],
     it: ["Sono nuovo qui", "Ho già un account"], nl: ["Ik ben hier nieuw", "Ik heb al een account"],
-    no: ["Jeg er ny her", "Jeg har allerede en konto"], sv: ["Jag är ny här", "Jag har redan ett konto"]
+    no: ["Jeg er ny her", "Jeg har allerede en konto"], sv: ["Jag är ny här", "Jag har redan ett konto"],
+    de: ["Ich bin neu hier", "Ich habe schon ein Konto"]
   };
   function liveInvitation() {
     var copy = LIVE_TEXT[currentLocale()] || LIVE_TEXT.en;

@@ -110,6 +110,7 @@ export const COUNTRIES = {
   us: { std: "NEC 250.53", rule: "us", lightning: null, electrodes: ["rodUs58"], connector: "awg6", units: "ft", minRods: 2 },
   no: { std: "NEK 400", rule: "iec", lightning: "en62305", electrodes: ["rodCu16"], connector: "cuBare25", units: "m" },
   se: { std: "SS 436 40 00", rule: "iec", lightning: "en62305", electrodes: ["rodCu16"], connector: "cuBare25", units: "m" },
+  de: { std: "DIN VDE 0100", rule: "iec", lightning: "en62305", electrodes: ["rodCu16"], connector: "stripZn30", units: "m" },
   nl: { std: "NEN 1010", rule: "iec", lightning: "en62305", electrodes: ["rodCu16"], connector: "stripZn30", units: "m" },
   it: { std: "CEI 64-8", rule: "iec", lightning: "en62305", electrodes: ["rodCu16"], connector: "stripZn30", units: "m" },
   pl: { std: "PN-HD 60364", rule: "iec", lightning: "en62305", electrodes: ["rodCu16"], connector: "stripZn30", units: "m" },

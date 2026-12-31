@@ -270,7 +270,9 @@
     "helpWorkflow": "Przepływ pracy",
     "helpContact": "Kontakt",
     "display": "Display",
-    "helpAbout": "O aplikacji"
+    "helpAbout": "O aplikacji",
+    "appLanguageTip": "Język aplikacji: {{name}}",
+    "appLanguageNote": "Zmienia tylko język ekranów. Kraj firmy, podatki i już wystawione dokumenty pozostają bez zmian."
   },
   "dashboard": {
     "modal": {

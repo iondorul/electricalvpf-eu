@@ -8,7 +8,7 @@
       const lang = document.documentElement.lang;
       document.querySelectorAll('a[data-legal]').forEach((a) => {
           const suffix = !lang || lang === 'ro' ? '' : '-' + lang;
-          a.setAttribute('href', 'https://electricalvpf.app/frontend/legal/' + a.getAttribute('data-legal') + suffix + '.html?returnSite=eu');
+          a.setAttribute('href', 'https://electricalvpf.app/frontend/legal/' + a.getAttribute('data-legal') + suffix + '.html');
       });
   }
   document.addEventListener('site:lang-applied', updateLegalLinks);
@@ -16,7 +16,7 @@
   // Resursa gratuită (model de ofertă / deviz): româna are modelul românesc, celelalte limbi modelul UK (engleză).
   // Același tabel ca site/tools/build-home-pages.js (RESOURCE_URLS) — pagina statică pornește deja corect.
   function updateResourceLinks() {
-      const urls = { tr: '/tr/elektrik-isleri-teklif-sablonu/', ru: '/ru/smeta-elektromontazhnye-raboty/', ro: '/ro/model-deviz-instalatii-electrice/', no: '/no/tilbudsmal-elektriker/', nl: '/nl/offerte-sjabloon-elektricien/', it: '/it/modello-preventivo-elettricista/', pl: '/pl/wzor-oferty-elektryka/', uk: '/uk/koshtorys-elektromontazhni-roboty/', sv: '/sv/offertmall-elektriker/' };
+      const urls = { tr: '/tr/elektrik-isleri-teklif-sablonu/', ru: '/ru/smeta-elektromontazhnye-raboty/', ro: '/ro/model-deviz-instalatii-electrice/', no: '/no/tilbudsmal-elektriker/', nl: '/nl/offerte-sjabloon-elektricien/', de: '/de/angebotsvorlage-elektriker/', it: '/it/modello-preventivo-elettricista/', pl: '/pl/wzor-oferty-elektryka/', uk: '/uk/koshtorys-elektromontazhni-roboty/', sv: '/sv/offertmall-elektriker/' };
       const url = urls[document.documentElement.lang] || '/electrical-quote-template/';
       document.querySelectorAll('a[data-resource="quote-template"]').forEach((a) => {
           a.setAttribute('href', url);
@@ -27,7 +27,7 @@
   // Pagina Contact în limba paginii (același tabel ca CONTACT_URLS din site/tools/build-home-pages.js).
   function updateContactLinks() {
       const urls = { en: 'https://electricalvpf.app/contact/', ro: 'https://electricalvpf.app/ro/contact/', no: 'https://electricalvpf.app/no/contact/', nl: 'https://electricalvpf.app/nl/contact/', it: 'https://electricalvpf.app/it/contact/',
-          pl: 'https://electricalvpf.app/pl/contact/', sv: 'https://electricalvpf.app/sv/contact/', tr: 'https://electricalvpf.app/tr/contact/', uk: 'https://electricalvpf.app/uk/contact/', ru: 'https://electricalvpf.app/ru/contact/' };
+          pl: 'https://electricalvpf.app/pl/contact/', sv: 'https://electricalvpf.app/sv/contact/', tr: 'https://electricalvpf.app/tr/contact/', uk: 'https://electricalvpf.app/uk/contact/', ru: 'https://electricalvpf.app/ru/contact/', de: 'https://electricalvpf.app/de/contact/' };
       const url = urls[document.documentElement.lang] || 'https://electricalvpf.app/contact/';
       document.querySelectorAll('a[data-contact]').forEach((a) => a.setAttribute('href', url));
   }

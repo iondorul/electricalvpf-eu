@@ -18,6 +18,7 @@
     <link rel="alternate" hreflang="tr" href="https://electricalvpf.app/tr/">
     <link rel="alternate" hreflang="uk" href="https://electricalvpf.app/uk/">
     <link rel="alternate" hreflang="ru" href="https://electricalvpf.app/ru/">
+    <link rel="alternate" hreflang="de" href="https://electricalvpf.app/de/">
     <link rel="alternate" hreflang="x-default" href="https://electricalvpf.app/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="ElectricalVPF">
@@ -34,6 +35,7 @@
     <meta property="og:locale:alternate" content="tr_TR">
     <meta property="og:locale:alternate" content="uk_UA">
     <meta property="og:locale:alternate" content="ru_RU">
+    <meta property="og:locale:alternate" content="de_DE">
     <meta property="og:image" content="https://electricalvpf.app/site/img/og-image.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -76,7 +78,7 @@
         window.SITE_LANG_STORAGE_KEY = "locale";
         window.SITE_LANG_DETECT = false;
         window.SITE_PAGE_LANG = "ro";
-        window.SITE_PAGE_URLS = {"en":"/","ro":"/ro/","no":"/no/","nl":"/nl/","it":"/it/","pl":"/pl/","sv":"/sv/","tr":"/tr/","uk":"/uk/","ru":"/ru/"};
+        window.SITE_PAGE_URLS = {"en":"/","ro":"/ro/","no":"/no/","nl":"/nl/","it":"/it/","pl":"/pl/","sv":"/sv/","tr":"/tr/","uk":"/uk/","ru":"/ru/","de":"/de/"};
 
         // Temă + verificare sesiune, aplicate sincron în <head>, ca să nu apară un flash.
         (function () {
@@ -883,11 +885,11 @@
         <div class="container footer-flex">
             <p>© 2026 <span data-i18n="footerText">ElectricalVPF. Toate drepturile rezervate.</span></p>
             <nav class="footer-legal" aria-label="Legal">
-                <a href="https://electricalvpf.app/frontend/legal/terms.html?returnSite=eu" data-legal="terms" data-i18n="legalTerms">Termeni și Condiții</a>
-                <a href="https://electricalvpf.app/frontend/legal/privacy.html?returnSite=eu" data-legal="privacy" data-i18n="legalPrivacy">Confidențialitate</a>
-                <a href="https://electricalvpf.app/frontend/legal/cookies.html?returnSite=eu" data-legal="cookies" data-i18n="legalCookies">Cookie-uri</a>
-                <a href="https://electricalvpf.app/frontend/legal/refund-policy.html?returnSite=eu" data-legal="refund-policy" data-i18n="legalRefund">Rambursare &amp; Anulare</a>
-                <a href="https://electricalvpf.app/frontend/legal/legal-notice.html?returnSite=eu" data-legal="legal-notice" data-i18n="legalNotice">Date de identificare</a>
+                <a href="https://electricalvpf.app/frontend/legal/terms.html" data-legal="terms" data-i18n="legalTerms">Termeni și Condiții</a>
+                <a href="https://electricalvpf.app/frontend/legal/privacy.html" data-legal="privacy" data-i18n="legalPrivacy">Confidențialitate</a>
+                <a href="https://electricalvpf.app/frontend/legal/cookies.html" data-legal="cookies" data-i18n="legalCookies">Cookie-uri</a>
+                <a href="https://electricalvpf.app/frontend/legal/refund-policy.html" data-legal="refund-policy" data-i18n="legalRefund">Rambursare &amp; Anulare</a>
+                <a href="https://electricalvpf.app/frontend/legal/legal-notice.html" data-legal="legal-notice" data-i18n="legalNotice">Date de identificare</a>
                 <a href="https://electricalvpf.app/ro/contact/" data-contact="" data-i18n="contactNav">Contact</a>
             </nav>
             <nav class="footer-resources" aria-label="Resources">
@@ -900,12 +902,12 @@
     <!-- Scripturi -->
     <!-- config.js e fișierul aplicației (nemodificat): de aici vine API_BASE_URL folosit la verificarea sesiunii. -->
     <script src="/frontend/js/config.js?v=20261225-company-country"></script>
-    <script src="/site/translations.js?v=20261230-taxes2"></script>
-    <script src="/site/plans-i18n.js?v=20261230-taxes"></script>
-    <script src="/site/proofs-i18n.js?v=no-copy-review-1"></script>
-    <script src="/site/language-dropdown.js?v=20261225-no-us"></script>
-    <script src="/site/help-menu.js?v=20260929-mail-choices"></script>
-    <script src="/site/about.js?v=20261227-flow"></script>
+    <script src="/site/translations.js?v=20261231-de-site"></script>
+    <script src="/site/plans-i18n.js?v=20261231-de-site"></script>
+    <script src="/site/proofs-i18n.js?v=20261231-de-site"></script>
+    <script src="/site/language-dropdown.js?v=20261231-de-site"></script>
+    <script src="/site/help-menu.js?v=20261231-de-site"></script>
+    <script src="/site/about.js?v=20261231-de-site"></script>
     <script src="/site/cosmos.js?v=20260929-cosmos" defer=""></script>
     <script src="/site/ai-signal.js?v=20261230-title3c" defer=""></script>
     <script src="/site/hero-align.js?v=20261205-ai-signal2" defer=""></script>
@@ -913,18 +915,18 @@
     <script src="https://electricalvpf.app/frontend/js/plan-allowances.js?v=20261015-shared-outlines"></script>
     <script src="/site/proofs.js?v=20260930-seo-urls"></script>
     <!-- Fereastra de abonare la noutăți (double opt-in; RO / EN): după 30 s sau la jumătatea paginii, o dată pe vizită. -->
-    <script src="/site/newsletter-popup.js?v=20261021-i18n10"></script>
+    <script src="/site/newsletter-popup.js?v=20261231-de-site"></script>
     <script src="/site/phone-tips.js?v=20260927-phone-tips-v3"></script>
     <script src="/site/workflow-tips.js?v=20260930-seo-urls"></script>
-    <script src="/site/module-previews.js?v=20261230-taxes2"></script>
+    <script src="/site/module-previews.js?v=20261231-de-site"></script>
     <script src="/site/jt-pending.js?v=20260923-jt-delete"></script>
     <script src="/site/jt-offer-flow.js?v=20260930-seo-urls"></script>
     <!-- Sursa vizitei → linkurile de înregistrare, doar prin URL (fără cookie-uri / stocare). -->
     <script src="/site/attribution.js?v=20260930-attribution"></script>
     <script type="module" src="/site/calculator-jt-widget.js?v=20260930-seo-urls"></script>
-    <script type="module" src="/site/earth-widget.js?v=20261124-earth"></script>
+    <script type="module" src="/site/earth-widget.js?v=20261231-de-site"></script>
     <script src="/site/hero-select.js?v=20261124-hs" defer=""></script>
-    <script src="/site/site-header.js?v=20261124-earth-menu"></script>
+    <script src="/site/site-header.js?v=20261231-de-site"></script>
 
     <!-- Sesiune validă -> direct în dashboard (vezi site/session-redirect.js). Ultimul, după config.js. -->
     <script src="/site/session-redirect.js?v=20260928-remember"></script>

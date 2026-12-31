@@ -25,6 +25,7 @@
     pl: "Dzień dobry! Jestem zainteresowany ElectricalVPF dla mojej firmy. Chciałbym dowiedzieć się więcej.",
     ru: "Здравствуйте! Меня интересует ElectricalVPF для моей компании. Хотел бы узнать подробнее.",
     it: "Salve! Sono interessato a ElectricalVPF per la mia azienda. Vorrei avere più informazioni.",
+    de: "Hallo! Ich interessiere mich für ElectricalVPF für meinen Betrieb. Ich möchte gern mehr erfahren.",
     nl: "Hallo! Ik ben geïnteresseerd in ElectricalVPF voor mijn bedrijf. Ik wil graag meer weten.",
     no: "Hei! Jeg er interessert i ElectricalVPF for firmaet mitt. Jeg vil gjerne vite mer.",
     sv: "Hej! Jag är intresserad av ElectricalVPF för mitt företag. Jag vill gärna veta mer."
@@ -46,6 +47,7 @@
     ru: ["Почтовая программа", "Копировать адрес", "Адрес скопирован"],
     it: ["App di posta", "Copia indirizzo", "Indirizzo copiato"],
     nl: ["E-mailapp", "Adres kopiëren", "Adres gekopieerd"],
+    de: ["E-Mail-App", "Adresse kopieren", "Adresse kopiert"],
     no: ["E-postapp", "Kopier adresse", "Adresse kopiert"],
     sv: ["E-postapp", "Kopiera adress", "Adress kopierad"]
   };
