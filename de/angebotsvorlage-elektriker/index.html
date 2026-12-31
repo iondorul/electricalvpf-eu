@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<!-- Deutsche Version der kostenlosen Angebotsvorlage (gleiche Struktur wie /nl/offerte-sjabloon-elektricien/). Dateien: site/downloads/angebotsvorlage-elektriker.* (site/tools/build-quote-template.py de). Absolute Pfade. -->
+<html lang="de" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kostenlose Angebotsvorlage für Elektriker (Word, Excel, PDF) | ElectricalVPF</title>
+    <meta name="description"
+        content="Kostenlose Angebotsvorlage für Elektriker: Arbeitsleistung und Material getrennt, MwSt. nur für umsatzsteuerpflichtige Betriebe, Zahlungsbedingungen und Auftragserteilung. Word, Excel und PDF – ohne Konto.">
+    <link rel="canonical" href="https://electricalvpf.app/de/angebotsvorlage-elektriker/">
+    <link rel="alternate" hreflang="it" href="https://electricalvpf.app/it/modello-preventivo-elettricista/">
+    <link rel="alternate" hreflang="pl" href="https://electricalvpf.app/pl/wzor-oferty-elektryka/">
+    <link rel="alternate" hreflang="uk" href="https://electricalvpf.app/uk/koshtorys-elektromontazhni-roboty/">
+    <link rel="alternate" hreflang="sv" href="https://electricalvpf.app/sv/offertmall-elektriker/">
+    <link rel="alternate" hreflang="nl" href="https://electricalvpf.app/nl/offerte-sjabloon-elektricien/">
+    <link rel="alternate" hreflang="de" href="https://electricalvpf.app/de/angebotsvorlage-elektriker/">
+    <link rel="alternate" hreflang="no" href="https://electricalvpf.app/no/tilbudsmal-elektriker/">
+    <link rel="alternate" hreflang="ro" href="https://electricalvpf.app/ro/model-deviz-instalatii-electrice/">
+    <link rel="alternate" hreflang="en-GB" href="https://electricalvpf.app/electrical-quote-template/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="ElectricalVPF">
+    <meta property="og:locale" content="de_DE">
+    <meta property="og:url" content="https://electricalvpf.app/de/angebotsvorlage-elektriker/">
+    <meta property="og:title" content="Kostenlose Angebotsvorlage für Elektriker (Word, Excel, PDF)">
+    <meta property="og:description"
+        content="Angebot mit Arbeitsleistung und Material, MwSt. nur für umsatzsteuerpflichtige Betriebe, was nicht enthalten ist, Zahlungsbedingungen und Auftragserteilung. Ohne Konto.">
+    <meta property="og:image" content="https://electricalvpf.app/site/img/angebotsvorlage-elektriker.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/png" href="/site/img/favicon-light.png">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/site/style.css?v=20261230-title3c">
+    <link rel="stylesheet" href="/site/cosmos.css?v=20261002-auth-cosmos">
+    <style>
+        /* Aceleași tokenuri ca vitrina (site/style.css). Calm: spațiere, borduri de 1px, fără umbre tari. */
+        .qt-header-actions { display: flex; align-items: center; gap: 10px; }
+        .qt-header-actions a { font-size: .9rem; padding: 9px 16px; border-radius: 8px; text-decoration: none; font-weight: 600; }
+        .qt-login { color: var(--text-main); border: 1px solid var(--border-color); }
+        .qt-login:hover { border-color: var(--accent-color); }
+
+        .qt-hero { padding: 24px 0 24px; }
+        .qt-grid { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: 48px; align-items: start; }
+        .qt-hero h1 { color: var(--text-heading); font-size: 2.3rem; line-height: 1.2; margin-bottom: 14px; }
+        .qt-lead { color: var(--text-muted); font-size: 1.08rem; margin-bottom: 26px; max-width: 34em; }
+
+        .qt-downloads { display: grid; gap: 10px; max-width: 420px; }
+        .qt-download { display: flex; align-items: center; gap: 14px; padding: 14px 16px; border: 1px solid var(--border-color); border-radius: 12px; background: color-mix(in srgb, var(--bg-card) 88%, transparent); color: var(--text-main); text-decoration: none; transition: border-color .15s ease; }
+        .qt-download:hover, .qt-download:focus-visible { border-color: var(--accent-color); }
+        .qt-download i { font-size: 1.5rem; width: 28px; text-align: center; }
+        .qt-download .fa-file-word { color: #4f8ef7; }
+        .qt-download .fa-file-excel { color: #34a853; }
+        .qt-download .fa-file-pdf { color: #ef6a5b; }
+        .qt-download strong { display: block; font-size: .98rem; }
+        .qt-download span { display: block; color: var(--text-muted); font-size: .82rem; }
+        .qt-download .fa-download { margin-left: auto; font-size: .95rem; color: var(--text-muted); }
+        .qt-free-note { margin-top: 12px; color: var(--text-muted); font-size: .85rem; }
+
+        .qt-after { display: none; max-width: 420px; margin-top: 14px; padding: 14px 16px; border: 1px solid color-mix(in srgb, var(--accent-color) 35%, transparent); border-radius: 12px; font-size: .92rem; }
+        .qt-after.is-visible { display: block; }
+        .qt-after a { color: var(--accent-color); font-weight: 600; }
+
+        .qt-preview { border: 1px solid var(--border-color); border-radius: 12px; overflow: hidden; background: #fff; }
+        .qt-preview img { display: block; width: 100%; height: auto; }
+        .qt-preview-caption { margin-top: 8px; color: var(--text-muted); font-size: .8rem; text-align: center; }
+
+        .qt-section { padding: 40px 0; }
+        .qt-section h2 { color: var(--text-heading); font-size: 1.5rem; margin-bottom: 18px; }
+        .qt-checklist { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 28px; list-style: none; }
+        .qt-checklist li { display: flex; gap: 12px; color: var(--text-main); }
+        .qt-checklist i { color: var(--accent-color); margin-top: 5px; }
+        .qt-checklist b { color: var(--text-heading); }
+        .qt-checklist span { color: var(--text-muted); }
+
+        .qt-bridge { padding: 32px; border: 1px solid var(--border-color); border-radius: 16px; background: color-mix(in srgb, var(--bg-card) 85%, transparent); }
+        .qt-bridge h2 { margin-bottom: 10px; }
+        .qt-bridge p { color: var(--text-muted); max-width: 46em; margin-bottom: 18px; }
+        .qt-steps { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; list-style: none; }
+        .qt-steps li { padding: 6px 12px; border: 1px solid var(--border-color); border-radius: 999px; font-size: .85rem; color: var(--text-main); }
+        .qt-steps li i { color: var(--accent-color); margin-right: 6px; }
+        .qt-bridge .btn-primary { display: inline-block; padding: 13px 22px; border-radius: 8px; color: #111827; font-weight: 700; text-decoration: none; }
+        .qt-bridge small { display: block; margin-top: 10px; color: var(--text-muted); }
+
+        .qt-faq details { border-bottom: 1px solid var(--border-color); padding: 14px 0; }
+        .qt-faq summary { cursor: pointer; color: var(--text-heading); font-weight: 600; }
+        .qt-faq details p { margin-top: 10px; color: var(--text-muted); max-width: 52em; }
+        .qt-faq a { color: var(--accent-color); }
+
+        .qt-disclaimer { padding: 8px 0 40px; color: var(--text-muted); font-size: .82rem; }
+        [data-theme="dark"] .site-footer { background-color: rgba(9, 13, 22, .72); }
+
+        @media (max-width: 900px) {
+            .qt-grid { grid-template-columns: 1fr; gap: 32px; }
+            .qt-hero h1 { font-size: 1.8rem; }
+            .qt-checklist { grid-template-columns: 1fr; }
+        }
+        @media (max-width: 560px) {
+            .qt-hero { padding-top: 24px; }
+            .qt-header-actions .qt-login { display: none; }
+            .qt-bridge { padding: 22px; }
+            .logo { font-size: 1.3rem; }
+            .logo-mark { width: 38px; height: 38px; }
+        }
+    </style>
+    <script>
+        // Design: derselbe Schlüssel wie Startseite und App ("theme"); dunkel als Standard.
+        (function () {
+            var pref = "dark";
+            try {
+                var stored = localStorage.getItem("theme");
+                if (stored === "light" || stored === "dark" || stored === "system") pref = stored;
+            } catch (err) { /* Speicher nicht verfügbar */ }
+            if (pref === "system") pref = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+            document.documentElement.setAttribute("data-theme", pref);
+        })();
+    </script>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "Ist die Angebotsvorlage kostenlos?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Ja. Laden Sie sie als Word, Excel oder PDF herunter und nutzen Sie sie so oft Sie möchten. Ohne Konto und ohne E-Mail-Adresse." }
+            },
+            {
+                "@type": "Question",
+                "name": "Was ist der Unterschied zwischen Festpreis und Kostenvoranschlag?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Beim Festpreis vereinbaren Sie einen festen Betrag. Ein Kostenvoranschlag ist eine Schätzung: Der Endpreis kann abweichen. Zeigt sich, dass der Kostenvoranschlag wesentlich überschritten wird, müssen Sie den Kunden nach § 649 BGB unverzüglich informieren; der Kunde kann den Vertrag dann kündigen. Ein Kostenvoranschlag ist nach § 632 Abs. 3 BGB im Zweifel nicht zu vergüten. Prüfen Sie den aktuellen Gesetzestext auf gesetze-im-internet.de oder bei einem Berater. Schreiben Sie auf jeden Fall klar, welche Preisart es ist und was enthalten ist und was nicht." }
+            },
+            {
+                "@type": "Question",
+                "name": "Muss ich die MwSt. auf das Angebot schreiben?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Umsatzsteuerpflichtige Betriebe berechnen Umsatzsteuer; in Deutschland gilt für die meisten Leistungen der Regelsteuersatz von 19 %, daneben gibt es den ermäßigten Satz von 7 % und den Nullsatz für bestimmte Photovoltaikanlagen (§ 12 Abs. 3 UStG). Als Kleinunternehmer nach § 19 UStG berechnen Sie keine Umsatzsteuer: Streichen Sie dann die MwSt.-Zeile und vermerken Sie § 19 UStG. Privatkunden vergleichen meist Bruttobeträge: Schreiben Sie deshalb deutlich dazu, ob der Preis inklusive oder zuzüglich MwSt. gilt." }
+            },
+            {
+                "@type": "Question",
+                "name": "Kann der Kunde das Angebot online annehmen?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Mit ElectricalVPF machen Sie aus dem angenommenen Angebot einen Vertrag, den der Kunde online auf dem Handy unterschreibt (PRO-Tarif), und danach eine Rechnung." }
+            }
+        ]
+    }
+    </script>
+    <link rel="alternate" hreflang="ru" href="https://electricalvpf.app/ru/smeta-elektromontazhnye-raboty/">
+    <link rel="alternate" hreflang="tr" href="https://electricalvpf.app/tr/elektrik-isleri-teklif-sablonu/">
+</head>
+
+<body>
+    <!-- site-header:start — antetul comun: templates/site-header.html (site/tools/build-site-header.js) -->
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="/" class="logo-link" aria-label="ElectricalVPF">
+                <img class="logo-mark logo-mark-dark" src="/site/img/favicon-dark.png" alt="">
+                <img class="logo-mark logo-mark-light" src="/site/img/favicon-light.png" alt="">
+                <span class="logo">Electrical<span>VPF</span></span>
+            </a>
+            <!-- Pe mobil, meniul „?" (Ajutor) e mutat aici de site/help-menu.js — separat de meniul de navigare. -->
+            <div class="header-mobile-actions">
+                <div id="help-slot-mobile" class="help-slot"></div>
+                <button id="mobile-menu-toggle" class="mobile-menu-toggle" type="button" aria-label="Menü öffnen" data-i18n-aria-label="mobileMenuOpenLabel" aria-expanded="false" aria-controls="mobile-nav-drawer">☰</button>
+                <!-- „Înregistrare” cu discul (farfuria) și pe ecran îngust (30 dec 2026, PO), sub „?” și ☰. -->
+                <a href="https://electricalvpf.app/frontend/register.html?returnSite=eu" class="auth-register-mobile"><span class="auth-register-text" data-i18n="register">Registrieren</span></a>
+            </div>
+            <nav class="nav-links">
+                <a href="/de/#product" data-i18n="product">Produkt</a>
+                <div class="nav-dropdown" id="explore-dropdown"><button class="nav-dropdown-toggle" id="explore-dropdown-toggle" type="button" aria-expanded="false" aria-controls="explore-dropdown-menu"><span data-i18n="exploreShort">Entdecken</span><i class="fas fa-chevron-down" aria-hidden="true"></i></button><div class="nav-dropdown-menu help-menu" id="explore-dropdown-menu" aria-hidden="true"><a href="/de/#features" class="help-menu-item"><span class="help-menu-icon"><i class="fas fa-laptop" aria-hidden="true"></i></span><span class="help-menu-label" data-i18n="nav.explore.app">Die App, wie sie ist</span></a>
+                        <a href="/de/#workflow" class="help-menu-item"><span class="help-menu-icon"><i class="fas fa-diagram-project" aria-hidden="true"></i></span><span class="help-menu-label" data-i18n="nav.explore.workflow">Arbeitsablauf Schritt für Schritt</span></a></div></div>
+                <div class="nav-dropdown" id="features-dropdown">
+                    <button class="nav-dropdown-toggle" id="features-dropdown-toggle" type="button" aria-expanded="false" aria-controls="features-dropdown-menu">
+                        <span data-i18n="features">Funktionen</span>
+                        <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                    </button>
+                    <div class="nav-dropdown-menu help-menu features-menu" id="features-dropdown-menu" aria-hidden="true">
+                        <span class="help-section-title" data-i18n="nav.tools.free">Kostenlose Tools</span>
+                        <a href="/de/#calculator-tool" class="help-menu-item">
+                            <span class="help-menu-icon"><i class="fas fa-calculator" aria-hidden="true"></i></span>
+                            <span class="help-menu-text">
+                                <span class="help-menu-label" data-i18n="nav.tools.calculator">Kabelrechner</span>
+                                <span class="help-menu-state" data-i18n="nav.tools.calculatorTooltip">Leitungsquerschnitt und Spannungsfall berechnen</span>
+                            </span>
+                        </a>
+                        <a href="/de/#earth-tool" class="help-menu-item">
+                            <span class="help-menu-icon"><i class="fas fa-arrow-down-short-wide" aria-hidden="true"></i></span>
+                            <span class="help-menu-text">
+                                <span class="help-menu-label" data-i18n="nav.tools.earth">Erder</span>
+                                <span class="help-menu-state" data-i18n="nav.tools.earthTooltip">Wie viele Staberder, in welchem Abstand und welcher Leiter · nach der Norm deines Landes</span>
+                            </span>
+                        </a>
+                        <div class="help-sep" role="separator"></div>
+                        <span class="help-section-title" data-i18n="nav.resources.free">Kostenlose Vorlagen</span>
+                        <a href="/de/angebotsvorlage-elektriker/" data-resource="quote-template" class="help-menu-item">
+                            <span class="help-menu-icon"><i class="fas fa-file-lines" aria-hidden="true"></i></span>
+                            <span class="help-menu-text">
+                                <span class="help-menu-label" data-i18n="nav.resources.quoteTemplate">Kostenlose Angebotsvorlage für Elektriker</span>
+                                <span class="help-menu-state" data-i18n="nav.resources.quoteTemplateTooltip">Word, Excel und PDF · kostenlos, für Elektriker in Deutschland</span>
+                            </span>
+                        </a>
+                    </div>
+                </div>
+                <div class="nav-dropdown" id="tutorials-dropdown"><button class="nav-dropdown-toggle" id="tutorials-dropdown-toggle" type="button" aria-expanded="false" aria-controls="tutorials-dropdown-menu"><span data-i18n="viewTutorials">Anleitungen ansehen</span><i class="fas fa-chevron-down" aria-hidden="true"></i></button><div class="nav-dropdown-menu tutorials-menu" id="tutorials-dropdown-menu" aria-hidden="true"><a class="tutorial-overview" href="https://electricalvpf.app/demo/#tutorial-overview"><span class="tutorial-orbit" aria-hidden="true">▶</span><span><strong data-i18n="tutorial.overview">Überblick</strong><small data-i18n="tutorial.intro">Ein Auftrag, vom ersten Anruf bis zur Bezahlung: das Angebot, die Annahme durch den Kunden, der online unterschriebene Vertrag, die Rechnung und die Zahlung. Wähle danach unten einen Schritt, um ihn im Detail zu sehen.</small></span><span aria-hidden="true">↗</span></a>
+    <div class="tutorial-section"><span data-i18n="tutorial.steps">Schritt für Schritt</span><span>15</span></div>
+    <div class="tutorial-grid"><a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-01-add-client"><span class="tutorial-number">1</span><span data-i18n="tutorial.c01t">Einen Kunden anlegen</span><small>0:44</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-02-work-request"><span class="tutorial-number">2</span><span data-i18n="tutorial.c02t">Eine Auftragsanfrage erfassen</span><small>0:56</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-03-work"><span class="tutorial-number">3</span><span data-i18n="tutorial.c03t">Daraus einen Auftrag machen</span><small>0:48</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-04-estimated-materials"><span class="tutorial-number">4</span><span data-i18n="tutorial.c04t">Das Material kalkulieren</span><small>1:10</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-05-materials"><span class="tutorial-number">5</span><span data-i18n="tutorial.c05t">Material auf dem Auftrag</span><small>0:57</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-06-estimated-quote"><span class="tutorial-number">6</span><span data-i18n="tutorial.c06t">Den Auftrag kalkulieren</span><small>1:38</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-07-quote"><span class="tutorial-number">7</span><span data-i18n="tutorial.c07t">Das Angebot erstellen</span><small>0:46</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-07b-quote-pdf"><span class="tutorial-number">8</span><span data-i18n="tutorial.c07bt">Vorschau des Angebots-PDF</span><small>0:27</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-08-send-quote"><span class="tutorial-number">9</span><span data-i18n="tutorial.c08t">Das Angebot senden</span><small>0:53</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-09-quote-accepted"><span class="tutorial-number">10</span><span data-i18n="tutorial.c09t">Der Kunde nimmt online an</span><small>0:41</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-10-contract"><span class="tutorial-number">11</span><span data-i18n="tutorial.c10t">Vertrag, von beiden unterschrieben</span><small>2:57</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-11-invoice"><span class="tutorial-number">12</span><span data-i18n="tutorial.c11t">Rechnung aus dem Angebot</span><small>1:12</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-12-job-status"><span class="tutorial-number">13</span><span data-i18n="tutorial.c12t">Bezahlt, Auftrag abgeschlossen</span><small>1:08</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-13-bonus-leads"><span class="tutorial-number">14</span><span data-i18n="tutorial.c13t">Von der Anfrage zum Kunden</span><small>1:17</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-14-archive"><span class="tutorial-number">15</span><span data-i18n="tutorial.c14t">Archivieren, ohne etwas zu verlieren</span><small>1:52</small></a></div>
+    <a class="tutorial-library" href="https://electricalvpf.app/demo/"><span data-i18n="viewTutorials">Anleitungen ansehen</span><span aria-hidden="true">→</span></a></div></div>
+                <a href="/de/#pricing" data-i18n="pricing">Preise</a>
+                <a href="https://electricalvpf.app/de/contact/" data-contact="" data-i18n="contactNav">Kontakt</a>
+
+
+                <!-- Ajutor „?" (ca în aplicație): Limbă · Afișare (luminos/întunecat) · Contact — site/help-menu.js -->
+                <div id="help-slot-desktop" class="help-slot">
+                    <div class="nav-dropdown help-dropdown" id="help-dropdown">
+                        <button class="theme-toggle-btn help-toggle-btn" id="help-dropdown-toggle" type="button" aria-label="Hilfe" data-i18n-aria-label="helpLabel" aria-haspopup="true" aria-expanded="false" aria-controls="help-dropdown-menu">
+                            <svg class="help-toggle-outline" width="40" height="40" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><circle cx="20" cy="20" r="19.5" fill="none" stroke-width="1"></circle><path class="help-toggle-mark" transform="translate(11.5 11.5) scale(0.033203125)" d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM169.8 165.3c7.9-22.3 29.1-37.3 52.8-37.3h58.3c34.9 0 63.1 28.3 63.1 63.1c0 22.6-12.1 43.5-31.7 54.8L280 264.4c-.2 13-10.9 23.6-24 23.6c-13.3 0-24-10.7-24-24V250.5c0-8.6 4.6-16.5 12.1-20.8l44.3-25.4c4.7-2.7 7.6-7.7 7.6-13.1c0-8.4-6.8-15.1-15.1-15.1H222.6c-3.4 0-6.4 2.1-7.5 5.3l-.4 1.2c-4.4 12.5-18.2 19-30.6 14.6s-19-18.2-14.6-30.6l.4-1.2zM224 352a32 32 0 1 1 64 0 32 32 0 1 1 -64 0z"></path></svg>
+                        </button>
+                        <div class="nav-dropdown-menu help-menu" id="help-dropdown-menu" aria-hidden="true">
+                            <span class="help-section-title" data-i18n="helpLanguageGroup">Sprache</span>
+                            <div id="language-control-container" class="help-lang" data-click-only=""></div>
+                            <div class="help-sep" role="separator"></div>
+                            <span class="help-section-title" data-i18n="helpDisplayGroup">Anzeige</span>
+                            <button type="button" class="help-menu-item help-theme-item" data-theme-toggle="">
+                                <span class="help-menu-icon"><i class="fas fa-sun" data-theme-icon="" aria-hidden="true"></i></span>
+                                <span class="help-menu-text">
+                                    <span class="help-menu-label" data-theme-label="">Schimbă pe modul luminos</span>
+                                    <span class="help-menu-state" data-theme-state="">Ecran acum: întunecat</span>
+                                </span>
+                            </button>
+                            <div class="help-sep" role="separator"></div>
+                            <span class="help-section-title" data-i18n="helpContactItem">Kontakt</span>
+                            <button type="button" class="help-menu-item" data-help-contact="">
+                                <span class="help-menu-icon"><i class="fas fa-envelope" aria-hidden="true"></i></span>
+                                <span class="help-menu-label" data-i18n="helpContactRow">E-Mail, Telefon, Website</span>
+                            </button>
+                            <div class="help-sep" role="separator"></div>
+                            <span class="help-section-title" data-about-text="section">Despre</span>
+                            <button type="button" class="help-menu-item" data-help-about="" aria-haspopup="dialog">
+                                <span class="help-menu-icon"><i class="fas fa-rocket" aria-hidden="true"></i></span>
+                                <span class="help-menu-text">
+                                    <span class="help-menu-label">ElectricalVPF</span>
+                                    <span class="help-menu-state" data-about-text="menu">Omul, experiența și AI-ul din spatele aplicației</span>
+                                </span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <span class="auth-combo">
+                    <a href="https://electricalvpf.app/frontend/login.html?returnSite=eu" class="btn-secondary btn-login"><i class="fa-solid fa-right-to-bracket" aria-hidden="true"></i><span data-i18n="login">Anmelden</span></a>
+                    <a href="https://electricalvpf.app/frontend/register.html?returnSite=eu" class="auth-register"><span class="auth-register-text" data-i18n="register">Registrieren</span></a>
+                </span>
+            </nav>
+        </div>
+        <div id="mobile-nav-overlay" class="mobile-nav-overlay" hidden=""></div>
+        <aside id="mobile-nav-drawer" class="mobile-nav-drawer" aria-hidden="true" aria-modal="true" aria-labelledby="mobile-nav-title" inert="">
+            <div class="mobile-nav-header">
+                <span id="mobile-nav-title" class="mobile-nav-title" data-i18n="mobileMenuTitle">Menü</span>
+                <button id="mobile-menu-close" class="mobile-menu-close" type="button" aria-label="Menü schließen" data-i18n-aria-label="mobileMenuCloseLabel">×</button>
+            </div>
+            <nav class="mobile-nav-links" aria-label="Mobile Navigation" data-i18n-aria-label="mobileNavigationLabel">
+                <a href="/de/#product" data-i18n="product">Produkt</a>
+                <details class="mobile-features mobile-explore"><summary><span data-i18n="exploreShort">Entdecken</span><i class="fas fa-chevron-down" aria-hidden="true"></i></summary><div class="mobile-features-items"><a href="/de/#features" class="help-menu-item"><span class="help-menu-icon"><i class="fas fa-laptop" aria-hidden="true"></i></span><span class="help-menu-label" data-i18n="nav.explore.app">Die App, wie sie ist</span></a>
+                        <a href="/de/#workflow" class="help-menu-item"><span class="help-menu-icon"><i class="fas fa-diagram-project" aria-hidden="true"></i></span><span class="help-menu-label" data-i18n="nav.explore.workflow">Arbeitsablauf Schritt für Schritt</span></a></div></details>
+                <details class="mobile-features">
+                    <summary><span data-i18n="features">Funktionen</span><i class="fas fa-chevron-down" aria-hidden="true"></i></summary>
+                    <div class="mobile-features-items">
+                        <span class="mobile-nav-group" data-i18n="nav.tools.free">Kostenlose Tools</span>
+                        <a href="/de/#calculator-tool" class="help-menu-item">
+                            <span class="help-menu-icon"><i class="fas fa-calculator" aria-hidden="true"></i></span>
+                            <span class="help-menu-text">
+                                <span class="help-menu-label" data-i18n="nav.tools.calculator">Kabelrechner</span>
+                                <span class="help-menu-state" data-i18n="nav.tools.calculatorTooltip">Leitungsquerschnitt und Spannungsfall berechnen</span>
+                            </span>
+                        </a>
+                        <a href="/de/#earth-tool" class="help-menu-item">
+                            <span class="help-menu-icon"><i class="fas fa-arrow-down-short-wide" aria-hidden="true"></i></span>
+                            <span class="help-menu-text">
+                                <span class="help-menu-label" data-i18n="nav.tools.earth">Erder</span>
+                                <span class="help-menu-state" data-i18n="nav.tools.earthTooltip">Wie viele Staberder, in welchem Abstand und welcher Leiter · nach der Norm deines Landes</span>
+                            </span>
+                        </a>
+                        <div class="help-sep" role="separator"></div>
+                        <span class="mobile-nav-group" data-i18n="nav.resources.free">Kostenlose Vorlagen</span>
+                        <a href="/de/angebotsvorlage-elektriker/" data-resource="quote-template" class="help-menu-item">
+                            <span class="help-menu-icon"><i class="fas fa-file-lines" aria-hidden="true"></i></span>
+                            <span class="help-menu-text">
+                                <span class="help-menu-label" data-i18n="nav.resources.quoteTemplate">Kostenlose Angebotsvorlage für Elektriker</span>
+                                <span class="help-menu-state" data-i18n="nav.resources.quoteTemplateTooltip">Word, Excel und PDF · kostenlos, für Elektriker in Deutschland</span>
+                            </span>
+                        </a>
+                    </div>
+                </details>
+                <details class="mobile-features mobile-tutorials"><summary><span data-i18n="viewTutorials">Anleitungen ansehen</span><i class="fas fa-chevron-down" aria-hidden="true"></i></summary><div class="tutorials-menu"><a class="tutorial-overview" href="https://electricalvpf.app/demo/#tutorial-overview"><span class="tutorial-orbit" aria-hidden="true">▶</span><span><strong data-i18n="tutorial.overview">Überblick</strong><small data-i18n="tutorial.intro">Ein Auftrag, vom ersten Anruf bis zur Bezahlung: das Angebot, die Annahme durch den Kunden, der online unterschriebene Vertrag, die Rechnung und die Zahlung. Wähle danach unten einen Schritt, um ihn im Detail zu sehen.</small></span><span aria-hidden="true">↗</span></a>
+    <div class="tutorial-section"><span data-i18n="tutorial.steps">Schritt für Schritt</span><span>15</span></div>
+    <div class="tutorial-grid"><a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-01-add-client"><span class="tutorial-number">1</span><span data-i18n="tutorial.c01t">Einen Kunden anlegen</span><small>0:44</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-02-work-request"><span class="tutorial-number">2</span><span data-i18n="tutorial.c02t">Eine Auftragsanfrage erfassen</span><small>0:56</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-03-work"><span class="tutorial-number">3</span><span data-i18n="tutorial.c03t">Daraus einen Auftrag machen</span><small>0:48</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-04-estimated-materials"><span class="tutorial-number">4</span><span data-i18n="tutorial.c04t">Das Material kalkulieren</span><small>1:10</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-05-materials"><span class="tutorial-number">5</span><span data-i18n="tutorial.c05t">Material auf dem Auftrag</span><small>0:57</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-06-estimated-quote"><span class="tutorial-number">6</span><span data-i18n="tutorial.c06t">Den Auftrag kalkulieren</span><small>1:38</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-07-quote"><span class="tutorial-number">7</span><span data-i18n="tutorial.c07t">Das Angebot erstellen</span><small>0:46</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-07b-quote-pdf"><span class="tutorial-number">8</span><span data-i18n="tutorial.c07bt">Vorschau des Angebots-PDF</span><small>0:27</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-08-send-quote"><span class="tutorial-number">9</span><span data-i18n="tutorial.c08t">Das Angebot senden</span><small>0:53</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-09-quote-accepted"><span class="tutorial-number">10</span><span data-i18n="tutorial.c09t">Der Kunde nimmt online an</span><small>0:41</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-10-contract"><span class="tutorial-number">11</span><span data-i18n="tutorial.c10t">Vertrag, von beiden unterschrieben</span><small>2:57</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-11-invoice"><span class="tutorial-number">12</span><span data-i18n="tutorial.c11t">Rechnung aus dem Angebot</span><small>1:12</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-12-job-status"><span class="tutorial-number">13</span><span data-i18n="tutorial.c12t">Bezahlt, Auftrag abgeschlossen</span><small>1:08</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-13-bonus-leads"><span class="tutorial-number">14</span><span data-i18n="tutorial.c13t">Von der Anfrage zum Kunden</span><small>1:17</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-14-archive"><span class="tutorial-number">15</span><span data-i18n="tutorial.c14t">Archivieren, ohne etwas zu verlieren</span><small>1:52</small></a></div>
+    <a class="tutorial-library" href="https://electricalvpf.app/demo/"><span data-i18n="viewTutorials">Anleitungen ansehen</span><span aria-hidden="true">→</span></a></div></details>
+                <a href="/de/#pricing" data-i18n="pricing">Preise</a>
+                <a href="https://electricalvpf.app/de/contact/" data-contact="" data-i18n="contactNav">Kontakt</a>
+            </nav>
+            <div class="mobile-nav-actions">
+                <a href="https://electricalvpf.app/frontend/login.html?returnSite=eu" class="btn-secondary btn-login"><i class="fa-solid fa-right-to-bracket" aria-hidden="true"></i><span data-i18n="login">Anmelden</span></a>
+                <a href="https://electricalvpf.app/frontend/register.html?returnSite=eu" class="btn-primary" data-i18n="startFree">Kostenlos starten</a>
+            </div>
+        </aside>
+    </header>
+    <!-- site-header:end -->
+
+    <main>
+        <section class="qt-hero">
+            <div class="container"><div class="section-header"><h1>Kostenlose Angebotsvorlage für Elektriker (Word, Excel, PDF)</h1>
+<p class="qt-lead">Ein sauberes Angebot, das der Kunde in einer Minute versteht: Arbeitsleistung und Material getrennt,
+                        MwSt. nur, wenn Sie umsatzsteuerpflichtig sind, was nicht enthalten ist, Zahlungsbedingungen und
+                        Platz für die Unterschrift. Eine einfache Vorlage für Aufträge von Privatkunden. Ohne Konto, ohne E-Mail.</p></div></div>
+<div class="container qt-grid">
+                <div>
+
+                    <div class="qt-downloads">
+                        <a class="qt-download" href="/site/downloads/angebotsvorlage-elektriker.docx" download data-download="docx">
+                            <i class="fas fa-file-word" aria-hidden="true"></i>
+                            <div><strong>Word (.docx)</strong><span>Als Dokument bearbeiten und versenden</span></div>
+                            <i class="fas fa-download" aria-hidden="true"></i>
+                        </a>
+                        <a class="qt-download" href="/site/downloads/angebotsvorlage-elektriker.xlsx" download data-download="xlsx">
+                            <i class="fas fa-file-excel" aria-hidden="true"></i>
+                            <div><strong>Excel (.xlsx)</strong><span>Summen und MwSt. werden automatisch berechnet</span></div>
+                            <i class="fas fa-download" aria-hidden="true"></i>
+                        </a>
+                        <a class="qt-download" href="/site/downloads/angebotsvorlage-elektriker.pdf" download data-download="pdf">
+                            <i class="fas fa-file-pdf" aria-hidden="true"></i>
+                            <div><strong>PDF</strong><span>Ausdrucken und von Hand ausfüllen</span></div>
+                            <i class="fas fa-download" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                    <p class="qt-free-note"><i class="fas fa-check" aria-hidden="true"></i> Kostenlos, für jeden Auftrag, so oft Sie möchten.</p>
+
+                    <div class="qt-after" id="qtAfter" role="status">
+                        Die Vorlage wird heruntergeladen. Beim nächsten Mal erstellen Sie das Angebot in ein paar Minuten auf dem Handy –
+                        <a href="https://electricalvpf.app/frontend/register.html?returnSite=eu">kostenlos testen</a>.
+                    </div>
+                </div>
+
+                <figure>
+                    <div class="qt-preview">
+                        <img src="/site/img/angebotsvorlage-elektriker.png" width="794" height="1123"
+                            alt="Vorschau der kostenlosen Angebotsvorlage: Firmendaten, Kunde, Leistungsbeschreibung, Tabellen für Arbeitsleistung und Material, MwSt., Summen, Bedingungen und Unterschrift.">
+                    </div>
+                    <figcaption class="qt-preview-caption">Eine A4-Seite · € · MwSt. nur für umsatzsteuerpflichtige Betriebe</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="qt-section">
+            <div class="container">
+                <h2>Das gehört in ein Angebot für Elektroarbeiten</h2>
+                <ul class="qt-checklist">
+                    <li><i class="fas fa-check" aria-hidden="true"></i><div><b>Eine genaue Leistungsbeschreibung.</b> <span>Was Sie ausführen, wo und wie.</span></div></li>
+                    <li><i class="fas fa-check" aria-hidden="true"></i><div><b>Firmenname und Steuernummer.</b> <span>Für die GmbH und eingetragene Kaufleute schreibt das Gesetz Pflichtangaben auf Geschäftsbriefen vor, zu denen auch Angebote gehören (u. a. § 35a GmbHG, § 37a HGB). Haben Sie eine USt-IdNr., schreiben Sie sie ebenfalls auf das Angebot. Für Rechnungen gelten zusätzliche Pflichtangaben.</span></div></li>
+                    <li><i class="fas fa-check" aria-hidden="true"></i><div><b>Festpreis oder Kostenvoranschlag.</b> <span>Machen Sie für Privatkunden klar, welche Preisart es ist.</span></div></li>
+                    <li><i class="fas fa-check" aria-hidden="true"></i><div><b>Arbeitsleistung und Material getrennt.</b> <span>Ein Kunde vertraut einem Preis mehr, wenn er ihn nachvollziehen kann. Privatkunden können nach § 35a EStG einen Teil der Arbeitskosten von der Steuer absetzen – dafür müssen sie auf der Rechnung getrennt ausgewiesen sein.</span></div></li>
+                    <li><i class="fas fa-check" aria-hidden="true"></i><div><b>MwSt., nur wenn Sie umsatzsteuerpflichtig sind.</b> <span>Mit dem richtigen Steuersatz – als Kleinunternehmer (§ 19 UStG) lassen Sie die Zeile weg.</span></div></li>
+                    <li><i class="fas fa-check" aria-hidden="true"></i><div><b>Was nicht enthalten ist.</b> <span>Stemm- und Putzarbeiten, Mängel an der bestehenden Anlage – sagen Sie es vorher.</span></div></li>
+                    <li><i class="fas fa-check" aria-hidden="true"></i><div><b>Wie lange der Preis gilt.</b> <span>Materialpreise ändern sich; 30 Tage sind üblich.</span></div></li>
+                    <li><i class="fas fa-check" aria-hidden="true"></i><div><b>Dokumentation der Anlage, sofern zutreffend.</b> <span>Nennen Sie im Angebot, was Sie bei Fertigstellung übergeben, zum Beispiel ein Prüfprotokoll oder einen Stromlaufplan. Welche Dokumente Pflicht sind, hängt von der Arbeit ab; das ist eine Anforderung an die Arbeit, nicht an das Angebot selbst.</span></div></li>
+                    <li><i class="fas fa-check" aria-hidden="true"></i><div><b>Zahlungsbedingungen.</b> <span>Anzahlung, Frist für den Restbetrag und Bankverbindung.</span></div></li>
+                    <li><i class="fas fa-check" aria-hidden="true"></i><div><b>Auftragserteilung durch den Kunden.</b> <span>Name, Unterschrift und Datum – bevor Sie anfangen.</span></div></li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="qt-section">
+            <div class="container">
+                <div class="qt-bridge">
+                    <h2>Möchten Sie es beim nächsten Mal schneller machen?</h2>
+                    <p>Erstellen Sie dasselbe Angebot in ein paar Minuten auf dem Handy. Der Kunde erhält ein sauberes PDF mit
+                        Ihren Firmendaten. Sagt der Kunde Ja, machen Sie aus dem Angebot einen Vertrag, der online
+                        unterschrieben wird, und danach eine Rechnung – derselbe Auftrag, nichts wird zweimal abgetippt.</p>
+                    <ul class="qt-steps">
+                        <li><i class="fas fa-file-invoice" aria-hidden="true"></i>Angebot</li>
+                        <li><i class="fas fa-file-signature" aria-hidden="true"></i>Online unterschrieben</li>
+                        <li><i class="fas fa-receipt" aria-hidden="true"></i>Rechnung</li>
+                        <li><i class="fas fa-mobile-screen" aria-hidden="true"></i>Vom Handy aus</li>
+                    </ul>
+                    <a href="https://electricalvpf.app/frontend/register.html?returnSite=eu" class="btn-primary">Erstes Angebot kostenlos erstellen</a>
+                    <small>Kostenloser Tarif, ohne Karte. Die Online-Unterschrift ist Teil des PRO-Tarifs.</small>
+                </div>
+            </div>
+        </section>
+
+        <section class="qt-section qt-faq">
+            <div class="container">
+                <h2>Fragen</h2>
+                <details>
+                    <summary>Ist die Angebotsvorlage kostenlos?</summary>
+                    <p>Ja. Laden Sie sie als Word, Excel oder PDF herunter und nutzen Sie sie so oft Sie möchten. Ohne Konto und ohne E-Mail-Adresse.</p>
+                </details>
+                <details>
+                    <summary>Was ist der Unterschied zwischen Festpreis und Kostenvoranschlag?</summary>
+                    <p>Beim Festpreis vereinbaren Sie einen festen Betrag. Ein Kostenvoranschlag ist eine Schätzung: Der Endpreis kann abweichen. Zeigt sich, dass der Kostenvoranschlag wesentlich überschritten wird, müssen Sie den Kunden nach § 649 BGB unverzüglich informieren; der Kunde kann den Vertrag dann kündigen. Ein Kostenvoranschlag ist nach § 632 Abs. 3 BGB im Zweifel nicht zu vergüten. Prüfen Sie den aktuellen Gesetzestext auf gesetze-im-internet.de oder bei einem Berater. Schreiben Sie auf jeden Fall klar, welche Preisart es ist und was enthalten ist und was nicht.</p>
+                </details>
+                <details>
+                    <summary>Muss ich die MwSt. auf das Angebot schreiben?</summary>
+                    <p>Umsatzsteuerpflichtige Betriebe berechnen Umsatzsteuer; in Deutschland gilt für die meisten Leistungen der Regelsteuersatz von 19 %, daneben gibt es den ermäßigten Satz von 7 % und den Nullsatz für bestimmte Photovoltaikanlagen (§ 12 Abs. 3 UStG). Als Kleinunternehmer nach § 19 UStG berechnen Sie keine Umsatzsteuer: Streichen Sie dann die MwSt.-Zeile und vermerken Sie § 19 UStG. Privatkunden vergleichen meist Bruttobeträge: Schreiben Sie deshalb deutlich dazu, ob der Preis inklusive oder zuzüglich MwSt. gilt.</p>
+                </details>
+                <details>
+                    <summary>Kann der Kunde das Angebot online annehmen?</summary>
+                    <p>Mit ElectricalVPF machen Sie aus dem angenommenen Angebot einen Vertrag, den der Kunde online auf dem Handy unterschreibt (PRO-Tarif), und danach eine Rechnung.</p>
+                </details>
+                <p class="qt-disclaimer">Vorlage von ElectricalVPF. Dies ist eine allgemeine Vorlage, keine Rechts- oder Steuerberatung und
+                    keine Rechnung – passen Sie sie an Ihren Betrieb und den Auftrag an.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-flex">
+            <p>&copy; 2026 ElectricalVPF. Alle Rechte vorbehalten.</p>
+            <nav class="footer-legal" aria-label="Rechtliche Informationen">
+                <a href="https://electricalvpf.app/frontend/legal/terms-de.html?returnSite=eu">Allgemeine Geschäftsbedingungen</a>
+                <a href="https://electricalvpf.app/frontend/legal/privacy-de.html?returnSite=eu">Datenschutz</a>
+                <a href="https://electricalvpf.app/frontend/legal/cookies-de.html?returnSite=eu">Cookies</a>
+                <a href="https://electricalvpf.app/frontend/legal/refund-policy-de.html?returnSite=eu">Erstattung und Kündigung</a>
+                <a href="https://electricalvpf.app/frontend/legal/legal-notice-de.html?returnSite=eu">Impressum</a>
+            </nav>
+        </div>
+    </footer>
+
+    <!-- Sursa vizitei → linkurile de înregistrare, doar prin URL (fără cookie-uri / stocare). -->
+    <script src="/site/attribution.js?v=20260930-attribution"></script>
+    <!-- Același script ca pe Login/Register/legal: venit de pe .eu (?returnSite=eu) → butonul duce înapoi pe .eu. -->
+    <script src="https://electricalvpf.app/frontend/js/return-site.js?v=20261231-de-site"></script>
+    <script src="/site/cosmos.js?v=20261002-auth-cosmos" defer></script>
+    <script>
+        // După descărcare: un singur rând, discret, spre aplicație (fără ferestre care apar singure).
+        document.querySelectorAll("[data-download]").forEach(function (link) {
+            link.addEventListener("click", function () {
+                var after = document.getElementById("qtAfter");
+                if (after) after.classList.add("is-visible");
+            });
+        });
+    </script>
+    <!-- site-header-scripts:start — antetul comun (site/tools/build-site-header.js) -->
+    <script>window.SITE_LANG_STORAGE_KEY = "locale"; window.SITE_PAGE_LANG = "de"; window.SITE_PAGE_STRICT = true; window.SITE_PAGE_URLS = {"tr":"/tr/elektrik-isleri-teklif-sablonu/","ru":"/ru/smeta-elektromontazhnye-raboty/","en":"/electrical-quote-template/","ro":"/ro/model-deviz-instalatii-electrice/","no":"/no/tilbudsmal-elektriker/","nl":"/nl/offerte-sjabloon-elektricien/","it":"/it/modello-preventivo-elettricista/","pl":"/pl/wzor-oferty-elektryka/","uk":"/uk/koshtorys-elektromontazhni-roboty/","sv":"/sv/offertmall-elektriker/","de":"/de/angebotsvorlage-elektriker/"};</script>
+    <script src="/site/translations.js?v=20261231-de-site"></script>
+    <script src="/site/language-dropdown.js?v=20261231-de-site"></script>
+    <script src="/site/help-menu.js?v=20261231-de-site"></script>
+    <script src="/site/about.js?v=20261231-de-site"></script>
+    <script src="/site/site-header.js?v=20261231-de-site"></script>
+    <!-- site-header-scripts:end -->
+</body>
+
+</html>

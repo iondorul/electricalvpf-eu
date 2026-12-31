@@ -8,7 +8,7 @@
       const lang = document.documentElement.lang;
       document.querySelectorAll('a[data-legal]').forEach((a) => {
           const suffix = !lang || lang === 'ro' ? '' : '-' + lang;
-          a.setAttribute('href', 'https://electricalvpf.app/frontend/legal/' + a.getAttribute('data-legal') + suffix + '.html');
+          a.setAttribute('href', 'https://electricalvpf.app/frontend/legal/' + a.getAttribute('data-legal') + suffix + '.html?returnSite=eu');
       });
   }
   document.addEventListener('site:lang-applied', updateLegalLinks);

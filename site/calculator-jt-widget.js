@@ -204,7 +204,6 @@ form?.addEventListener("submit", (event) => {
     resultRow(message("calcResultVoltageDrop", "Voltage drop"), `${result.voltageDropPct.toFixed(1)}% <em>✓ ${message("calcResultOk", "OK")}</em>`, "ok"),
     resultRow(message("calcResultCurrent", "Calculation current (Ib)"), `${ib.toFixed(1)} A`),
     resultRow(message("calcResultCapacity", "Cable capacity (Iz)"), `${result.iz.toFixed(0)} A`),
-    `<div class="calc-save-action"><button type="button" class="calc-save-button" id="saveJTCalculation">${message("jtOffer.saveToQuote", "Save to quote")} <span>→</span></button></div>`,
   ].join("");
   latestCalculation = {
     input: { powerKw, lengthM, voltage, installationMethod: "B2", cosPhi },

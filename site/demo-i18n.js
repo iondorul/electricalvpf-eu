@@ -387,7 +387,7 @@
     document.querySelectorAll("[data-dm-home]").forEach(function (a) { a.href = lang === "ro" ? "/ro/" : "/"; });
     document.querySelectorAll("[data-legal]").forEach(function (a) {
       var slug = a.getAttribute("data-legal");
-      a.href = "https://electricalvpf.app/frontend/legal/" + slug + (lang === "ro" ? "" : "-" + lang) + ".html";
+      a.href = "https://electricalvpf.app/frontend/legal/" + slug + (lang === "ro" ? "" : "-" + lang) + ".html?returnSite=eu";
     });
     // Videoul în limba paginii (voce + aplicația în acea limbă) și durata lui pe card.
     if (window.DemoVideos) {

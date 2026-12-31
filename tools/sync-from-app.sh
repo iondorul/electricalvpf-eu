@@ -53,18 +53,19 @@ PATHS=(
   ru
   sv
   tr
+  de
   LICENSE.txt
   READ-ME.txt
 )
 # Unelte de build ale .app (citesc frontend/locales/*.json) — nu au sens aici.
 # Pagina Contact și paginile newsletterului stau doar pe .app (API-ul lor acceptă doar originea .app).
 EXCLUDE=(site/tools site/contact.js site/contact.css site/newsletter-pages.css)
-for l in ro no nl it pl uk ru sv tr; do EXCLUDE+=("$l/contact"); done
+for l in ro no nl it pl uk ru sv tr de; do EXCLUDE+=("$l/contact"); done
 
 git -C "$SRC" rev-parse --verify HEAD >/dev/null
 echo "Sursă: $SRC @ $(git -C "$SRC" log -1 --format='%h %s')"
 
-rm -rf index.html site frontend ro electrical-quote-template no nl it pl uk ru sv tr
+rm -rf index.html site frontend ro electrical-quote-template no nl it pl uk ru sv tr de
 git -C "$SRC" archive --format=tar HEAD "${PATHS[@]}" | tar -x -f -
 for p in "${EXCLUDE[@]}"; do rm -rf "$p"; done
 
@@ -74,7 +75,7 @@ printf 'electricalvpf.eu\n' > CNAME
 # ex. ro/index.html — vezi window.SITE_PAGE_URLS mai jos). Orice sed/verificare
 # care se aplică lui index.html trebuie să se aplice identic și acestora.
 HOME_PAGES=(index.html)
-for lang in ro no nl it pl sv tr uk ru; do
+for lang in ro no nl it pl sv tr uk ru de; do
   [ -f "$lang/index.html" ] && HOME_PAGES+=("$lang/index.html")
 done
 
@@ -85,7 +86,7 @@ RESOURCE_PAGES=()
 [ -f electrical-quote-template/index.html ] && RESOURCE_PAGES+=(electrical-quote-template/index.html)
 [ -f ro/model-deviz-instalatii-electrice/index.html ] && RESOURCE_PAGES+=(ro/model-deviz-instalatii-electrice/index.html)
 # Modelele de ofertă NO / NL / IT / PL / UK / RU / SV / TR (pe .app din 2026-10): pagini reale și pe .eu, aceeași rescriere.
-for page in no/*/index.html nl/*/index.html it/*/index.html pl/*/index.html uk/*/index.html ru/*/index.html sv/*/index.html tr/*/index.html; do
+for page in no/*/index.html nl/*/index.html it/*/index.html pl/*/index.html uk/*/index.html ru/*/index.html sv/*/index.html tr/*/index.html de/*/index.html; do
   [ -f "$page" ] && RESOURCE_PAGES+=("$page")
 done
 PAGES=("${HOME_PAGES[@]}" "${RESOURCE_PAGES[@]}")

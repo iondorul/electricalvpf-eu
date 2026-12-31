@@ -63,7 +63,7 @@
           <button type="button" class="nl-later"></button>
         </div>
       </form>
-      <p class="nl-sender"><span></span> <a class="nl-privacy" href="https://electricalvpf.app/frontend/legal/privacy${suffix}.html#newsletter"></a></p>`;
+      <p class="nl-sender"><span></span> <a class="nl-privacy" href="https://electricalvpf.app/frontend/legal/privacy${suffix}.html?returnSite=eu#newsletter"></a></p>`;
     const $ = (sel) => card.querySelector(sel);
     $(".nl-close").setAttribute("aria-label", L("newsletter.close"));
     $(".nl-title").textContent = L("newsletter.title");

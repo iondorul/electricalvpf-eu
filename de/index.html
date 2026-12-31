@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<!-- FIȘIER GENERAT — nu edita manual. Sursa: templates/home.html + site/translations.js;
+     regenerare: node site/tools/build-home-pages.js -->
+<html lang="de" data-theme="dark"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="pageTitle">ElectricalVPF ERP &amp; CRM - Komplettlösung für Elektroinstallationsbetriebe</title>
+    <!-- SEO: aici (și în <title>, og:*, JSON-LD) rămâne "ERP & CRM"; în fața vizitatorului apare limbajul electricianului. -->
+    <meta name="description" content="Software für die Baustelle, von Elektrikern für Elektrobetriebe gemacht: Angebote, online unterschriebene Verträge, Rechnungen, Kunden und Aufträge an einem Ort. Kostenlos starten.">
+    <link rel="canonical" href="https://electricalvpf.app/de/">
+    <link rel="alternate" hreflang="en" href="https://electricalvpf.app/">
+    <link rel="alternate" hreflang="ro" href="https://electricalvpf.app/ro/">
+    <link rel="alternate" hreflang="no" href="https://electricalvpf.app/no/">
+    <link rel="alternate" hreflang="nl" href="https://electricalvpf.app/nl/">
+    <link rel="alternate" hreflang="it" href="https://electricalvpf.app/it/">
+    <link rel="alternate" hreflang="pl" href="https://electricalvpf.app/pl/">
+    <link rel="alternate" hreflang="sv" href="https://electricalvpf.app/sv/">
+    <link rel="alternate" hreflang="tr" href="https://electricalvpf.app/tr/">
+    <link rel="alternate" hreflang="uk" href="https://electricalvpf.app/uk/">
+    <link rel="alternate" hreflang="ru" href="https://electricalvpf.app/ru/">
+    <link rel="alternate" hreflang="de" href="https://electricalvpf.app/de/">
+    <link rel="alternate" hreflang="x-default" href="https://electricalvpf.app/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="ElectricalVPF">
+    <meta property="og:url" content="https://electricalvpf.app/de/">
+    <meta property="og:title" content="ElectricalVPF ERP &amp; CRM - Komplettlösung für Elektroinstallationsbetriebe">
+    <meta property="og:description" content="Software für die Baustelle, von Elektrikern für Elektrobetriebe gemacht: Angebote, online unterschriebene Verträge, Rechnungen, Kunden und Aufträge an einem Ort. Kostenlos starten.">
+    <meta property="og:locale" content="de_DE">
+    <meta property="og:locale:alternate" content="en_GB">
+    <meta property="og:locale:alternate" content="ro_RO">
+    <meta property="og:locale:alternate" content="nb_NO">
+    <meta property="og:locale:alternate" content="nl_NL">
+    <meta property="og:locale:alternate" content="it_IT">
+    <meta property="og:locale:alternate" content="pl_PL">
+    <meta property="og:locale:alternate" content="sv_SE">
+    <meta property="og:locale:alternate" content="tr_TR">
+    <meta property="og:locale:alternate" content="uk_UA">
+    <meta property="og:locale:alternate" content="ru_RU">
+    <meta property="og:image" content="https://electricalvpf.app/site/img/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="ElectricalVPF ERP &amp; CRM - Komplettlösung für Elektroinstallationsbetriebe">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" type="image/png" href="/site/img/favicon-light.png">
+
+    <!-- Aceeași versiune Font Awesome ca aplicația (frontend/*.html) — iconițele modulelor din secțiunea Planuri. -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/site/style.css?v=20261230-title3c">
+    <link rel="stylesheet" href="/site/newsletter-popup.css?v=20261021-i18n10">
+    <link rel="stylesheet" href="/site/about.css?v=20261205-slow-colors">
+    <link rel="stylesheet" href="/site/cosmos.css?v=20261205-mobile-title">
+    <link rel="stylesheet" href="/site/flow-beam.css?v=20261230-taxes">
+    <link rel="stylesheet" href="/site/plans.css?v=20261015-fine-outlines-no-hover">
+    <link rel="stylesheet" href="/site/module-previews.css?v=20261205-ro-modules3">
+    <style>
+        .lang-option:hover {
+            background-color: color-mix(in srgb, var(--accent-color) 10%, transparent);
+            color: var(--accent-color);
+        }
+
+        .lang-option.active {
+            font-weight: 700;
+            color: var(--accent-color);
+        }
+
+        /* Cât timp se verifică o sesiune existentă (vezi site/session-redirect.js), pagina nu se
+           afișează — altfel un utilizator deja logat ar vedea vitrina clipind înainte de dashboard. */
+        html.session-check body {
+            visibility: hidden;
+        }
+    </style>
+
+    <!-- Limba: aceeași cheie de stocare ("locale") ca în aplicație — alegerea făcută aici rămâne și după login.
+         Prima vizită (nimic salvat): limba browserului, apoi English (același fallback ca în aplicație). -->
+    <script>
+        window.SITE_LANG_STORAGE_KEY = "locale";
+        window.SITE_LANG_DETECT = false;
+        window.SITE_PAGE_LANG = "de";
+        window.SITE_PAGE_URLS = {"en":"/","ro":"/ro/","no":"/no/","nl":"/nl/","it":"/it/","pl":"/pl/","sv":"/sv/","tr":"/tr/","uk":"/uk/","ru":"/ru/","de":"/de/"};
+
+        // Temă + verificare sesiune, aplicate sincron în <head>, ca să nu apară un flash.
+        (function () {
+            var root = document.documentElement;
+            function readPref() {
+                try {
+                    var stored = localStorage.getItem("theme"); // aceeași cheie ca frontend/js/theme.js
+                    return stored === "light" || stored === "dark" || stored === "system" ? stored : "dark";
+                } catch (err) {
+                    return "dark";
+                }
+            }
+            var pref = readPref();
+            var resolved = pref === "system"
+                ? (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light")
+                : pref;
+            root.setAttribute("data-theme", resolved);
+
+            // Limba aleasă are pagina ei: cine a ales româna și redeschide „/” ajunge pe „/ro/”.
+            // DOAR de pe „/” (pagina fără limbă în adresă): un link spre „/ro/” (ex. o postare într-un grup
+            // românesc) rămâne în română, chiar dacă vizitatorul a ales altă limbă cândva.
+            // Fără alegere salvată (ex. Googlebot) nu se întâmplă nimic. Parametrii (utm_*) rămân.
+            try {
+                var urls = window.SITE_PAGE_URLS;
+                var savedLang = localStorage.getItem("locale");
+                if (location.pathname === "/" && urls && urls[savedLang] && savedLang !== window.SITE_PAGE_LANG) {
+                    location.replace(urls[savedLang] + location.search + location.hash);
+                    return;
+                }
+            } catch (err) { /* stocare indisponibilă — rămâne pagina curentă */ }
+
+            try {
+                // Tokenul stă în localStorage („Ține-mă minte”) sau în sessionStorage — vezi AuthSession în frontend/js/config.js.
+                if (localStorage.getItem("token") || sessionStorage.getItem("token")) {
+                    root.classList.add("session-check");
+                    // Plasă de siguranță: dacă session-redirect.js nu rulează/nu răspunde, pagina se afișează oricum.
+                    setTimeout(function () { root.classList.remove("session-check"); }, 4000);
+                }
+            } catch (err) { /* stocare indisponibilă — vitrina se afișează normal */ }
+        })();
+    </script>
+
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "ElectricalVPF",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web",
+    "url": "https://electricalvpf.app/de/",
+    "inLanguage": "de",
+    "description": "Software für die Baustelle, von Elektrikern für Elektrobetriebe gemacht: Angebote, online unterschriebene Verträge, Rechnungen, Kunden und Aufträge an einem Ort. Kostenlos starten.",
+    "publisher": {
+        "@type": "Organization",
+        "name": "ElectricalVPF",
+        "url": "https://electricalvpf.app/",
+        "logo": "https://electricalvpf.app/site/img/favicon-light.png"
+    },
+    "offers": [
+        {
+            "@type": "Offer",
+            "name": "Free",
+            "price": "0",
+            "priceCurrency": "EUR"
+        },
+        {
+            "@type": "Offer",
+            "name": "Pro (monthly)",
+            "price": "49.00",
+            "priceCurrency": "EUR",
+            "priceSpecification": {
+                "@type": "UnitPriceSpecification",
+                "price": "49.00",
+                "priceCurrency": "EUR",
+                "unitText": "MONTH",
+                "valueAddedTaxIncluded": false
+            }
+        },
+        {
+            "@type": "Offer",
+            "name": "Pro (yearly)",
+            "price": "470.40",
+            "priceCurrency": "EUR",
+            "priceSpecification": {
+                "@type": "UnitPriceSpecification",
+                "price": "470.40",
+                "priceCurrency": "EUR",
+                "unitText": "YEAR",
+                "valueAddedTaxIncluded": false
+            }
+        }
+    ]
+}
+    </script>
+</head>
+
+<body>
+
+    <!-- 11. NAVIGATION -->
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="/" class="logo-link" aria-label="ElectricalVPF">
+                <img class="logo-mark logo-mark-dark" src="/site/img/favicon-dark.png" alt="">
+                <img class="logo-mark logo-mark-light" src="/site/img/favicon-light.png" alt="">
+                <span class="logo">Electrical<span>VPF</span></span>
+            </a>
+            <!-- Pe mobil, meniul „?" (Ajutor) e mutat aici de site/help-menu.js — separat de meniul de navigare. -->
+            <div class="header-mobile-actions">
+                <div id="help-slot-mobile" class="help-slot"></div>
+                <button id="mobile-menu-toggle" class="mobile-menu-toggle" type="button" aria-label="Menü öffnen" data-i18n-aria-label="mobileMenuOpenLabel" aria-expanded="false" aria-controls="mobile-nav-drawer">☰</button>
+                <!-- „Înregistrare” cu discul (farfuria) și pe ecran îngust (30 dec 2026, PO), sub „?” și ☰. -->
+                <a href="https://electricalvpf.app/frontend/register.html?returnSite=eu" class="auth-register-mobile"><span class="auth-register-text" data-i18n="register">Registrieren</span></a>
+            </div>
+            <nav class="nav-links">
+                <a href="#product" data-i18n="product">Produkt</a>
+                <div class="nav-dropdown" id="explore-dropdown"><button class="nav-dropdown-toggle" id="explore-dropdown-toggle" type="button" aria-expanded="false" aria-controls="explore-dropdown-menu"><span data-i18n="exploreShort">Entdecken</span><i class="fas fa-chevron-down" aria-hidden="true"></i></button><div class="nav-dropdown-menu help-menu" id="explore-dropdown-menu" aria-hidden="true"><a href="#features" class="help-menu-item"><span class="help-menu-icon"><i class="fas fa-laptop" aria-hidden="true"></i></span><span class="help-menu-label" data-i18n="nav.explore.app">Die App, wie sie ist</span></a>
+                        <a href="#workflow" class="help-menu-item"><span class="help-menu-icon"><i class="fas fa-diagram-project" aria-hidden="true"></i></span><span class="help-menu-label" data-i18n="nav.explore.workflow">Arbeitsablauf Schritt für Schritt</span></a></div></div>
+                <div class="nav-dropdown" id="features-dropdown">
+                    <button class="nav-dropdown-toggle" id="features-dropdown-toggle" type="button" aria-expanded="false" aria-controls="features-dropdown-menu">
+                        <span data-i18n="features">Funktionen</span>
+                        <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                    </button>
+                    <div class="nav-dropdown-menu help-menu features-menu" id="features-dropdown-menu" aria-hidden="true">
+                        <span class="help-section-title" data-i18n="nav.tools.free">Kostenlose Tools</span>
+                        <a href="#calculator-tool" class="help-menu-item">
+                            <span class="help-menu-icon"><i class="fas fa-calculator" aria-hidden="true"></i></span>
+                            <span class="help-menu-text">
+                                <span class="help-menu-label" data-i18n="nav.tools.calculator">Kabelrechner</span>
+                                <span class="help-menu-state" data-i18n="nav.tools.calculatorTooltip">Leitungsquerschnitt und Spannungsfall berechnen</span>
+                            </span>
+                        </a>
+                        <a href="#earth-tool" class="help-menu-item">
+                            <span class="help-menu-icon"><i class="fas fa-arrow-down-short-wide" aria-hidden="true"></i></span>
+                            <span class="help-menu-text">
+                                <span class="help-menu-label" data-i18n="nav.tools.earth">Erder</span>
+                                <span class="help-menu-state" data-i18n="nav.tools.earthTooltip">Wie viele Staberder, in welchem Abstand und welcher Leiter · nach der Norm deines Landes</span>
+                            </span>
+                        </a>
+                        <div class="help-sep" role="separator"></div>
+                        <span class="help-section-title" data-i18n="nav.resources.free">Kostenlose Vorlagen</span>
+                        <a href="/de/angebotsvorlage-elektriker/" data-resource="quote-template" class="help-menu-item">
+                            <span class="help-menu-icon"><i class="fas fa-file-lines" aria-hidden="true"></i></span>
+                            <span class="help-menu-text">
+                                <span class="help-menu-label" data-i18n="nav.resources.quoteTemplate">Kostenlose Angebotsvorlage für Elektriker</span>
+                                <span class="help-menu-state" data-i18n="nav.resources.quoteTemplateTooltip">Word, Excel und PDF · kostenlos, für Elektriker in Deutschland</span>
+                            </span>
+                        </a>
+                    </div>
+                </div>
+                <div class="nav-dropdown" id="tutorials-dropdown"><button class="nav-dropdown-toggle" id="tutorials-dropdown-toggle" type="button" aria-expanded="false" aria-controls="tutorials-dropdown-menu"><span data-i18n="viewTutorials">Anleitungen ansehen</span><i class="fas fa-chevron-down" aria-hidden="true"></i></button><div class="nav-dropdown-menu tutorials-menu" id="tutorials-dropdown-menu" aria-hidden="true"><a class="tutorial-overview" href="https://electricalvpf.app/demo/#tutorial-overview"><span class="tutorial-orbit" aria-hidden="true">▶</span><span><strong data-i18n="tutorial.overview">Überblick</strong><small data-i18n="tutorial.intro">Ein Auftrag, vom ersten Anruf bis zur Bezahlung: das Angebot, die Annahme durch den Kunden, der online unterschriebene Vertrag, die Rechnung und die Zahlung. Wähle danach unten einen Schritt, um ihn im Detail zu sehen.</small></span><span aria-hidden="true">↗</span></a>
+    <div class="tutorial-section"><span data-i18n="tutorial.steps">Schritt für Schritt</span><span>15</span></div>
+    <div class="tutorial-grid"><a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-01-add-client"><span class="tutorial-number">1</span><span data-i18n="tutorial.c01t">Einen Kunden anlegen</span><small>0:44</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-02-work-request"><span class="tutorial-number">2</span><span data-i18n="tutorial.c02t">Eine Auftragsanfrage erfassen</span><small>0:56</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-03-work"><span class="tutorial-number">3</span><span data-i18n="tutorial.c03t">Daraus einen Auftrag machen</span><small>0:48</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-04-estimated-materials"><span class="tutorial-number">4</span><span data-i18n="tutorial.c04t">Das Material kalkulieren</span><small>1:10</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-05-materials"><span class="tutorial-number">5</span><span data-i18n="tutorial.c05t">Material auf dem Auftrag</span><small>0:57</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-06-estimated-quote"><span class="tutorial-number">6</span><span data-i18n="tutorial.c06t">Den Auftrag kalkulieren</span><small>1:38</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-07-quote"><span class="tutorial-number">7</span><span data-i18n="tutorial.c07t">Das Angebot erstellen</span><small>0:46</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-07b-quote-pdf"><span class="tutorial-number">8</span><span data-i18n="tutorial.c07bt">Vorschau des Angebots-PDF</span><small>0:27</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-08-send-quote"><span class="tutorial-number">9</span><span data-i18n="tutorial.c08t">Das Angebot senden</span><small>0:53</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-09-quote-accepted"><span class="tutorial-number">10</span><span data-i18n="tutorial.c09t">Der Kunde nimmt online an</span><small>0:41</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-10-contract"><span class="tutorial-number">11</span><span data-i18n="tutorial.c10t">Vertrag, von beiden unterschrieben</span><small>2:57</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-11-invoice"><span class="tutorial-number">12</span><span data-i18n="tutorial.c11t">Rechnung aus dem Angebot</span><small>1:12</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-12-job-status"><span class="tutorial-number">13</span><span data-i18n="tutorial.c12t">Bezahlt, Auftrag abgeschlossen</span><small>1:08</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-13-bonus-leads"><span class="tutorial-number">14</span><span data-i18n="tutorial.c13t">Von der Anfrage zum Kunden</span><small>1:17</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-14-archive"><span class="tutorial-number">15</span><span data-i18n="tutorial.c14t">Archivieren, ohne etwas zu verlieren</span><small>1:52</small></a></div>
+    <a class="tutorial-library" href="https://electricalvpf.app/demo/"><span data-i18n="viewTutorials">Anleitungen ansehen</span><span aria-hidden="true">→</span></a></div></div>
+                <a href="#pricing" data-i18n="pricing">Preise</a>
+                <a href="https://electricalvpf.app/de/contact/" data-contact="" data-i18n="contactNav">Kontakt</a>
+
+
+                <!-- Ajutor „?" (ca în aplicație): Limbă · Afișare (luminos/întunecat) · Contact — site/help-menu.js -->
+                <div id="help-slot-desktop" class="help-slot">
+                    <div class="nav-dropdown help-dropdown" id="help-dropdown">
+                        <button class="theme-toggle-btn help-toggle-btn" id="help-dropdown-toggle" type="button" aria-label="Hilfe" data-i18n-aria-label="helpLabel" aria-haspopup="true" aria-expanded="false" aria-controls="help-dropdown-menu">
+                            <svg class="help-toggle-outline" width="40" height="40" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><circle cx="20" cy="20" r="19.5" fill="none" stroke-width="1"></circle><path class="help-toggle-mark" transform="translate(11.5 11.5) scale(0.033203125)" d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM169.8 165.3c7.9-22.3 29.1-37.3 52.8-37.3h58.3c34.9 0 63.1 28.3 63.1 63.1c0 22.6-12.1 43.5-31.7 54.8L280 264.4c-.2 13-10.9 23.6-24 23.6c-13.3 0-24-10.7-24-24V250.5c0-8.6 4.6-16.5 12.1-20.8l44.3-25.4c4.7-2.7 7.6-7.7 7.6-13.1c0-8.4-6.8-15.1-15.1-15.1H222.6c-3.4 0-6.4 2.1-7.5 5.3l-.4 1.2c-4.4 12.5-18.2 19-30.6 14.6s-19-18.2-14.6-30.6l.4-1.2zM224 352a32 32 0 1 1 64 0 32 32 0 1 1 -64 0z"></path></svg>
+                        </button>
+                        <div class="nav-dropdown-menu help-menu" id="help-dropdown-menu" aria-hidden="true">
+                            <span class="help-section-title" data-i18n="helpLanguageGroup">Sprache</span>
+                            <div id="language-control-container" class="help-lang" data-click-only=""></div>
+                            <div class="help-sep" role="separator"></div>
+                            <span class="help-section-title" data-i18n="helpDisplayGroup">Anzeige</span>
+                            <button type="button" class="help-menu-item help-theme-item" data-theme-toggle="">
+                                <span class="help-menu-icon"><i class="fas fa-sun" data-theme-icon="" aria-hidden="true"></i></span>
+                                <span class="help-menu-text">
+                                    <span class="help-menu-label" data-theme-label="">Schimbă pe modul luminos</span>
+                                    <span class="help-menu-state" data-theme-state="">Ecran acum: întunecat</span>
+                                </span>
+                            </button>
+                            <div class="help-sep" role="separator"></div>
+                            <span class="help-section-title" data-i18n="helpContactItem">Kontakt</span>
+                            <button type="button" class="help-menu-item" data-help-contact="">
+                                <span class="help-menu-icon"><i class="fas fa-envelope" aria-hidden="true"></i></span>
+                                <span class="help-menu-label" data-i18n="helpContactRow">E-Mail, Telefon, Website</span>
+                            </button>
+                            <div class="help-sep" role="separator"></div>
+                            <span class="help-section-title" data-about-text="section">Despre</span>
+                            <button type="button" class="help-menu-item" data-help-about="" aria-haspopup="dialog">
+                                <span class="help-menu-icon"><i class="fas fa-rocket" aria-hidden="true"></i></span>
+                                <span class="help-menu-text">
+                                    <span class="help-menu-label">ElectricalVPF</span>
+                                    <span class="help-menu-state" data-about-text="menu">Omul, experiența și AI-ul din spatele aplicației</span>
+                                </span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <span class="auth-combo">
+                    <a href="https://electricalvpf.app/frontend/login.html?returnSite=eu" class="btn-secondary btn-login"><i class="fa-solid fa-right-to-bracket" aria-hidden="true"></i><span data-i18n="login">Anmelden</span></a>
+                    <a href="https://electricalvpf.app/frontend/register.html?returnSite=eu" class="auth-register"><span class="auth-register-text" data-i18n="register">Registrieren</span></a>
+                </span>
+            </nav>
+        </div>
+        <div id="mobile-nav-overlay" class="mobile-nav-overlay" hidden=""></div>
+        <aside id="mobile-nav-drawer" class="mobile-nav-drawer" aria-hidden="true" aria-modal="true" aria-labelledby="mobile-nav-title" inert="">
+            <div class="mobile-nav-header">
+                <span id="mobile-nav-title" class="mobile-nav-title" data-i18n="mobileMenuTitle">Menü</span>
+                <button id="mobile-menu-close" class="mobile-menu-close" type="button" aria-label="Menü schließen" data-i18n-aria-label="mobileMenuCloseLabel">×</button>
+            </div>
+            <nav class="mobile-nav-links" aria-label="Mobile Navigation" data-i18n-aria-label="mobileNavigationLabel">
+                <a href="#product" data-i18n="product">Produkt</a>
+                <details class="mobile-features mobile-explore"><summary><span data-i18n="exploreShort">Entdecken</span><i class="fas fa-chevron-down" aria-hidden="true"></i></summary><div class="mobile-features-items"><a href="#features" class="help-menu-item"><span class="help-menu-icon"><i class="fas fa-laptop" aria-hidden="true"></i></span><span class="help-menu-label" data-i18n="nav.explore.app">Die App, wie sie ist</span></a>
+                        <a href="#workflow" class="help-menu-item"><span class="help-menu-icon"><i class="fas fa-diagram-project" aria-hidden="true"></i></span><span class="help-menu-label" data-i18n="nav.explore.workflow">Arbeitsablauf Schritt für Schritt</span></a></div></details>
+                <details class="mobile-features">
+                    <summary><span data-i18n="features">Funktionen</span><i class="fas fa-chevron-down" aria-hidden="true"></i></summary>
+                    <div class="mobile-features-items">
+                        <span class="mobile-nav-group" data-i18n="nav.tools.free">Kostenlose Tools</span>
+                        <a href="#calculator-tool" class="help-menu-item">
+                            <span class="help-menu-icon"><i class="fas fa-calculator" aria-hidden="true"></i></span>
+                            <span class="help-menu-text">
+                                <span class="help-menu-label" data-i18n="nav.tools.calculator">Kabelrechner</span>
+                                <span class="help-menu-state" data-i18n="nav.tools.calculatorTooltip">Leitungsquerschnitt und Spannungsfall berechnen</span>
+                            </span>
+                        </a>
+                        <a href="#earth-tool" class="help-menu-item">
+                            <span class="help-menu-icon"><i class="fas fa-arrow-down-short-wide" aria-hidden="true"></i></span>
+                            <span class="help-menu-text">
+                                <span class="help-menu-label" data-i18n="nav.tools.earth">Erder</span>
+                                <span class="help-menu-state" data-i18n="nav.tools.earthTooltip">Wie viele Staberder, in welchem Abstand und welcher Leiter · nach der Norm deines Landes</span>
+                            </span>
+                        </a>
+                        <div class="help-sep" role="separator"></div>
+                        <span class="mobile-nav-group" data-i18n="nav.resources.free">Kostenlose Vorlagen</span>
+                        <a href="/de/angebotsvorlage-elektriker/" data-resource="quote-template" class="help-menu-item">
+                            <span class="help-menu-icon"><i class="fas fa-file-lines" aria-hidden="true"></i></span>
+                            <span class="help-menu-text">
+                                <span class="help-menu-label" data-i18n="nav.resources.quoteTemplate">Kostenlose Angebotsvorlage für Elektriker</span>
+                                <span class="help-menu-state" data-i18n="nav.resources.quoteTemplateTooltip">Word, Excel und PDF · kostenlos, für Elektriker in Deutschland</span>
+                            </span>
+                        </a>
+                    </div>
+                </details>
+                <details class="mobile-features mobile-tutorials"><summary><span data-i18n="viewTutorials">Anleitungen ansehen</span><i class="fas fa-chevron-down" aria-hidden="true"></i></summary><div class="tutorials-menu"><a class="tutorial-overview" href="https://electricalvpf.app/demo/#tutorial-overview"><span class="tutorial-orbit" aria-hidden="true">▶</span><span><strong data-i18n="tutorial.overview">Überblick</strong><small data-i18n="tutorial.intro">Ein Auftrag, vom ersten Anruf bis zur Bezahlung: das Angebot, die Annahme durch den Kunden, der online unterschriebene Vertrag, die Rechnung und die Zahlung. Wähle danach unten einen Schritt, um ihn im Detail zu sehen.</small></span><span aria-hidden="true">↗</span></a>
+    <div class="tutorial-section"><span data-i18n="tutorial.steps">Schritt für Schritt</span><span>15</span></div>
+    <div class="tutorial-grid"><a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-01-add-client"><span class="tutorial-number">1</span><span data-i18n="tutorial.c01t">Einen Kunden anlegen</span><small>0:44</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-02-work-request"><span class="tutorial-number">2</span><span data-i18n="tutorial.c02t">Eine Auftragsanfrage erfassen</span><small>0:56</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-03-work"><span class="tutorial-number">3</span><span data-i18n="tutorial.c03t">Daraus einen Auftrag machen</span><small>0:48</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-04-estimated-materials"><span class="tutorial-number">4</span><span data-i18n="tutorial.c04t">Das Material kalkulieren</span><small>1:10</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-05-materials"><span class="tutorial-number">5</span><span data-i18n="tutorial.c05t">Material auf dem Auftrag</span><small>0:57</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-06-estimated-quote"><span class="tutorial-number">6</span><span data-i18n="tutorial.c06t">Den Auftrag kalkulieren</span><small>1:38</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-07-quote"><span class="tutorial-number">7</span><span data-i18n="tutorial.c07t">Das Angebot erstellen</span><small>0:46</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-07b-quote-pdf"><span class="tutorial-number">8</span><span data-i18n="tutorial.c07bt">Vorschau des Angebots-PDF</span><small>0:27</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-08-send-quote"><span class="tutorial-number">9</span><span data-i18n="tutorial.c08t">Das Angebot senden</span><small>0:53</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-09-quote-accepted"><span class="tutorial-number">10</span><span data-i18n="tutorial.c09t">Der Kunde nimmt online an</span><small>0:41</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-10-contract"><span class="tutorial-number">11</span><span data-i18n="tutorial.c10t">Vertrag, von beiden unterschrieben</span><small>2:57</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-11-invoice"><span class="tutorial-number">12</span><span data-i18n="tutorial.c11t">Rechnung aus dem Angebot</span><small>1:12</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-12-job-status"><span class="tutorial-number">13</span><span data-i18n="tutorial.c12t">Bezahlt, Auftrag abgeschlossen</span><small>1:08</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-13-bonus-leads"><span class="tutorial-number">14</span><span data-i18n="tutorial.c13t">Von der Anfrage zum Kunden</span><small>1:17</small></a>
+    <a class="tutorial-item" href="https://electricalvpf.app/demo/#tutorial-14-archive"><span class="tutorial-number">15</span><span data-i18n="tutorial.c14t">Archivieren, ohne etwas zu verlieren</span><small>1:52</small></a></div>
+    <a class="tutorial-library" href="https://electricalvpf.app/demo/"><span data-i18n="viewTutorials">Anleitungen ansehen</span><span aria-hidden="true">→</span></a></div></details>
+                <a href="#pricing" data-i18n="pricing">Preise</a>
+                <a href="https://electricalvpf.app/de/contact/" data-contact="" data-i18n="contactNav">Kontakt</a>
+            </nav>
+            <div class="mobile-nav-actions">
+                <a href="https://electricalvpf.app/frontend/login.html?returnSite=eu" class="btn-secondary btn-login"><i class="fa-solid fa-right-to-bracket" aria-hidden="true"></i><span data-i18n="login">Anmelden</span></a>
+                <a href="https://electricalvpf.app/frontend/register.html?returnSite=eu" class="btn-primary" data-i18n="startFree">Kostenlos starten</a>
+            </div>
+        </aside>
+    </header>
+
+    <!-- 1. HERO PREMIUM -->
+    <section id="product" class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <!-- "ERP & CRM" rămâne doar în <title>/meta/JSON-LD (SEO) — limbaj de software, nu al electricianului.
+                     Titlul e mesajul singur în față; brandul e deja în antet. -->
+                <h1 data-i18n="heroTitle">Die Elektro-App, die deinen Betrieb von einer chaotischen Baustelle in eine Firma verwandelt, die von selbst läuft.</h1>
+                <p class="hero-subtitle" data-i18n="heroSubtitle">Schluss mit der Jagd nach Papierkram, Anrufen und unbezahlten Rechnungen. ElectricalVPF behält alles im Griff, während du deine Arbeit machst. Alles an einem Ort: Kunden, Aufträge, Elektrorechner, Auftragsmaterial, Angebote, Verträge, Rechnungen, Berichte.</p>
+                <!-- Două acțiuni: „Începe gratuit” + „▶ Vezi acum” (Overview în fereastră). Pe telefon (≤600px) se adaugă
+                     Autentificarea (pe ecrane late e deja în antet). „Explorează” e în meniu. -->
+                <div class="hero-buttons">
+                    <a href="https://electricalvpf.app/frontend/register.html?returnSite=eu" class="btn-primary btn-lg" data-i18n="startFree">Kostenlos starten</a>
+                    <a href="https://electricalvpf.app/demo/" class="btn-outline btn-lg hero-btn-watch" data-watch-now=""><i class="fas fa-play" aria-hidden="true"></i><span data-i18n="watchNow">Jetzt ansehen</span></a>
+                    <a href="https://electricalvpf.app/frontend/login.html?returnSite=eu" class="btn-outline btn-lg btn-login hero-btn-signin"><i class="fa-solid fa-right-to-bracket" aria-hidden="true"></i><span data-i18n="login">Anmelden</span></a>
+                </div>
+                <!-- Dovadă de profesionalism, discretă. Fiecare afirmație e verificată în cod: Stripe Checkout (plăți),
+                     JWT + Turnstile (autentificare), modulul Contracte, paginile legale + interfața în 10 limbi. -->
+                <div class="hero-proof">
+                    <i class="fas fa-shield-halved" aria-hidden="true"></i>
+                    <div>
+                        <strong data-i18n="heroProofTitle">Deine Daten bleiben deine</strong>
+                        <p data-i18n="heroProofText">Exportiere sie jederzeit und kündige den Pro-Tarif jederzeit ohne Vertragsstrafe. Du zahlst über Stripe; deine Kartendaten erreichen uns nie.</p>
+                    </div>
+                </div>
+                <!-- Încă două fapte verificate (2 decembrie 2026): aplicație web, fără instalare; contul Free nu cere card. -->
+                <div class="hero-proof hero-proof--more">
+                    <i class="fas fa-mobile-screen-button" aria-hidden="true"></i>
+                    <div>
+                        <strong data-i18n="heroProof2Title">Läuft auf deinem Handy, ohne Installation</strong>
+                        <p data-i18n="heroProof2Text">Öffne deinen Browser und arbeite: auf Handy, Tablet oder Computer. Keine App zu installieren, keine Updates zu suchen.</p>
+                    </div>
+                </div>
+                <div class="hero-proof hero-proof--more">
+                    <i class="fas fa-credit-card" aria-hidden="true"></i>
+                    <div>
+                        <strong data-i18n="heroProof3Title">Kostenlos starten, ohne Karte</strong>
+                        <p data-i18n="heroProof3Text">Lege dein Konto kostenlos an. Der Free-Tarif braucht keine Karte; wechsle nur zu Pro, wenn du willst.</p>
+                    </div>
+                </div>
+                <!-- UE (baza Neon eu-central-1 = Frankfurt; HTTPS; 2FA) — globul cu Europa, ca iconițele de deasupra. -->
+                <div class="hero-proof hero-proof--more hero-proof--eu">
+                    <i class="fas fa-earth-europe" aria-hidden="true"></i>
+                    <div>
+                        <strong data-i18n="heroProof4Title">Deine Daten sind sicher, in der EU</strong>
+                        <p data-i18n="heroProof4Text">Deine Daten werden in Europa gespeichert, geschützt durch die DSGVO. Die Verbindung ist verschlüsselt und dein Konto kann die Anmeldung in zwei Schritten nutzen, damit niemand an deine Arbeit kommt.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-mockup-wrapper">
+                <!-- Scena cosmică (site/cosmos.css): orbite lente, nucleul cu fulger și sloganul
+                     „Experiență umană · Era AI” (tradus de site/about.js, cheia „era”). Nucleul duce la autentificare. -->
+                <div class="hero-cosmos">
+                    <svg class="cosmos-orbits" viewBox="0 0 520 300" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+                        <g transform="rotate(-18 260 150)">
+                            <ellipse id="cosmosOrbitA" class="cosmos-orbit" cx="260" cy="150" rx="230" ry="66"></ellipse>
+                            <circle class="cosmos-planet" r="3.2">
+                                <animateMotion dur="90s" repeatCount="indefinite" path="M30,150 a230,66 0 1,0 460,0 a230,66 0 1,0 -460,0"></animateMotion>
+                            </circle>
+                        </g>
+                        <g transform="rotate(24 260 150)">
+                            <ellipse class="cosmos-orbit cosmos-orbit--cross" cx="260" cy="150" rx="178" ry="50"></ellipse>
+                            <circle class="cosmos-planet cosmos-planet--small" r="2.2">
+                                <animateMotion dur="140s" repeatCount="indefinite" begin="-60s" path="M438,150 a178,50 0 1,0 -356,0 a178,50 0 1,0 356,0"></animateMotion>
+                            </circle>
+                        </g>
+                        <ellipse class="cosmos-orbit cosmos-orbit--faint" cx="260" cy="150" rx="258" ry="112"></ellipse>
+                    </svg>
+                    <a class="cosmos-core" href="https://electricalvpf.app/frontend/login.html?returnSite=eu" aria-label="Anmelden" data-i18n-aria-label="login"><svg viewBox="0 0 30 38" aria-hidden="true"><path d="M18 3 5 22h10l-3 13 13-20H15Z"></path></svg></a>
+                    <span class="cosmos-caption">
+                        <!-- „Anterioara” (30 dec 2026, PO): oglinda butonului » — simetric, ca răsăritul și apusul; punctul orbitează invers. -->
+                        <button type="button" class="ai-signal-nav ai-signal-prev" aria-label="Zurück" data-i18n-aria-label="aiSignalPrev" title="Zurück" data-i18n-title="aiSignalPrev">
+                            <svg viewBox="0 0 36 36" aria-hidden="true">
+                                <circle class="ai-next-ring" cx="18" cy="18" r="17.5"></circle>
+                                <g class="ai-next-orbit"><circle cx="18" cy=".5" r="1"></circle></g>
+                                <path class="ai-next-chev" d="M12 12.5 17.5 18 12 23.5M18.5 12.5 24 18l-5.5 5.5"></path>
+                            </svg>
+                        </button>
+                        <span data-about-text="era">Experiență umană · Era AI</span>
+                        <!-- „Următoarea” (29 dec 2026, PO): buton cosmic » — inelul SVG își schimbă doar culoarea la hover, un punct orbitează pe el. -->
+                        <button type="button" class="ai-signal-nav ai-signal-next" aria-label="Weiter" data-i18n-aria-label="aiSignalNext" title="Weiter" data-i18n-title="aiSignalNext">
+                            <svg viewBox="0 0 36 36" aria-hidden="true">
+                                <defs><linearGradient id="aiNextGrad" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffc107"></stop><stop offset=".5" stop-color="#a78bfa"></stop><stop offset="1" stop-color="#22d3ee"></stop></linearGradient></defs>
+                                <circle class="ai-next-ring" cx="18" cy="18" r="17.5"></circle>
+                                <g class="ai-next-orbit"><circle cx="18" cy=".5" r="1"></circle></g>
+                                <path class="ai-next-chev" d="M12 12.5 17.5 18 12 23.5M18.5 12.5 24 18l-5.5 5.5"></path>
+                            </svg>
+                        </button></span>
+                </div>
+                <!-- „Evoluează odată cu AI” (5 decembrie 2026, textul PO; 29 dec: fără „Creat cu AI”, omul + programare asistată de AI): o „transmisie” între scena cosmică și linia subțire —
+                     titlul cu gradient care curge, apoi cele 6 fraze, pe rând (site/ai-signal.js). Tot textul e în pagină
+                     (Google, cititoare de ecran); fără mișcare (prefers-reduced-motion) frazele stau una sub alta.
+                     Despre CUM e făcut softul — NU o funcție AI pentru utilizator. -->
+                <section class="ai-signal" aria-labelledby="aiSignalTitle">
+                    <h2 class="ai-signal-title" id="aiSignalTitle"><span data-line="0" data-i18n="aiSignalTitle1">Software für das Elektrohandwerk</span><span data-line="1" data-i18n="aiSignalTitle2">KI-Tempo, jede Funktion getestet, null Fehler</span><span data-line="2" data-i18n="aiSignalTitle3">Künstliche Intelligenz, jenseits menschlicher Grenzen</span><span data-line="3" data-i18n="aiSignalTitle4">KI. Der neue Standard für Software</span><span data-line="4" data-main="" data-i18n="aiSignalTitle">Wächst mit KI</span><span data-line="5" data-i18n="aiSignalTitle6">Engineering und Vertrauen</span></h2>
+                    <div class="ai-signal-stage">
+                        <p class="ai-signal-line is-active" data-i18n="aiSignal1">ElectricalVPF wird von Softwarespezialisten entwickelt, die im Elektrobereich tätig sind, mit umfassender Erfahrung in der Entwicklung von Geschäfts- und Industrieanwendungen – von Architektur und Datenbanken bis zu Entwicklung, Tests und Inbetriebnahme.</p>
+                        <p class="ai-signal-line" data-i18n="aiSignal2">Mit KI wird die Entwicklung exponentiell schneller: Programmieren, Testen und Pilotbetrieb gemeinsam beschleunigt, jede Funktion vor der Veröffentlichung automatisch geprüft – für ein klares Ziel: null Fehler im Betrieb.</p>
+                        <p class="ai-signal-line" data-i18n="aiSignal3">Alte Software bremst dich aus: von Hand geschrieben, Zeile für Zeile, von Menschen, die Fehler machen – mit beschädigtem Code und versteckten Problemen, manchmal ernsten: Bugs, Sicherheitslücken, verlorene Daten und Funktionen, die genau dann versagen, wenn du sie am dringendsten brauchst.</p>
+                        <p class="ai-signal-line" data-i18n="aiSignal4">Es ist einfach die Entwicklung der Technik: KI hat den Standard für Tempo, Tests und Qualität in der Software verändert.</p>
+                        <p class="ai-signal-line ai-signal-line--strong" data-i18n="aiSignal5">ElectricalVPF bringt dich voran und wächst mit KI.</p>
+                        <p class="ai-signal-line" data-i18n="aiSignal6">Gebaut mit professionellem Engineering und Projektmanagement. Verkauft mit dem Vertrauen von jemandem aus dem Fach, der sie jeden Tag nutzt.</p>
+                    </div>
+                    <div class="ai-signal-bars" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+                </section>
+                <!-- Preview General Panel — aceleași clase și aceleași valori vizuale ca pagina reală
+                     (frontend/general-panel.html: .kpi-card/.kpi-icon/.kpi-title/.kpi-value, .content-card,
+                     tabel + badge-uri de status). Stilurile sunt în site/style.css ("Preview General Panel").
+                     Datele sunt DEMO. Adresa din bară e doar text (imagine, nu browser real). Tot corpul panoului e UN singur
+                     link [data-panel-link] spre login; site/session-redirect.js îl îndreaptă spre General Panel
+                     când există o sesiune. -->
+                <!-- Linia subțire de deasupra panoului: pe aceeași linie cu cea din stânga (poziționată de site/hero-align.js; doar pe ecran lat). -->
+                <div class="hero-rule" aria-hidden="true"></div>
+                <div class="mini-dashboard-mockup">
+                    <div class="mockup-topbar">
+                        <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                        <span class="mockup-title">electricalvpf.app/general-panel</span>
+                    </div>
+                    <a class="mockup-body" href="https://electricalvpf.app/frontend/login.html?returnSite=eu" data-panel-link="">
+                        <div class="gp-preview">
+                            <div class="gp-kpi-row">
+                                <div class="kpi-card">
+                                    <span class="kpi-icon kpi-icon-revenue" aria-hidden="true"><i class="fas fa-euro-sign"></i></span>
+                                    <span class="kpi-data"><span class="kpi-title" data-i18n="revenue">Umsatz</span><strong class="kpi-value">€24,560</strong></span>
+                                </div>
+                                <div class="kpi-card">
+                                    <span class="kpi-icon kpi-icon-work" aria-hidden="true"><i class="fas fa-folder-open"></i></span>
+                                    <span class="kpi-data"><span class="kpi-title" data-i18n="projects">Aufträge</span><strong class="kpi-value">24</strong></span>
+                                </div>
+                                <div class="kpi-card">
+                                    <span class="kpi-icon kpi-icon-clients" aria-hidden="true"><i class="fas fa-users"></i></span>
+                                    <span class="kpi-data"><span class="kpi-title" data-i18n="clients">Kunden</span><strong class="kpi-value">125</strong></span>
+                                </div>
+                            </div>
+                            <div class="content-card">
+                                <div class="gp-table-scroll">
+                                    <table class="gp-table">
+                                        <thead>
+                                            <tr><th data-i18n="project">Auftrag</th><th data-i18n="client">Kunde</th><th data-i18n="status">Status</th><th data-i18n="value">Wert</th></tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr><td class="fw-semibold">Instalație Rezidențială</td><td>Ion Popescu</td><td><span class="badge badge-in-progress" data-i18n="inProgress">In Arbeit</span></td><td class="fw-bold">€4,200</td></tr>
+                                            <tr><td class="fw-semibold">Tablou Industrial</td><td>S.C. Electra</td><td><span class="badge badge-completed" data-i18n="completed">Abgeschlossen</span></td><td class="fw-bold">€12,800</td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <!-- Două unelte gratuite, una lângă alta, pe același rând: Calculatorul JT și Priza de pământ
+                 (site/calculator-jt-widget.js, site/earth-widget.js — aceeași logică ca în aplicație). -->
+            <div class="hero-tools">
+                <div class="hero-tool">
+                    <div class="hero-proof calc-tool-intro">
+                        <i class="fas fa-bolt" aria-hidden="true"></i>
+                        <div>
+                            <strong class="calc-tool-section-title"><span>ElectricalVPF</span> <i>/ JT</i> <em data-i18n="calcWidgetKicker">(Niederspannung)</em></strong>
+                            <p data-i18n="calcWidgetIntro">Schluss mit dem Raten, welches Kabel und welche Absicherung du wählen sollst. Gib Leistung und Leitungslänge ein, und der NS-Rechner liefert dir schnell den empfohlenen Querschnitt, die Nennabsicherung, den Betriebsstrom und den Spannungsfall – bevor du Material kaufst oder dem Kunden die Lösung vorstellst.</p>
+                        </div>
+                    </div>
+                    <section id="calculator-tool" class="calc-widget" aria-labelledby="calc-widget-title">
+                        <div class="calc-widget-heading">
+                            <div>
+                                <strong id="calc-widget-title" data-i18n="calcWidgetTitle">Schneller Kabelrechner</strong>
+                            </div>
+                            <span data-i18n="calcWidgetScope">Innenstromkreise bis 10 kW</span>
+                        </div>
+                        <form novalidate="">
+                            <label><span data-i18n="calcPowerLabel">Leistung (kW)</span><input name="power" type="number" min="0.1" max="10" step=".1" inputmode="decimal" aria-describedby="calcPowerError" required=""><small id="calcPowerError" class="calc-field-error" role="alert"></small></label>
+                            <label><span data-i18n="calcLengthLabel">Leitungslänge (m)</span><input name="length" type="number" min="1" step="1" inputmode="numeric" aria-describedby="calcLengthError" required=""><small id="calcLengthError" class="calc-field-error" role="alert"></small></label>
+                            <label><span data-i18n="calcVoltageLabel">Versorgung</span><select name="voltage" aria-describedby="calcVoltageError"><option value="230">230 V</option><option value="400">400 V</option></select><small id="calcVoltageError" class="calc-field-error" role="alert"></small></label>
+                            <button type="submit" data-i18n="calcBtn">Berechnen</button>
+                        </form>
+                        <div id="calcWidgetResult" class="calc-widget-result" role="status" aria-live="polite"></div>
+                        <details class="calc-widget-details">
+                            <summary data-i18n="calcTechnicalDetails">Technische Details</summary>
+                            <div id="calcTechnicalCopy"></div>
+                        </details>
+                    </section>
+                </div>
+                <div class="hero-tool">
+                    <div class="hero-proof calc-tool-intro">
+                        <i class="fas fa-arrow-down-short-wide" aria-hidden="true"></i>
+                        <div>
+                            <strong class="calc-tool-section-title"><span>ElectricalVPF</span> <i>/</i> <em data-i18n="earthKicker">Erder</em></strong>
+                            <p data-i18n="earthIntro">Wie viele Staberder, wie lang und in welchem Abstand? Wähle den Boden und ob es einen Blitzschutz gibt: Du bekommst die Erder, den Abstand zwischen ihnen und den Verbindungsleiter nach der Norm deines Landes – bevor du ein Angebot machst.</p>
+                        </div>
+                    </div>
+                    <section id="earth-tool" class="calc-widget earth-widget" aria-labelledby="earth-widget-title">
+                        <div class="calc-widget-heading">
+                            <div>
+                                <strong id="earth-widget-title" data-i18n="earthTitle">Schneller Erder</strong>
+                            </div>
+                            <span id="earthWidgetScope" data-i18n="earthHouse">Wohnhaus</span>
+                        </div>
+                        <form novalidate="">
+                            <label><span data-i18n="earthSoil">Boden</span><select name="soil">
+                                <option value="clay" data-i18n="earthSoil_clay">Lehm / Ton</option>
+                                <option value="garden" data-i18n="earthSoil_garden" selected="">Gartenerde</option>
+                                <option value="sand" data-i18n="earthSoil_sand">Sand</option>
+                                <option value="gravel" data-i18n="earthSoil_gravel">Kies</option>
+                                <option value="rock" data-i18n="earthSoil_rock">Fels</option>
+                            </select></label>
+                            <label><span data-i18n="earthLps">Blitzschutz</span><select name="lps">
+                                <option value="none" data-i18n="earthLpsNone">Keiner</option>
+                                <option value="common" data-i18n="earthLpsCommon">Gemeinsamer Erder</option>
+                            </select></label>
+                            <button type="submit" data-i18n="calcBtn">Berechnen</button>
+                        </form>
+                        <div id="earthWidgetResult" class="calc-widget-result" role="status" aria-live="polite"></div>
+                        <details class="calc-widget-details">
+                            <summary data-i18n="calcTechnicalDetails">Technische Details</summary>
+                            <div id="earthTechnicalCopy"></div>
+                        </details>
+                    </section>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. TRUST / PROFESSIONALISM -->
+    <section class="trust-bar">
+        <!-- Fiecare cuvânt deschide o „dovadă" (site/proofs.js): fapte verificabile + „Începe gratuit". -->
+        <div class="container trust-grid">
+            <button type="button" class="trust-item" data-proof="pro" aria-haspopup="dialog" aria-expanded="false"><span aria-hidden="true">⚡</span> <span data-i18n="professional">Professionell</span><i class="fas fa-angle-right proof-chevron" aria-hidden="true"></i></button>
+            <button type="button" class="trust-item" data-proof="sec" aria-haspopup="dialog" aria-expanded="false"><span aria-hidden="true">🔒</span> <span data-i18n="secure">Sicher</span><i class="fas fa-angle-right proof-chevron" aria-hidden="true"></i></button>
+            <button type="button" class="trust-item" data-proof="cloud" aria-haspopup="dialog" aria-expanded="false"><span aria-hidden="true">☁️</span> <span data-i18n="cloudBased">In der Cloud</span><i class="fas fa-angle-right proof-chevron" aria-hidden="true"></i></button>
+            <button type="button" class="trust-item" data-proof="acc" aria-haspopup="dialog" aria-expanded="false"><span aria-hidden="true">🌐</span> <span data-i18n="accessibleAnywhere">Überall erreichbar</span><i class="fas fa-angle-right proof-chevron" aria-hidden="true"></i></button>
+            <button type="button" class="trust-item" data-proof="for" aria-haspopup="dialog" aria-expanded="false"><span aria-hidden="true">💡</span> <span data-i18n="builtForElectricalBusinesses">Gemacht für Elektrobetriebe</span><i class="fas fa-angle-right proof-chevron" aria-hidden="true"></i></button>
+        </div>
+    </section>
+
+    <!-- 3½. TELEFON — „Biroul firmei tale, în buzunar". Avantaj central: aplicație web făcută pentru telefon, fără instalare,
+         fără update-uri manuale. Desenul e SVG (fără text de tradus, în afară de URL); textele vin din site/proofs-i18n.js
+         (chei phone_*, generate de site/tools/build-proofs-i18n.js din site/tools/phone-copy.js). Butonul deschide fereastra
+         „dovadă" (site/proofs.js). NU se afirmă „AI" — aplicația nu are funcții de inteligență artificială. -->
+    <section id="phone" class="phone-section">
+        <div class="container phone-grid">
+            <div class="phone-copy">
+                <span class="badge-tag phone-kicker" data-i18n="phone_k">Gemacht fürs Handy</span>
+                <h2 data-i18n="phone_t">Das Büro deines Betriebs, in der Hosentasche.</h2>
+                <p class="phone-l" data-i18n="phone_l">Keine Installation. Keine Updates. Keine weitere App zum Pflegen.</p>
+                <p class="phone-b" data-i18n="phone_b">Auf der Baustelle? Öffne den Browser, und die Arbeit deines Betriebs ist griffbereit: Kunden, Aufträge, Angebote, Verträge, Rechnungen und Berichte – an einem Ort.</p>
+                <p class="phone-p" data-i18n="phone_p">Du hast schon genug Apps auf dem Handy. ElectricalVPF verlangt keine weitere.</p>
+                <button type="button" class="btn-primary btn-lg phone-btn" data-proof="phone" aria-haspopup="dialog" aria-expanded="false"><span data-i18n="phone_btn">So läuft es auf dem Handy</span> <i class="fas fa-arrow-right" aria-hidden="true"></i></button>
+            </div>
+
+            <div class="phone-art" role="group" aria-label="Ein Handy mit ElectricalVPF im Browser" data-i18n-aria-label="phone_aria">
+                <svg class="phone-svg" viewBox="0 0 220 460" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                    <!-- corp + butoane laterale -->
+                    <rect class="ph-btn" x="2" y="108" width="4" height="34" rx="2"></rect>
+                    <rect class="ph-btn" x="214" y="136" width="4" height="58" rx="2"></rect>
+                    <rect class="ph-shell" x="6" y="6" width="208" height="448" rx="36"></rect>
+                    <rect class="ph-screen" x="16" y="18" width="188" height="424" rx="28"></rect>
+                    <rect class="ph-island" x="88" y="26" width="44" height="10" rx="5"></rect>
+                    <!-- bara browserului: dovada că rulează în browser, fără instalare -->
+                    <rect class="ph-bar" x="28" y="48" width="164" height="24" rx="12"></rect>
+                    <circle class="ph-accent" cx="42" cy="60" r="3.2"></circle>
+                    <text class="ph-url" x="112" y="64" text-anchor="middle">electricalvpf.app</text>
+                    <!-- antet aplicație -->
+                    <circle class="ph-accent" cx="46" cy="100" r="13"></circle>
+                    <polygon class="ph-bolt" points="49,89 42,101 47,101 44,111 53,97 48,97"></polygon>
+                    <rect class="ph-title" x="66" y="93" width="70" height="8" rx="4"></rect>
+                    <rect class="ph-line" x="66" y="107" width="44" height="6" rx="3"></rect>
+                    <!-- două carduri (KPI) -->
+                    <rect class="ph-card" x="28" y="128" width="78" height="56" rx="10"></rect>
+                    <rect class="ph-line" x="38" y="140" width="34" height="6" rx="3"></rect>
+                    <rect class="ph-accent" x="38" y="154" width="26" height="13" rx="4"></rect>
+                    <rect class="ph-card" x="114" y="128" width="78" height="56" rx="10"></rect>
+                    <rect class="ph-line" x="124" y="140" width="34" height="6" rx="3"></rect>
+                    <rect class="ph-green" x="124" y="154" width="26" height="13" rx="4"></rect>
+                    <!-- listă de lucrări -->
+                    <rect class="ph-card" x="28" y="200" width="164" height="46" rx="10"></rect>
+                    <rect class="ph-title" x="40" y="212" width="70" height="7" rx="3.5"></rect>
+                    <rect class="ph-line" x="40" y="226" width="48" height="6" rx="3"></rect>
+                    <rect class="ph-accent" x="146" y="215" width="34" height="16" rx="8"></rect>
+                    <rect class="ph-card" x="28" y="254" width="164" height="46" rx="10"></rect>
+                    <rect class="ph-title" x="40" y="266" width="56" height="7" rx="3.5"></rect>
+                    <rect class="ph-line" x="40" y="280" width="62" height="6" rx="3"></rect>
+                    <rect class="ph-green" x="146" y="269" width="34" height="16" rx="8"></rect>
+                    <rect class="ph-card" x="28" y="308" width="164" height="46" rx="10"></rect>
+                    <rect class="ph-title" x="40" y="320" width="82" height="7" rx="3.5"></rect>
+                    <rect class="ph-line" x="40" y="334" width="40" height="6" rx="3"></rect>
+                    <rect class="ph-accent" x="146" y="323" width="34" height="16" rx="8"></rect>
+                    <!-- buton -->
+                    <rect class="ph-accent" x="28" y="372" width="164" height="38" rx="12"></rect>
+                    <rect class="ph-cta-line" x="82" y="388" width="56" height="6" rx="3"></rect>
+                    <rect class="ph-home" x="90" y="428" width="40" height="4" rx="2"></rect>
+                </svg>
+
+                <!-- ce NU mai ai de făcut: insigna roșie de actualizări și descărcarea, tăiate -->
+                <button type="button" class="phone-chip chip-no chip-update" data-phone-tip="updates" data-i18n-aria-label="phoneTip_updates" aria-label="Updates kommen von selbst."><i aria-hidden="true" class="fas fa-grip"></i><b aria-hidden="true" class="chip-badge">3</b><span hidden="" data-i18n="phoneTip_updates">Updates kommen von selbst.</span><span hidden="" data-i18n="phoneTip_updates_description">Wenn du ElectricalVPF im Browser deines Handys öffnest, kommen App-Updates, ohne dass du auf einen Update-Knopf drückst.</span></button>
+                <button type="button" class="phone-chip chip-no chip-install" data-phone-tip="install" data-i18n-aria-label="phoneTip_install" aria-label="Browser öffnen, ohne Installation."><i aria-hidden="true" class="fas fa-download"></i><span hidden="" data-i18n="phoneTip_install">Browser öffnen, ohne Installation.</span><span hidden="" data-i18n="phoneTip_install_description">Öffne electricalvpf.app im Browser deines Handys und melde dich an. Es gibt keine App zum Herunterladen oder Installieren.</span></button>
+                <!-- ce primești: fluxul firmei, în buzunar (aceleași iconițe ca în aplicație) -->
+                <button type="button" class="phone-chip chip-mod mod-1" data-phone-tip="clients" data-i18n-aria-label="phoneTip_clients" aria-label="Kundendaten immer griffbereit."><i aria-hidden="true" class="fas fa-users"></i><span hidden="" data-i18n="phoneTip_clients">Kundendaten immer griffbereit.</span><span hidden="" data-i18n="phoneTip_clients_description">Öffne deine Kundenliste auf dem Handy und finde Kontaktdaten, während du auf der Baustelle bist.</span></button>
+                <button type="button" class="phone-chip chip-mod mod-2" data-phone-tip="quotes" data-i18n-aria-label="phoneTip_quotes" aria-label="Angebote direkt von der Baustelle senden."><i aria-hidden="true" class="fas fa-file-signature"></i><span hidden="" data-i18n="phoneTip_quotes">Angebote direkt von der Baustelle senden.</span><span hidden="" data-i18n="phoneTip_quotes_description">Erstelle ein Angebot auf dem Handy und schicke es dem Kunden, ohne erst ins Büro zurückzufahren.</span></button>
+                <button type="button" class="phone-chip chip-mod mod-3" data-phone-tip="invoices" data-i18n-aria-label="phoneTip_invoices" aria-label="Wissen, welche Rechnungen noch offen sind."><i aria-hidden="true" class="fas fa-file-invoice-dollar"></i><span hidden="" data-i18n="phoneTip_invoices">Wissen, welche Rechnungen noch offen sind.</span><span hidden="" data-i18n="phoneTip_invoices_description">Sieh dir Rechnungen auf dem Handy an: welche bezahlt sind und wie viel noch offen ist.</span></button>
+                <button type="button" class="phone-chip chip-mod mod-4" data-phone-tip="reports" data-i18n-aria-label="phoneTip_reports" aria-label="Sehen, wie dein Betrieb läuft."><i aria-hidden="true" class="fas fa-chart-line"></i><span hidden="" data-i18n="phoneTip_reports">Sehen, wie dein Betrieb läuft.</span><span hidden="" data-i18n="phoneTip_reports_description">Öffne Berichte auf dem Handy und verfolge die erfassten Einnahmen und Ausgaben deines Betriebs.</span></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. & 7. BENEFITS & WHY ELECTRICALVPF (Features) -->
+    <section id="features" class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-i18n="featuresTitle">Gemacht für den Arbeitsalltag eines Elektrikers.</h2>
+                <p data-i18n="featuresSubtitle">Aufträge, Material und Angebote – so, wie du sie jeden Tag nutzt.</p>
+            </div>
+            <div class="features-grid">
+                <!-- Toate modulele, în ordinea din „Flux de lucru" (fără Stadiu Lucrări), 2 rânduri × 4.
+                     Titluri = numele modulelor din aplicație (planMod_*), descrieri = aceleași texte ca
+                     tooltip-urile din secțiunea Planuri (planTip_*, site/plans-i18n.js) — nimic scris separat. -->
+                <div class="feature-card" data-preview="clients" role="button" tabindex="0" aria-haspopup="dialog">
+                    <div class="icon"><i class="fas fa-users" aria-hidden="true"></i></div>
+                    <h3 data-i18n="planMod_clients">Kunden</h3>
+                    <p data-i18n="planTip_clients">Interessenten und Kunden an einem Ort - vom ersten Kontakt bis zum vollständigen Verlauf jedes Kunden.</p>
+                    <span class="fc-preview"><i class="fas fa-eye" aria-hidden="true"></i><span data-i18n="previewHint">Vorschau</span></span>
+                </div>
+                <div class="feature-card" data-preview="work" role="button" tabindex="0" aria-haspopup="dialog">
+                    <div class="icon"><i class="fas fa-folder-open" aria-hidden="true"></i></div>
+                    <h3 data-i18n="planMod_work">Aufträge</h3>
+                    <p data-i18n="planTip_work">Auftragsanfragen von der Baustelle (mit Fotos und Status) und deine Aufträge an einem Ort - vom ersten Anruf bis zur Rechnung.</p>
+                    <span class="fc-preview"><i class="fas fa-eye" aria-hidden="true"></i><span data-i18n="previewHint">Vorschau</span></span>
+                </div>
+                <div class="feature-card" data-preview="electricCalculator" role="button" tabindex="0" aria-haspopup="dialog">
+                    <div class="icon"><i class="fas fa-calculator" aria-hidden="true"></i></div>
+                    <h3 data-i18n="planMod_electricCalculator">Elektrorechner</h3>
+                    <p data-i18n="planTip_electricCalculator">Berechne Kabelquerschnitt, LS-Schalter und RCD-Typ direkt vor Ort, mit Referenztabellen nach IEC 60364.</p>
+                    <span class="fc-preview"><i class="fas fa-eye" aria-hidden="true"></i><span data-i18n="previewHint">Vorschau</span></span>
+                </div>
+                <div class="feature-card" data-preview="materials" role="button" tabindex="0" aria-haspopup="dialog">
+                    <div class="icon"><i class="fas fa-boxes-stacked" aria-hidden="true"></i></div>
+                    <h3 data-i18n="planMod_materials">Auftragsmaterial</h3>
+                    <p data-i18n="planTip_materials">Verwalte das Material für deine Aufträge, behalte im Blick, was gebraucht wird, und ordne es dem jeweiligen Auftrag zu.</p>
+                    <span class="fc-preview"><i class="fas fa-eye" aria-hidden="true"></i><span data-i18n="previewHint">Vorschau</span></span>
+                </div>
+                <div class="feature-card" data-preview="offers" role="button" tabindex="0" aria-haspopup="dialog">
+                    <div class="icon"><i class="fas fa-file-signature" aria-hidden="true"></i></div>
+                    <h3 data-i18n="planMod_offers">Angebote</h3>
+                    <p data-i18n="planTip_offers">Kosten kalkulieren, das Angebot an den Kunden senden und die angenommenen Angebote abrechnungsbereit sehen - alles an einem Ort.</p>
+                    <span class="fc-preview"><i class="fas fa-eye" aria-hidden="true"></i><span data-i18n="previewHint">Vorschau</span></span>
+                </div>
+                <div class="feature-card" data-preview="contracts" role="button" tabindex="0" aria-haspopup="dialog">
+                    <div class="icon"><i class="fas fa-file-contract" aria-hidden="true"></i></div>
+                    <h3 data-i18n="planMod_contracts">Verträge</h3>
+                    <p data-i18n="planTip_contracts">Den Vertrag aus einem Angebot oder von Grund auf erstellen, als PDF bereit zum Senden an den Kunden.</p>
+                    <span class="fc-preview"><i class="fas fa-eye" aria-hidden="true"></i><span data-i18n="previewHint">Vorschau</span></span>
+                </div>
+                <!-- Doar pe /ro/ (data-ro-only, scoase de generator în celelalte limbi): modulele românești. -->
+                
+                <div class="feature-card" data-preview="invoices" role="button" tabindex="0" aria-haspopup="dialog">
+                    <div class="icon"><i class="fas fa-file-invoice-dollar" aria-hidden="true"></i></div>
+                    <h3 data-i18n="planMod_invoices">Rechnungen</h3>
+                    <p data-i18n="planTip_invoices">Rechnung ausstellen, Zahlung verfolgen und einen klaren Überblick über die Einnahmen behalten.</p>
+                    <span class="fc-preview"><i class="fas fa-eye" aria-hidden="true"></i><span data-i18n="previewHint">Vorschau</span></span>
+                </div>
+                
+                
+                <div class="feature-card" data-preview="reports" role="button" tabindex="0" aria-haspopup="dialog">
+                    <div class="icon"><i class="fas fa-chart-line" aria-hidden="true"></i></div>
+                    <h3 data-i18n="planMod_reports">Berichte</h3>
+                    <p data-i18n="planTip_reports">Auf einen Blick sehen, was du berechnet und eingenommen hast und wie viel Gewinn jeder Auftrag bringt.</p>
+                    <span class="fc-preview"><i class="fas fa-eye" aria-hidden="true"></i><span data-i18n="previewHint">Vorschau</span></span>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. WORKFLOW — aceiași pași, în aceeași ordine, ca lista modulelor comerciale. -->
+    <section id="workflow" class="section-padding bg-darker">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-i18n="workflowTitle">Vom ersten Anruf bis zur Bezahlung</h2>
+                <p data-i18n="workflowSubtitle">Jeder Schritt eines Auftrags, in einem Ablauf.</p>
+            </div>
+            <!-- Pe /ro/: 12 pași, pe 2 rânduri (Predare Lucrări, e-Factura, Registre = data-ro-only; generatorul renumerotează în celelalte limbi). -->
+            <div class="workflow-chain">
+                <a class="workflow-step" href="https://electricalvpf.app/frontend/login.html?returnSite=eu&return=clients" data-app-page="customers.html"><i class="fas fa-users" aria-hidden="true"></i><span>01</span><strong data-i18n="planMod_clients">Kunden</strong><span class="wf-tip-source" data-i18n="wfTip_clients" hidden="">Die Menschen, für die du arbeitest, ihre Daten griffbereit.</span></a>
+                <span class="arrow">→</span>
+                <a class="workflow-step" href="https://electricalvpf.app/frontend/login.html?returnSite=eu&return=work" data-app-page="jobs.html"><i class="fas fa-folder-open" aria-hidden="true"></i><span>02</span><strong data-i18n="planMod_work">Aufträge</strong><span class="wf-tip-source" data-i18n="wfTip_work" hidden="">Jeder Auftrag, von der ersten Anfrage bis zur Fertigstellung.</span></a>
+                <span class="arrow">→</span>
+                <a class="workflow-step" href="https://electricalvpf.app/frontend/login.html?returnSite=eu&return=electricCalculator" data-app-page="electric-calculator.html"><i class="fas fa-calculator" aria-hidden="true"></i><span>03</span><strong data-i18n="planMod_electricCalculator">Elektrorechner</strong><span class="wf-tip-source" data-i18n="wfTip_electricCalculator" hidden="">Das richtige Kabel und die richtige Absicherung, bevor du kaufst.</span></a>
+                <span class="arrow">→</span>
+                <a class="workflow-step" href="https://electricalvpf.app/frontend/login.html?returnSite=eu&return=materials" data-app-page="materials.html"><i class="fas fa-boxes-stacked" aria-hidden="true"></i><span>04</span><strong data-i18n="planMod_materials">Auftragsmaterial</strong><span class="wf-tip-source" data-i18n="wfTip_materials" hidden="">Du weißt, was auf Lager ist und was du kaufen musst.</span></a>
+                <span class="arrow">→</span>
+                <a class="workflow-step" href="https://electricalvpf.app/frontend/login.html?returnSite=eu&return=offers" data-app-page="offers.html"><i class="fas fa-file-signature" aria-hidden="true"></i><span>05</span><strong data-i18n="planMod_offers">Angebote</strong><span class="wf-tip-source" data-i18n="wfTip_offers" hidden="">Der Kunde kennt den Preis, bevor du anfängst.</span></a>
+                <span class="arrow">→</span>
+                <a class="workflow-step" href="https://electricalvpf.app/frontend/login.html?returnSite=eu&return=contracts" data-app-page="contracts.html"><i class="fas fa-file-contract" aria-hidden="true"></i><span>06</span><strong data-i18n="planMod_contracts">Verträge</strong><span class="wf-tip-source" data-i18n="wfTip_contracts" hidden="">Die Vereinbarung schriftlich, damit es nicht bei Worten bleibt.</span></a>
+                
+                
+                <span class="arrow">→</span>
+                <a class="workflow-step" href="https://electricalvpf.app/frontend/login.html?returnSite=eu&return=invoices" data-app-page="invoices.html"><i class="fas fa-file-invoice-dollar" aria-hidden="true"></i><span>07</span><strong data-i18n="planMod_invoices">Rechnungen</strong><span class="wf-tip-source" data-i18n="wfTip_invoices" hidden="">Erledigte Arbeit wird abgerechnet und verfolgt, bis sie bezahlt ist.</span></a>
+                
+                
+                
+                
+                <span class="arrow">→</span>
+                <a class="workflow-step" href="https://electricalvpf.app/frontend/login.html?returnSite=eu&return=reports" data-app-page="reports.html"><i class="fas fa-chart-line" aria-hidden="true"></i><span>08</span><strong data-i18n="planMod_reports">Berichte</strong><span class="wf-tip-source" data-i18n="wfTip_reports" hidden="">Die Zahlen deines Betriebs, in einfachen Worten.</span></a>
+                <span class="arrow">→</span>
+                <a class="workflow-step" href="https://electricalvpf.app/frontend/login.html?returnSite=eu&return=jobStatus" data-app-page="job-status.html"><i class="fas fa-route" aria-hidden="true"></i><span>09</span><strong data-i18n="planMod_jobStatus">Auftragsstatus</strong><span class="wf-tip-source" data-i18n="wfTip_jobStatus" hidden="">Du weißt immer, wie weit jeder Auftrag ist.</span></a>
+                
+                
+            </div>
+            <!-- „Drumul de lumină” (27 decembrie 2026, sub lanțul Fluxului de lucru, ideea PO din schema ChatGPT): fluxul simplificat, de sus în jos;
+                 un foton coboară pe linie și aprinde pe rând fiecare pas (site/flow-beam.css). Textele spun doar ce face aplicația. -->
+            <section class="flow-beam" aria-labelledby="flowTitle">
+                <p class="flow-kicker" data-i18n="flowKicker">Dein Arbeitsablauf, vereinfacht</p>
+                <h2 class="flow-title" id="flowTitle" data-i18n="flowTitle">Vom Kunden bis zum Geld, auf einem Weg</h2>
+                <ol class="flow-path">
+                    <li class="flow-node" style="--i:0"><a href="https://electricalvpf.app/frontend/login.html?returnSite=eu&return=clients"><span class="flow-orb" aria-hidden="true"><i class="fas fa-users"></i></span><span class="flow-text"><strong data-i18n="flowStep1T">Kunde</strong><span data-i18n="flowStep1D">Seine Daten, nur einmal erfasst.</span></span></a></li>
+                    <li class="flow-node" style="--i:1"><a href="https://electricalvpf.app/frontend/login.html?returnSite=eu&return=work"><span class="flow-orb" aria-hidden="true"><i class="fas fa-folder-open"></i></span><span class="flow-text"><strong data-i18n="flowStep2T">Auftrag</strong><span data-i18n="flowStep2D">Material, Arbeitszeit und Kosten.</span></span></a></li>
+                    <li class="flow-node" style="--i:2"><a href="https://electricalvpf.app/frontend/login.html?returnSite=eu&return=offers"><span class="flow-orb" aria-hidden="true"><i class="fas fa-file-signature"></i></span><span class="flow-text"><strong data-i18n="flowStep3T">Angebot</strong><span data-i18n="flowStep3D">PDF per E-Mail gesendet, online angenommen.</span></span></a></li>
+                    <li class="flow-node" style="--i:3"><a href="https://electricalvpf.app/frontend/login.html?returnSite=eu&return=invoices"><span class="flow-orb" aria-hidden="true"><i class="fas fa-file-invoice-dollar"></i></span><span class="flow-text"><strong data-i18n="flowStep4T">Rechnung</strong><span data-i18n="flowStep4D">Mit einem Klick aus dem Angebot erstellt.</span></span></a></li>
+                    <li class="flow-node" style="--i:4"><a href="https://electricalvpf.app/frontend/login.html?returnSite=eu&return=invoices"><span class="flow-orb" aria-hidden="true"><i class="fas fa-coins"></i></span><span class="flow-text"><strong data-i18n="flowStep5T">Zahlung</strong><span data-i18n="flowStep5D">Auf der Rechnung erfasst.</span></span></a></li>
+                    <li class="flow-node" style="--i:5"><a href="https://electricalvpf.app/frontend/login.html?returnSite=eu&return=reports"><span class="flow-orb" aria-hidden="true"><i class="fas fa-chart-line"></i></span><span class="flow-text"><strong data-i18n="flowStep6T">Berichte</strong><span data-i18n="flowStep6D">Deine Zahlen, aus Rechnungen und Zahlungen gefüllt.</span></span></a></li>
+                    
+                </ol>
+                <p class="flow-foot" data-i18n="flowFoot">Dasselbe Dokument wird nie dreimal abgetippt.</p>
+            </section>
+        </div>
+    </section>
+
+    <!-- 8. PRICING — module, limite și restricții identice cu pagina de planuri din aplicație
+         (frontend/erp-plans.html). Textele vin din site/plans-i18n.js, generat din frontend/locales/*.json.
+         Nu adăuga aici limite/funcții care nu există în aplicație. -->
+    <section id="pricing" class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-i18n="pricingTitle">Was es kostet</h2>
+                <p data-i18n="pricingSubtitle">Wähle den passenden Tarif für deinen Betrieb. Keine versteckten Kosten.</p>
+            </div>
+            <div class="pricing-grid plans-grid" id="plansGrid">
+
+                <!-- FREE -->
+                <div class="pricing-card free-plan plan-card">
+                    <h3 class="pc-name" data-i18n="freePlan">Free</h3>
+                    <div class="pc-price">
+                        <span class="plan-amount">€0</span>
+                        <span class="plan-period" data-i18n="planFreePeriod">/Monat</span>
+                    </div>
+                    <p class="p-desc pc-desc" data-i18n="planFreeDesc">Um das ERP bei geringem Auftragsvolumen zu testen.</p>
+                    <ul class="plan-modules pc-list">
+                        <li class="plan-module included" data-module="clients" tabindex="0"><span class="plan-mod-icon"><i class="fas fa-check" aria-hidden="true"></i></span><span class="plan-mod-label"><span data-i18n="planMod_clients">Kunden</span><span data-i18n="planFreeClients"> - maximal 2 Kunden</span></span></li>
+                        <li class="plan-module included" data-module="work" tabindex="0"><span class="plan-mod-icon"><i class="fas fa-check" aria-hidden="true"></i></span><span class="plan-mod-label"><span data-i18n="planMod_work">Aufträge</span><span data-i18n="planFreeWork"> - maximal 3 Aufträge</span></span></li>
+                        <li class="plan-module included" data-module="electricCalculator" tabindex="0"><span class="plan-mod-icon"><i class="fas fa-check" aria-hidden="true"></i></span><span class="plan-mod-label" data-i18n="planFreeCalculator">Elektrorechner - maximal 10 gespeicherte Berechnungen</span></li>
+                        <li class="plan-module included" data-module="materials" tabindex="0"><span class="plan-mod-icon"><i class="fas fa-check" aria-hidden="true"></i></span><span class="plan-mod-label"><span data-i18n="planMod_materials">Auftragsmaterial</span><span data-i18n="planFreeMaterials"> - maximal 20 Materialien</span></span></li>
+                        <li class="plan-module included" data-module="offers" tabindex="0"><span class="plan-mod-icon"><i class="fas fa-check" aria-hidden="true"></i></span><span class="plan-mod-label"><span data-i18n="planMod_offers">Angebote</span><span data-i18n="planFreeQuotes"> - maximal 3 Angebote</span><span data-i18n="planFreeQuotesBranding"> mit deinem Firmenlogo und dem ElectricalVPF-Zeichen</span></span></li>
+                        <li class="plan-module included" data-module="contracts" tabindex="0"><span class="plan-mod-icon"><i class="fas fa-check" aria-hidden="true"></i></span><span class="plan-mod-label"><span data-i18n="planMod_contracts">Verträge</span><span data-i18n="planFreeContracts"> - maximal 2 Verträge</span><span data-i18n="planFreeContractsBranding"> mit dem ElectricalVPF-Zeichen</span></span></li>
+                        
+                        <li class="plan-module included" data-module="invoices" tabindex="0"><span class="plan-mod-icon"><i class="fas fa-check" aria-hidden="true"></i></span><span class="plan-mod-label"><span data-i18n="planMod_invoices">Rechnungen</span><span data-i18n="planFreeInvoices"> - maximal 2 Rechnungen</span><span data-i18n="planFreeInvoicesBranding"> mit deinem Firmenlogo und dem ElectricalVPF-Zeichen</span></span></li>
+                        
+                        
+                        <li class="plan-module included" data-module="reports" tabindex="0"><span class="plan-mod-icon"><i class="fas fa-check" aria-hidden="true"></i></span><span class="plan-mod-label"><span data-i18n="planMod_reports">Berichte</span><span data-i18n="planFreeReports"> - maximal 5 Berichte</span></span></li>
+                        <li class="plan-module excluded" data-module="jobStatus" tabindex="0"><span class="plan-mod-icon"><i class="fas fa-lock" aria-hidden="true"></i></span><span class="plan-mod-label" data-i18n="planMod_jobStatus">Auftragsstatus</span></li>
+                        
+                    </ul>
+                    <a href="https://electricalvpf.app/frontend/register.html?returnSite=eu" class="btn-outline pc-cta" data-i18n="freeForever">Für immer kostenlos</a>
+                </div>
+
+                <!-- PRO -->
+                <div class="pricing-card featured plan-card">
+                    <a href="https://electricalvpf.app/frontend/register.html?returnSite=eu" class="popular-tag" data-i18n="planProBadge">Empfohlen</a>
+                    <h3 class="pc-name" data-i18n="proPlan">Pro</h3>
+                    <div class="pc-billing">
+                        <span class="plan-billing-label active" id="billingLabelMonthly" data-i18n="planBillMonthly">Monatlich</span>
+                        <button type="button" class="plan-billing-switch" id="billingSwitch" role="switch" aria-checked="false" aria-label="Zwischen monatlicher und jährlicher Zahlung wechseln" data-i18n-aria-label="planBillAria"><span class="plan-billing-thumb"></span></button>
+                        <span class="plan-billing-label" id="billingLabelYearly" data-i18n="planBillYearly">Jährlich</span>
+                    </div>
+                    <div class="pc-price">
+                        <span class="plan-amount" id="proPlanAmount">€49.00</span>
+                        <span class="plan-period" id="proPlanPeriod" data-i18n="planProPeriod">/Monat</span>
+                    </div>
+                    <div class="pc-discount">
+                        <span class="plan-discount-badge" id="proPlanDiscountBadge" data-i18n="planProDiscount" hidden="">20 % sparen bei jährlicher Zahlung</span>
+                    </div>
+                    <p class="p-desc pc-desc" data-i18n="planProDesc">Für Firmen, die ihre Arbeit voll im Griff haben wollen.</p>
+                    <ul class="plan-modules pc-list">
+                        <li class="plan-module included" data-module="clients" tabindex="0"><span class="plan-mod-icon"><i class="fas fa-check" aria-hidden="true"></i></span><span class="plan-mod-label"><span data-i18n="planMod_clients">Kunden</span><span data-i18n="planProClients"> - unbegrenzt Kunden</span></span></li>
+                        <li class="plan-module included" data-module="work" tabindex="0"><span class="plan-mod-icon"><i class="fas fa-check" aria-hidden="true"></i></span><span class="plan-mod-label"><span data-i18n="planMod_work">Aufträge</span><span data-i18n="planProWork"> - unbegrenzt Aufträge</span></span></li>
+                        <li class="plan-module included" data-module="electricCalculator" tabindex="0"><span class="plan-mod-icon"><i class="fas fa-check" aria-hidden="true"></i></span><span class="plan-mod-label" data-i18n="planProCalculator">Elektrorechner - unbegrenzt gespeicherte Berechnungen</span></li>
+                        <li class="plan-module included" data-module="materials" tabindex="0"><span class="plan-mod-icon"><i class="fas fa-check" aria-hidden="true"></i></span><span class="plan-mod-label"><span data-i18n="planMod_materials">Auftragsmaterial</span><span data-i18n="planProMaterials"> - unbegrenzt Material</span></span></li>
+                        <li class="plan-module included" data-module="offers" tabindex="0"><span class="plan-mod-icon"><i class="fas fa-check" aria-hidden="true"></i></span><span class="plan-mod-label"><span data-i18n="planMod_offers">Angebote</span><span data-i18n="planProQuotes"> - unbegrenzt Angebote</span><span data-i18n="planProQuotesWhiteLabel"> mit deinem Firmenlogo, </span><span class="plan-no-mark" data-i18n="planProNoMark">ohne das ElectricalVPF-Zeichen</span></span></li>
+                        <li class="plan-module included" data-module="contracts" tabindex="0"><span class="plan-mod-icon"><i class="fas fa-check" aria-hidden="true"></i></span><span class="plan-mod-label"><span data-i18n="planMod_contracts">Verträge</span><span data-i18n="planProContracts"> - unbegrenzt Verträge</span><span data-i18n="planProContractsWhiteLabel">, </span><span class="plan-no-mark" data-i18n="planProNoMark">ohne das ElectricalVPF-Zeichen</span></span></li>
+                        
+                        <li class="plan-module included" data-module="invoices" tabindex="0"><span class="plan-mod-icon"><i class="fas fa-check" aria-hidden="true"></i></span><span class="plan-mod-label"><span data-i18n="planMod_invoices">Rechnungen</span><span data-i18n="planProInvoices"> - unbegrenzt Rechnungen</span><span data-i18n="planProInvoicesWhiteLabel"> mit deinem Firmenlogo, </span><span class="plan-no-mark" data-i18n="planProNoMark">ohne das ElectricalVPF-Zeichen</span></span></li>
+                        
+                        
+                        <li class="plan-module included" data-module="reports" tabindex="0"><span class="plan-mod-icon"><i class="fas fa-check" aria-hidden="true"></i></span><span class="plan-mod-label"><span data-i18n="planMod_reports">Berichte</span><span data-i18n="planProReports"> - unbegrenzt Berichte</span></span></li>
+                        <li class="plan-module included" data-module="jobStatus" tabindex="0"><span class="plan-mod-icon"><i class="fas fa-check" aria-hidden="true"></i></span><span class="plan-mod-label" data-i18n="planMod_jobStatus">Auftragsstatus</span></li>
+                        
+                    </ul>
+                    <a href="https://electricalvpf.app/frontend/register.html?returnSite=eu" class="btn-primary pc-cta" id="proPlanCta" data-i18n="planProCtaMonthly">Zu Pro wechseln - 49 €/Monat</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container footer-flex">
+            <p>© 2026 <span data-i18n="footerText">ElectricalVPF. Alle Rechte vorbehalten.</span></p>
+            <nav class="footer-legal" aria-label="Legal">
+                <a href="https://electricalvpf.app/frontend/legal/terms-de.html?returnSite=eu" data-legal="terms" data-i18n="legalTerms">AGB</a>
+                <a href="https://electricalvpf.app/frontend/legal/privacy-de.html?returnSite=eu" data-legal="privacy" data-i18n="legalPrivacy">Datenschutzerklärung</a>
+                <a href="https://electricalvpf.app/frontend/legal/cookies-de.html?returnSite=eu" data-legal="cookies" data-i18n="legalCookies">Cookie-Richtlinie</a>
+                <a href="https://electricalvpf.app/frontend/legal/refund-policy-de.html?returnSite=eu" data-legal="refund-policy" data-i18n="legalRefund">Erstattungs- und Kündigungsrichtlinie</a>
+                <a href="https://electricalvpf.app/frontend/legal/legal-notice-de.html?returnSite=eu" data-legal="legal-notice" data-i18n="legalNotice">Impressum</a>
+                <a href="https://electricalvpf.app/de/contact/" data-contact="" data-i18n="contactNav">Kontakt</a>
+            </nav>
+            <nav class="footer-resources" aria-label="Resources">
+                <span data-i18n="footerResources">Vorlagen</span>
+                <a href="/de/angebotsvorlage-elektriker/" data-resource="quote-template" data-i18n="nav.resources.quoteTemplate">Kostenlose Angebotsvorlage für Elektriker</a>
+            </nav>
+        </div>
+    </footer>
+
+    <!-- Scripturi -->
+    <!-- config.js e fișierul aplicației (nemodificat): de aici vine API_BASE_URL folosit la verificarea sesiunii. -->
+    <script src="/frontend/js/config.js?v=20261225-company-country"></script>
+    <script src="/site/translations.js?v=20261231-de-site"></script>
+    <script src="/site/plans-i18n.js?v=20261231-de-site"></script>
+    <script src="/site/proofs-i18n.js?v=20261231-de-site"></script>
+    <script src="/site/language-dropdown.js?v=20261231-de-site"></script>
+    <script src="/site/help-menu.js?v=20261231-de-site"></script>
+    <script src="/site/about.js?v=20261231-de-site"></script>
+    <script src="/site/cosmos.js?v=20260929-cosmos" defer=""></script>
+    <script src="/site/ai-signal.js?v=20261230-title3c" defer=""></script>
+    <script src="/site/hero-align.js?v=20261205-ai-signal2" defer=""></script>
+    <script src="/site/plans.js?v=20261230-taxes2"></script>
+    <script src="https://electricalvpf.app/frontend/js/plan-allowances.js?v=20261015-shared-outlines"></script>
+    <script src="/site/proofs.js?v=20260930-seo-urls"></script>
+    <!-- Fereastra de abonare la noutăți (double opt-in; RO / EN): după 30 s sau la jumătatea paginii, o dată pe vizită. -->
+    <script src="/site/newsletter-popup.js?v=20261231-de-site"></script>
+    <script src="/site/phone-tips.js?v=20260927-phone-tips-v3"></script>
+    <script src="/site/workflow-tips.js?v=20260930-seo-urls"></script>
+    <script src="/site/module-previews.js?v=20261231-de-site"></script>
+    <script src="/site/jt-pending.js?v=20260923-jt-delete"></script>
+    <script src="/site/jt-offer-flow.js?v=20260930-seo-urls"></script>
+    <!-- Sursa vizitei → linkurile de înregistrare, doar prin URL (fără cookie-uri / stocare). -->
+    <script src="/site/attribution.js?v=20260930-attribution"></script>
+    <script type="module" src="/site/calculator-jt-widget.js?v=20260930-seo-urls"></script>
+    <script type="module" src="/site/earth-widget.js?v=20261231-de-site"></script>
+    <script src="/site/hero-select.js?v=20261124-hs" defer=""></script>
+    <script src="/site/site-header.js?v=20261231-de-site"></script>
+
+    <!-- Sesiune validă -> direct în dashboard (vezi site/session-redirect.js). Ultimul, după config.js. -->
+    <script src="/site/session-redirect.js?v=20260928-remember"></script>
+    <script src="/site/demo-durations.js?v=20261024-premium" defer=""></script>
+    <script src="/site/demo-videos.js?v=20261024-premium" defer=""></script>
+    <script src="/site/watch-now.js?v=20261024-premium" defer=""></script>
+
+
+
+</body></html>
